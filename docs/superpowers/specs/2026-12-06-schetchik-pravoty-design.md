@@ -35,3 +35,11 @@ the showcase (for Grok for Builders and Slav's portfolio).
 
 ## Left to the builder
 Page styling, exact scoring formula (must penalize tiny samples).
+
+## Update 2026-12-06: release promises
+- New niche `releases`: announced launch dates vs what shipped, same rules for every company.
+- New verdict `late` (shipped after the deadline): scored as a miss, shown separately.
+- `DIGEST.md`: weekly "promises vs reality" drafts. The bot never posts or tags on X;
+  the owner publishes by hand (X automation rules forbid unsolicited automated mentions
+  and non-API site automation).
+- Page: Missed / Kept tabs.

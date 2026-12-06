@@ -14,7 +14,8 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 
 MIN_RESOLVED = 3
-VERDICTS = {"right", "wrong", "unclear"}
+VERDICTS = {"right", "wrong", "late", "unclear"}
+# "late" = it happened, but after the deadline; scored as a miss, shown separately.
 REQUIRED = ("author", "post_url", "posted_at", "claim", "deadline")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 STATUS_RE = re.compile(r"/status(?:es)?/(\d+)")
@@ -122,7 +123,7 @@ def _apply_verdicts(data_dir: Path, preds: dict[str, dict], warnings: list[str])
                 continue
             verdict = str(item.get("verdict") or "").strip().lower()
             if verdict not in VERDICTS:
-                warnings.append(f"{where}: verdict must be right|wrong|unclear, got '{verdict}'")
+                warnings.append(f"{where}: verdict must be right|wrong|late|unclear, got '{verdict}'")
                 continue
             pid = post_id(item["post_url"])
             if pid not in preds:
@@ -148,7 +149,7 @@ def _leaderboard(preds: list[dict]) -> list[dict]:
         key = p["author"].lower()
         row = rows.setdefault(key, {
             "author": p["author"], "niches": set(), "total": 0,
-            "right": 0, "wrong": 0, "unclear": 0, "pending": 0,
+            "right": 0, "wrong": 0, "late": 0, "unclear": 0, "pending": 0,
         })
         row["niches"].add(p["niche"])
         row["total"] += 1
@@ -156,7 +157,7 @@ def _leaderboard(preds: list[dict]) -> list[dict]:
         row[bucket] += 1
     out = []
     for row in rows.values():
-        resolved = row["right"] + row["wrong"]
+        resolved = row["right"] + row["wrong"] + row["late"]
         row["niches"] = sorted(row["niches"])
         row["resolved"] = resolved
         row["accuracy"] = round(row["right"] / resolved, 3) if resolved else None
@@ -187,6 +188,7 @@ def build(data_dir: Path, today: str | None = None) -> dict:
             "predictions": len(items),
             "right": count("right"),
             "wrong": count("wrong"),
+            "late": count("late"),
             "unclear": count("unclear"),
             "pending": count("pending"),
             "overdue": count("overdue"),

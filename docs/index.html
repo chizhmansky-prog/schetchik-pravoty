@@ -85,7 +85,7 @@
   .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
   .chip { border: 1px solid var(--line); padding: 3px 8px; font-size: 12px; }
 
-  .feedtabs { display: flex; gap: 14px; margin-bottom: 12px; }
+  .feedtabs { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-bottom: 12px; }
   .ft {
     background: none; border: 0; padding: 0 0 4px; color: var(--muted); cursor: pointer;
     font: 500 13px var(--mono); text-transform: uppercase; letter-spacing: .08em;
@@ -106,7 +106,7 @@
   .meta a { color: var(--chalk); }
   .pill { font-weight: 600; text-transform: uppercase; letter-spacing: .08em; font-size: 11px; padding: 2px 8px; border: 1px solid currentColor; white-space: nowrap; }
   .s-right { color: var(--right); } .s-wrong { color: var(--wrong); }
-  .s-unclear { color: var(--unclear); } .s-pending { color: var(--amber); } .s-overdue { color: var(--wrong); border-style: dashed; }
+  .s-late { color: #f28c38; } .s-unclear { color: var(--unclear); } .s-pending { color: var(--amber); } .s-overdue { color: var(--wrong); border-style: dashed; }
   .note { font-size: 13px; margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--line); }
 
   .empty { border: 1px dashed var(--line); padding: 28px; color: var(--muted); text-align: center; }
@@ -134,8 +134,8 @@
     <div class="stagger">
       <div class="kicker">Счётчик правоты · prediction tracker</div>
       <h1>Who<br>called <em>it.</em></h1>
-      <p class="sub">Predictions made on X, collected every day by <b>Grok Bot</b> and checked
-        against public sources once their deadline passes. Ranked by how often people are actually right.</p>
+      <p class="sub">Predictions and release promises made on X, collected every day by <b>Grok Bot</b>
+        and checked against public sources once the deadline passes. Who delivers, who ships late, who never ships.</p>
     </div>
     <div class="stats stagger" id="stats"></div>
   </header>
@@ -151,7 +151,8 @@
     <section class="reveal">
       <div class="feedtabs" id="feedtabs">
         <button class="ft" data-feed="latest" aria-pressed="true">Latest calls</button>
-        <button class="ft" data-feed="verdicts" aria-pressed="false">Verdicts</button>
+        <button class="ft" data-feed="missed" aria-pressed="false">Missed</button>
+        <button class="ft" data-feed="kept" aria-pressed="false">Kept</button>
         <button class="ft" data-feed="overdue" aria-pressed="false">Awaiting check</button>
       </div>
       <div id="feed"></div>
@@ -161,7 +162,7 @@
   <footer class="reveal">
     <div>
       <p><b>Method.</b> A call counts only if it is specific, checkable and has a deadline.
-        "Unclear" verdicts are shown but not scored. Authors are ranked by the lower bound of the
+        "Happened late" counts as a miss but is shown apart from "missed". "Unclear" is shown but not scored. Authors are ranked by the lower bound of the
         Wilson score interval, so 3 right out of 3 does not beat 40 out of 50.</p>
       <p>Data: <a href="data.json">data.json</a> · built by GitHub Actions from files Grok Bot commits to <code>data/</code>.</p>
     </div>
@@ -197,15 +198,15 @@
     const rows = new Map();
     for (const p of preds) {
       const k = p.author.toLowerCase();
-      const r = rows.get(k) || { author: p.author, right: 0, wrong: 0, unclear: 0, pending: 0, total: 0 };
+      const r = rows.get(k) || { author: p.author, right: 0, wrong: 0, late: 0, unclear: 0, pending: 0, total: 0 };
       r.total++;
-      if (p.status === "right" || p.status === "wrong" || p.status === "unclear") r[p.status]++; else r.pending++;
+      if (["right", "wrong", "late", "unclear"].includes(p.status)) r[p.status]++; else r.pending++;
       rows.set(k, r);
     }
     const z = 1.96;
     const wilson = (k, n) => { if (!n) return 0; const ph = k / n, d = 1 + z * z / n; return (ph + z * z / (2 * n) - z * Math.sqrt(ph * (1 - ph) / n + z * z / (4 * n * n))) / d; };
     const out = [...rows.values()].map((r) => {
-      const n = r.right + r.wrong;
+      const n = r.right + r.wrong + r.late;
       return { ...r, resolved: n, accuracy: n ? r.right / n : null, score: wilson(r.right, n), ranked: n >= data.min_resolved };
     });
     out.sort((a, b) => (b.ranked - a.ranked) || (b.score - a.score) || (b.resolved - a.resolved) || a.author.localeCompare(b.author));
@@ -213,7 +214,7 @@
   }
 
   function renderStats() {
-    const s = data.stats, resolved = s.right + s.wrong;
+    const s = data.stats, resolved = s.right + s.wrong + (s.late || 0);
     $("stats").innerHTML = `
       <div class="stat"><div class="n">${s.predictions}</div><div class="l">calls tracked</div></div>
       <div class="stat"><div class="n">${resolved + s.unclear}</div><div class="l">checked</div></div>
@@ -237,7 +238,7 @@
       <div class="row">
         <div class="rank">${i + 1}</div>
         <div class="who">${link(xProfile(r.author), r.author)}
-          <div class="rec">${r.right} right · ${r.wrong} wrong${r.unclear ? ` · ${r.unclear} unclear` : ""}${r.pending ? ` · ${r.pending} open` : ""}</div>
+          <div class="rec">${r.right} right · ${r.wrong} wrong${r.late ? ` · ${r.late} late` : ""}${r.unclear ? ` · ${r.unclear} unclear` : ""}${r.pending ? ` · ${r.pending} open` : ""}</div>
           <div class="bar"><i style="width:${Math.round((r.accuracy || 0) * 100)}%"></i></div>
         </div>
         <div class="pct">${pct(r.accuracy)}<small>score ${r.score.toFixed(2)}</small></div>
@@ -251,7 +252,7 @@
 
   function card(p) {
     const v = p.verdict;
-    const label = { right: "came true", wrong: "missed", unclear: "unclear", pending: "open", overdue: "awaiting check" }[p.status] || p.status;
+    const label = { right: "came true", wrong: "missed", late: "happened late", unclear: "unclear", pending: "open", overdue: "awaiting check" }[p.status] || p.status;
     return `<article class="card">
       <div class="top"><span>${link(xProfile(p.author), p.author)} · ${esc(p.niche)} · posted ${esc(p.posted_at)}</span>
         <span class="pill s-${esc(p.status)}">${esc(label)}</span></div>
@@ -264,12 +265,14 @@
 
   function renderFeed() {
     let items = filtered();
-    if (feed === "verdicts") items = items.filter((p) => p.verdict).sort((a, b) => b.verdict.checked_at.localeCompare(a.verdict.checked_at));
+    const byCheck = (a, b) => b.verdict.checked_at.localeCompare(a.verdict.checked_at);
+    if (feed === "missed") items = items.filter((p) => p.status === "wrong" || p.status === "late").sort(byCheck);
+    if (feed === "kept") items = items.filter((p) => p.status === "right").sort(byCheck);
     if (feed === "overdue") items = items.filter((p) => p.status === "overdue").sort((a, b) => a.deadline.localeCompare(b.deadline));
     items = items.slice(0, 40);
     $("feed").innerHTML = items.length ? items.map(card).join("") : `<div class="empty">${
       feed === "latest" ? "The first run hasn't landed yet. Grok Bot commits here once a day." :
-      feed === "verdicts" ? "No verdicts yet." : "Nothing is waiting for a check."}</div>`;
+      feed === "missed" ? "No missed deadlines yet." : feed === "kept" ? "No kept promises checked yet." : "Nothing is waiting for a check."}</div>`;
     $("feed").classList.remove("stagger"); void $("feed").offsetWidth; $("feed").classList.add("stagger"); stagger($("feed"));
   }
 

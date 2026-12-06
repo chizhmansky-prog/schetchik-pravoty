@@ -149,3 +149,15 @@ def test_niches_listed(tmp_path):
     day(tmp_path, "2026-12-08", [pred("@b", 2)], niche="crypto")
     out = build(tmp_path)
     assert out["niches"] == ["crypto", "tech"]
+
+
+def test_late_counts_as_miss_but_is_reported_separately(tmp_path):
+    day(tmp_path, "2026-12-07", [pred("@co", i) for i in range(4)], niche="releases")
+    verdicts(tmp_path, "2026-12-08", [v("@co", 0, "right"), v("@co", 1, "late"),
+                                      v("@co", 2, "late"), v("@co", 3, "wrong")])
+    out = build(tmp_path)
+    row = out["leaderboard"][0]
+    assert (row["right"], row["late"], row["wrong"]) == (1, 2, 1)
+    assert row["resolved"] == 4
+    assert row["accuracy"] == 0.25
+    assert out["stats"]["late"] == 2

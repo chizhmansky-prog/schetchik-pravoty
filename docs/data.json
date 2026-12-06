@@ -1,11 +1,12 @@
 {
- "generated_at": "2026-12-06T23:15:19Z",
+ "generated_at": "2026-12-06T23:30:43Z",
  "min_resolved": 3,
  "niches": [],
  "stats": {
   "predictions": 0,
   "right": 0,
   "wrong": 0,
+  "late": 0,
   "unclear": 0,
   "pending": 0,
   "overdue": 0,

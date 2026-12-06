@@ -1,0 +1,76 @@
+{
+ "collected_at": "2026-12-07",
+ "niche": "releases",
+ "predictions": [
+  {
+   "author": "@example_motors",
+   "post_url": "https://x.com/example_motors/status/5001",
+   "posted_at": "2025-02-10",
+   "claim": "Demo product 1 ships by end of Q2 2025 (fictional).",
+   "deadline": "2025-06-30"
+  },
+  {
+   "author": "@example_motors",
+   "post_url": "https://x.com/example_motors/status/5002",
+   "posted_at": "2025-02-11",
+   "claim": "Demo product 2 ships by end of Q2 2025 (fictional).",
+   "deadline": "2025-06-30"
+  },
+  {
+   "author": "@example_motors",
+   "post_url": "https://x.com/example_motors/status/5003",
+   "posted_at": "2025-02-12",
+   "claim": "Demo product 3 ships by end of Q2 2025 (fictional).",
+   "deadline": "2025-06-30"
+  },
+  {
+   "author": "@example_motors",
+   "post_url": "https://x.com/example_motors/status/5004",
+   "posted_at": "2025-02-13",
+   "claim": "Demo product 4 ships by end of Q2 2025 (fictional).",
+   "deadline": "2025-06-30"
+  },
+  {
+   "author": "@demo_labs",
+   "post_url": "https://x.com/demo_labs/status/5005",
+   "posted_at": "2025-02-14",
+   "claim": "Demo product 5 ships by end of Q2 2025 (fictional).",
+   "deadline": "2025-06-30"
+  },
+  {
+   "author": "@demo_labs",
+   "post_url": "https://x.com/demo_labs/status/5006",
+   "posted_at": "2025-02-15",
+   "claim": "Demo product 6 ships by end of Q2 2025 (fictional).",
+   "deadline": "2025-06-30"
+  },
+  {
+   "author": "@demo_labs",
+   "post_url": "https://x.com/demo_labs/status/5007",
+   "posted_at": "2025-02-16",
+   "claim": "Demo product 7 ships by end of Q2 2025 (fictional).",
+   "deadline": "2025-06-30"
+  },
+  {
+   "author": "@sample_devices",
+   "post_url": "https://x.com/sample_devices/status/5008",
+   "posted_at": "2025-02-17",
+   "claim": "Demo product 8 ships by end of Q2 2025 (fictional).",
+   "deadline": "2025-06-30"
+  },
+  {
+   "author": "@sample_devices",
+   "post_url": "https://x.com/sample_devices/status/5009",
+   "posted_at": "2025-02-18",
+   "claim": "Demo product 9 ships by end of Q2 2025 (fictional).",
+   "deadline": "2025-06-30"
+  },
+  {
+   "author": "@sample_devices",
+   "post_url": "https://x.com/sample_devices/status/5010",
+   "posted_at": "2025-02-19",
+   "claim": "Demo product 10 ships by end of Q2 2025 (fictional).",
+   "deadline": "2025-06-30"
+  }
+ ]
+}

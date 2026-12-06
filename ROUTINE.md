@@ -27,6 +27,9 @@ A post counts as a prediction only if ALL are true:
 - it has a deadline, stated or clearly implied;
 - it fits the niche `topics`.
 
+For niches with `allow_official_sources: true`, a promise made in an official
+announcement or keynote also counts; use that page as `post_url`.
+
 Skip jokes, sarcasm, vague takes ("AI will change everything"), questions, and
 reposts of someone else's prediction (credit the original author instead, if you can find the original post).
 
@@ -66,8 +69,13 @@ that have no verdict yet in `data/verdicts/`. Check up to 10 of them per day, ol
 
 For each one, search the web and decide:
 - `right`: it happened as claimed, by the deadline;
-- `wrong`: the deadline passed and it did not happen;
+- `late`: it happened as claimed, but after the deadline (say the actual date in `note`);
+- `wrong`: the deadline passed and it has not happened;
 - `unclear`: partly happened, the claim is too ambiguous to judge, or there is no reliable source.
+
+A prediction marked `wrong` can later become `late` when the thing finally ships:
+just write a new verdict for the same `post_url`, the newest one wins.
+For that, also re-check up to 3 old `wrong` verdicts per day in the `releases` niche.
 
 Judge the claim literally, not the author's reputation. Every `right` or `wrong`
 needs an `evidence_url` from a reliable source (official announcement, major outlet, public data).

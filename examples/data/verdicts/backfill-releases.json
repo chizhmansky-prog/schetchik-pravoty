@@ -1,0 +1,65 @@
+{
+ "checked_at": "2026-12-07",
+ "verdicts": [
+  {
+   "post_url": "https://x.com/example_motors/status/5001",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Shipped on time (demo)."
+  },
+  {
+   "post_url": "https://x.com/example_motors/status/5002",
+   "verdict": "late",
+   "evidence_url": "https://example.org/source",
+   "note": "Shipped in November 2025, five months late (demo)."
+  },
+  {
+   "post_url": "https://x.com/example_motors/status/5003",
+   "verdict": "wrong",
+   "evidence_url": "https://example.org/source",
+   "note": "Still not shipped (demo)."
+  },
+  {
+   "post_url": "https://x.com/example_motors/status/5004",
+   "verdict": "late",
+   "evidence_url": "https://example.org/source",
+   "note": "Shipped in November 2025, five months late (demo)."
+  },
+  {
+   "post_url": "https://x.com/demo_labs/status/5005",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Shipped on time (demo)."
+  },
+  {
+   "post_url": "https://x.com/demo_labs/status/5006",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Shipped on time (demo)."
+  },
+  {
+   "post_url": "https://x.com/demo_labs/status/5007",
+   "verdict": "late",
+   "evidence_url": "https://example.org/source",
+   "note": "Shipped in November 2025, five months late (demo)."
+  },
+  {
+   "post_url": "https://x.com/sample_devices/status/5008",
+   "verdict": "wrong",
+   "evidence_url": "https://example.org/source",
+   "note": "Still not shipped (demo)."
+  },
+  {
+   "post_url": "https://x.com/sample_devices/status/5009",
+   "verdict": "wrong",
+   "evidence_url": "https://example.org/source",
+   "note": "Still not shipped (demo)."
+  },
+  {
+   "post_url": "https://x.com/sample_devices/status/5010",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Shipped on time (demo)."
+  }
+ ]
+}

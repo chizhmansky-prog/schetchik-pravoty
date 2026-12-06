@@ -1,0 +1,45 @@
+# Niche: release promises. "We ship X by DATE" vs what actually shipped.
+# Same rules for every company. The list is deliberately broad: this is a
+# tracker of promises, not of one person.
+
+name: releases
+enabled: true
+
+# Companies and the people who announce their dates.
+accounts:
+  - Tesla
+  - elonmusk
+  - SpaceX
+  - xai
+  - OpenAI
+  - sama
+  - AnthropicAI
+  - GoogleDeepMind
+  - sundarpichai
+  - Google
+  - nvidia
+  - satyanadella
+  - Microsoft
+  - tim_cook
+  - Apple
+  - Meta
+  - Neuralink
+
+topics:
+  - a product, model, feature or device announced with a date or a quarter
+  - a launch, rollout, release or shipping date for something already announced
+  - "coming next month", "available in Q2", "ships this year"
+
+# For this niche an official announcement page or keynote recap is also a valid
+# post_url, not only an X post, when the promise was made there.
+allow_official_sources: true
+
+discovery_phrases:
+  - "coming next month"
+  - "available later this year"
+  - "rolling out in"
+  - "ships in Q"
+  - "launching by"
+discovery_min_followers: 100000
+
+max_new_predictions_per_day: 10
