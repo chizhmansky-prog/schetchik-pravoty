@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who called it · Счётчик правоты</title>
+<meta name="description" content="A public scoreboard of predictions made on X, collected daily by Grok Bot and checked when their deadline passes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --board: #10221a;
+    --board-2: #163026;
+    --line: #24453a;
+    --chalk: #ede6d3;
+    --muted: #9db3a6;
+    --amber: #f2b134;
+    --right: #7bd389;
+    --wrong: #ff6b5b;
+    --unclear: #9db3a6;
+    --display: "Big Shoulders Display", Impact, sans-serif;
+    --mono: "IBM Plex Mono", ui-monospace, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--board); }
+  body {
+    margin: 0; color: var(--chalk); font: 15px/1.55 var(--mono);
+    background:
+      radial-gradient(1200px 600px at 85% -10%, #1d3d30 0%, transparent 60%),
+      var(--board);
+    min-height: 100vh;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 40px 22px 80px; }
+
+  /* asymmetric hero */
+  .hero { display: grid; grid-template-columns: 7fr 5fr; gap: 28px; align-items: end; }
+  .kicker { color: var(--amber); letter-spacing: .18em; text-transform: uppercase; font-size: 12px; }
+  h1 {
+    font: 900 clamp(64px, 11vw, 148px)/.86 var(--display);
+    margin: 10px 0 0; text-transform: uppercase; letter-spacing: -.01em;
+  }
+  h1 em { font-style: normal; color: var(--amber); }
+  .sub { color: var(--muted); max-width: 46ch; margin-top: 18px; }
+  .sub b { color: var(--chalk); font-weight: 500; }
+  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .stat { border: 1px solid var(--line); padding: 14px 16px; background: var(--board-2); }
+  .stat .n { font: 800 44px/1 var(--display); }
+  .stat .l { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .1em; }
+  .stat.wide { grid-column: span 2; display: flex; justify-content: space-between; align-items: baseline; }
+
+  /* tabs */
+  .tabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 44px 0 18px; }
+  .tab {
+    font: 500 13px var(--mono); color: var(--muted); background: transparent;
+    border: 1px solid var(--line); padding: 7px 14px; cursor: pointer;
+    text-transform: uppercase; letter-spacing: .08em; transition: all .3s ease;
+  }
+  .tab:hover { color: var(--chalk); border-color: var(--muted); }
+  .tab[aria-pressed="true"] { background: var(--amber); color: var(--board); border-color: var(--amber); }
+
+  /* main grid, asymmetric again */
+  .main { display: grid; grid-template-columns: 5fr 7fr; gap: 28px; align-items: start; }
+  h2 { font: 800 30px/1 var(--display); text-transform: uppercase; margin: 0 0 14px; letter-spacing: .02em; }
+  h2 small { font: 400 12px var(--mono); color: var(--muted); text-transform: none; margin-left: 8px; letter-spacing: 0; }
+
+  .board { border-top: 2px solid var(--chalk); }
+  .row {
+    display: grid; grid-template-columns: 34px 1fr auto; gap: 10px; align-items: center;
+    padding: 12px 4px; border-bottom: 1px solid var(--line); transition: background .3s ease, padding .3s ease;
+  }
+  .row:hover { background: var(--board-2); padding-left: 10px; }
+  .rank { font: 800 26px/1 var(--display); color: var(--amber); }
+  .who a { text-decoration: none; font-weight: 600; }
+  .who a:hover { text-decoration: underline; }
+  .rec { font-size: 12px; color: var(--muted); }
+  .bar { height: 4px; background: var(--line); margin-top: 6px; position: relative; overflow: hidden; }
+  .bar i { position: absolute; inset: 0 auto 0 0; background: var(--right); }
+  .pct { font: 800 28px/1 var(--display); text-align: right; }
+  .pct small { display: block; font: 400 11px var(--mono); color: var(--muted); }
+  details.unranked { margin-top: 14px; color: var(--muted); font-size: 13px; }
+  details.unranked summary { cursor: pointer; transition: color .3s ease; }
+  details.unranked summary:hover { color: var(--chalk); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .chip { border: 1px solid var(--line); padding: 3px 8px; font-size: 12px; }
+
+  .feedtabs { display: flex; gap: 14px; margin-bottom: 12px; }
+  .ft {
+    background: none; border: 0; padding: 0 0 4px; color: var(--muted); cursor: pointer;
+    font: 500 13px var(--mono); text-transform: uppercase; letter-spacing: .08em;
+    border-bottom: 2px solid transparent; transition: all .3s ease;
+  }
+  .ft:hover { color: var(--chalk); }
+  .ft[aria-pressed="true"] { color: var(--chalk); border-color: var(--amber); }
+
+  .card {
+    border: 1px solid var(--line); background: var(--board-2); padding: 16px 18px; margin-bottom: 10px;
+    transition: transform .3s ease, border-color .3s ease;
+  }
+  .card:hover { transform: translateX(4px); border-color: var(--muted); }
+  .card .top { display: flex; justify-content: space-between; gap: 12px; font-size: 12px; color: var(--muted); }
+  .claim { margin: 8px 0 10px; font-size: 15px; }
+  .quote { color: var(--muted); font-size: 13px; border-left: 2px solid var(--line); padding-left: 10px; margin: 0 0 10px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12px; color: var(--muted); }
+  .meta a { color: var(--chalk); }
+  .pill { font-weight: 600; text-transform: uppercase; letter-spacing: .08em; font-size: 11px; padding: 2px 8px; border: 1px solid currentColor; white-space: nowrap; }
+  .s-right { color: var(--right); } .s-wrong { color: var(--wrong); }
+  .s-unclear { color: var(--unclear); } .s-pending { color: var(--amber); } .s-overdue { color: var(--wrong); border-style: dashed; }
+  .note { font-size: 13px; margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--line); }
+
+  .empty { border: 1px dashed var(--line); padding: 28px; color: var(--muted); text-align: center; }
+  footer { margin-top: 60px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; display: grid; grid-template-columns: 7fr 5fr; gap: 28px; }
+  footer p { margin: 0 0 8px; }
+
+  /* motion: stagger on load, reveal on scroll */
+  .stagger > * { opacity: 0; transform: translateY(12px); animation: up .6s ease forwards; }
+  @keyframes up { to { opacity: 1; transform: none; } }
+  .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .stagger > *, .reveal { animation: none; opacity: 1; transform: none; transition: none; }
+  }
+
+  @media (max-width: 820px) {
+    .hero, .main, footer { grid-template-columns: 1fr; }
+    .wrap { padding-top: 26px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="stagger">
+      <div class="kicker">Счётчик правоты · prediction tracker</div>
+      <h1>Who<br>called <em>it.</em></h1>
+      <p class="sub">Predictions made on X, collected every day by <b>Grok Bot</b> and checked
+        against public sources once their deadline passes. Ranked by how often people are actually right.</p>
+    </div>
+    <div class="stats stagger" id="stats"></div>
+  </header>
+
+  <nav class="tabs" id="niches" aria-label="Niche"></nav>
+
+  <main class="main">
+    <section class="reveal">
+      <h2>Leaderboard <small id="minnote"></small></h2>
+      <div class="board" id="board"></div>
+      <div id="unranked"></div>
+    </section>
+    <section class="reveal">
+      <div class="feedtabs" id="feedtabs">
+        <button class="ft" data-feed="latest" aria-pressed="true">Latest calls</button>
+        <button class="ft" data-feed="verdicts" aria-pressed="false">Verdicts</button>
+        <button class="ft" data-feed="overdue" aria-pressed="false">Awaiting check</button>
+      </div>
+      <div id="feed"></div>
+    </section>
+  </main>
+
+  <footer class="reveal">
+    <div>
+      <p><b>Method.</b> A call counts only if it is specific, checkable and has a deadline.
+        "Unclear" verdicts are shown but not scored. Authors are ranked by the lower bound of the
+        Wilson score interval, so 3 right out of 3 does not beat 40 out of 50.</p>
+      <p>Data: <a href="data.json">data.json</a> · built by GitHub Actions from files Grok Bot commits to <code>data/</code>.</p>
+    </div>
+    <div id="buildinfo"></div>
+  </footer>
+</div>
+
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const safeUrl = (u) => (/^https:\/\/[^\s"'<>]+$/i.test(u || "") ? u : null);
+  const link = (u, text) => { const s = safeUrl(u); return s ? `<a href="${esc(s)}" target="_blank" rel="noopener noreferrer">${esc(text)}</a>` : esc(text); };
+  const xProfile = (h) => `https://x.com/${encodeURIComponent(String(h).replace(/^@/, ""))}`;
+  const pct = (x) => (x == null ? "–" : Math.round(x * 100) + "%");
+
+  let data = null, niche = "all", feed = "latest";
+
+  const observer = "IntersectionObserver" in window
+    ? new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); observer.unobserve(e.target); } }), { threshold: 0.08 })
+    : null;
+  const watch = (root) => root.querySelectorAll(".reveal").forEach((el) => observer ? observer.observe(el) : el.classList.add("in"));
+
+  function stagger(container) {
+    [...container.children].forEach((el, i) => { el.style.animationDelay = (i * 70) + "ms"; });
+  }
+
+  function filtered() {
+    return niche === "all" ? data.predictions : data.predictions.filter((p) => p.niche === niche);
+  }
+
+  function boardFor(preds) {
+    const rows = new Map();
+    for (const p of preds) {
+      const k = p.author.toLowerCase();
+      const r = rows.get(k) || { author: p.author, right: 0, wrong: 0, unclear: 0, pending: 0, total: 0 };
+      r.total++;
+      if (p.status === "right" || p.status === "wrong" || p.status === "unclear") r[p.status]++; else r.pending++;
+      rows.set(k, r);
+    }
+    const z = 1.96;
+    const wilson = (k, n) => { if (!n) return 0; const ph = k / n, d = 1 + z * z / n; return (ph + z * z / (2 * n) - z * Math.sqrt(ph * (1 - ph) / n + z * z / (4 * n * n))) / d; };
+    const out = [...rows.values()].map((r) => {
+      const n = r.right + r.wrong;
+      return { ...r, resolved: n, accuracy: n ? r.right / n : null, score: wilson(r.right, n), ranked: n >= data.min_resolved };
+    });
+    out.sort((a, b) => (b.ranked - a.ranked) || (b.score - a.score) || (b.resolved - a.resolved) || a.author.localeCompare(b.author));
+    return out;
+  }
+
+  function renderStats() {
+    const s = data.stats, resolved = s.right + s.wrong;
+    $("stats").innerHTML = `
+      <div class="stat"><div class="n">${s.predictions}</div><div class="l">calls tracked</div></div>
+      <div class="stat"><div class="n">${resolved + s.unclear}</div><div class="l">checked</div></div>
+      <div class="stat"><div class="n">${resolved ? pct(s.right / resolved) : "–"}</div><div class="l">came true overall</div></div>
+      <div class="stat"><div class="n">${s.authors}</div><div class="l">people</div></div>
+      <div class="stat wide"><span class="l">last collected</span><span>${esc(s.last_collected || "not yet")}</span></div>`;
+    stagger($("stats"));
+  }
+
+  function renderNiches() {
+    const list = ["all", ...data.niches];
+    $("niches").innerHTML = list.map((n) => `<button class="tab" data-n="${esc(n)}" aria-pressed="${n === niche}">${esc(n)}</button>`).join("");
+    $("niches").onclick = (e) => { const b = e.target.closest(".tab"); if (!b) return; niche = b.dataset.n; renderAll(false); };
+  }
+
+  function renderBoard() {
+    const rows = boardFor(filtered());
+    const ranked = rows.filter((r) => r.ranked), rest = rows.filter((r) => !r.ranked);
+    $("minnote").textContent = `min ${data.min_resolved} checked calls`;
+    $("board").innerHTML = ranked.length ? ranked.map((r, i) => `
+      <div class="row">
+        <div class="rank">${i + 1}</div>
+        <div class="who">${link(xProfile(r.author), r.author)}
+          <div class="rec">${r.right} right · ${r.wrong} wrong${r.unclear ? ` · ${r.unclear} unclear` : ""}${r.pending ? ` · ${r.pending} open` : ""}</div>
+          <div class="bar"><i style="width:${Math.round((r.accuracy || 0) * 100)}%"></i></div>
+        </div>
+        <div class="pct">${pct(r.accuracy)}<small>score ${r.score.toFixed(2)}</small></div>
+      </div>`).join("")
+      : `<div class="empty">Nobody has ${data.min_resolved}+ checked calls yet.</div>`;
+    $("unranked").innerHTML = rest.length ? `
+      <details class="unranked"><summary>${rest.length} more people, not enough checked calls yet</summary>
+        <div class="chips">${rest.map((r) => `<span class="chip">${esc(r.author)} · ${r.right}/${r.resolved}${r.pending ? ` · ${r.pending} open` : ""}</span>`).join("")}</div>
+      </details>` : "";
+  }
+
+  function card(p) {
+    const v = p.verdict;
+    const label = { right: "came true", wrong: "missed", unclear: "unclear", pending: "open", overdue: "awaiting check" }[p.status] || p.status;
+    return `<article class="card">
+      <div class="top"><span>${link(xProfile(p.author), p.author)} · ${esc(p.niche)} · posted ${esc(p.posted_at)}</span>
+        <span class="pill s-${esc(p.status)}">${esc(label)}</span></div>
+      <p class="claim">${esc(p.claim)}</p>
+      ${p.quote ? `<p class="quote">“${esc(p.quote)}”</p>` : ""}
+      <div class="meta"><span>deadline ${esc(p.deadline)}</span><span>${link(p.post_url, "original post")}</span></div>
+      ${v && (v.note || v.evidence_url) ? `<div class="note">${esc(v.note || "")} ${v.evidence_url ? link(v.evidence_url, "source") : ""}<span style="color:var(--muted)"> · checked ${esc(v.checked_at)}</span></div>` : ""}
+    </article>`;
+  }
+
+  function renderFeed() {
+    let items = filtered();
+    if (feed === "verdicts") items = items.filter((p) => p.verdict).sort((a, b) => b.verdict.checked_at.localeCompare(a.verdict.checked_at));
+    if (feed === "overdue") items = items.filter((p) => p.status === "overdue").sort((a, b) => a.deadline.localeCompare(b.deadline));
+    items = items.slice(0, 40);
+    $("feed").innerHTML = items.length ? items.map(card).join("") : `<div class="empty">${
+      feed === "latest" ? "The first run hasn't landed yet. Grok Bot commits here once a day." :
+      feed === "verdicts" ? "No verdicts yet." : "Nothing is waiting for a check."}</div>`;
+    $("feed").classList.remove("stagger"); void $("feed").offsetWidth; $("feed").classList.add("stagger"); stagger($("feed"));
+  }
+
+  function renderAll(first = true) {
+    renderNiches(); renderBoard(); renderFeed();
+    if (first) renderStats();
+  }
+
+  $("feedtabs").onclick = (e) => {
+    const b = e.target.closest(".ft"); if (!b) return;
+    feed = b.dataset.feed;
+    document.querySelectorAll(".ft").forEach((x) => x.setAttribute("aria-pressed", x === b));
+    renderFeed();
+  };
+
+  fetch("data.json", { cache: "no-store" })
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then((d) => {
+      data = d;
+      renderAll();
+      $("buildinfo").innerHTML = `<p>Built ${esc(d.generated_at)}</p>` +
+        (d.warnings && d.warnings.length ? `<p>${d.warnings.length} input warning(s) skipped, see data.json</p>` : "");
+      watch(document);
+    })
+    .catch(() => {
+      $("feed").innerHTML = `<div class="empty">Couldn't load data.json.</div>`;
+      watch(document);
+    });
+})();
+</script>
+</body>
+</html>

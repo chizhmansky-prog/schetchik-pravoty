@@ -1,0 +1,49 @@
+# Niche: AI and technology.
+# Grok Bot reads every file in niches/ with enabled: true.
+# To add a niche, copy this file, change the name, accounts and topics.
+
+name: tech
+enabled: true
+
+# Starting set. The bot skips handles that don't resolve and reports them.
+# Add or remove freely: one handle per line.
+accounts:
+  - sama
+  - elonmusk
+  - ylecun
+  - GaryMarcus
+  - karpathy
+  - demishassabis
+  - emollick
+  - AravSrinivas
+  - satyanadella
+  - mustafasuleyman
+  - gdb
+  - fchollet
+  - DrJimFan
+  - pmarca
+  - paulg
+  - levelsio
+  - JeffDean
+  - tszzl
+
+# Topics to keep. Anything outside them is ignored.
+topics:
+  - AI models, AGI timelines, benchmarks
+  - AI companies, funding, launches
+  - chips, compute, data centers
+  - consumer tech, devices, platforms
+  - software jobs and automation
+
+# Besides the accounts above, the bot also searches X by these phrases
+# and keeps predictions from accounts with 50k+ followers.
+discovery_phrases:
+  - "by 2027"
+  - "by end of next year"
+  - "I predict"
+  - "mark my words"
+  - "within 12 months"
+discovery_min_followers: 50000
+
+# Daily cap, so the run fits the weekly Grok Bot usage.
+max_new_predictions_per_day: 15

@@ -1,0 +1,191 @@
+{
+ "checked_at": "2026-12-07",
+ "verdicts": [
+  {
+   "post_url": "https://x.com/example_oracle/status/1001",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/example_oracle/status/1002",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/example_oracle/status/1003",
+   "verdict": "wrong",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/example_oracle/status/1004",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/example_oracle/status/1005",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/example_oracle/status/1006",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/example_oracle/status/1007",
+   "verdict": "wrong",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/example_oracle/status/1008",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/example_oracle/status/1009",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/demo_skeptic/status/1010",
+   "verdict": "unclear",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/demo_skeptic/status/1011",
+   "verdict": "wrong",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/demo_skeptic/status/1012",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/demo_skeptic/status/1013",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/demo_skeptic/status/1014",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/demo_skeptic/status/1015",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/demo_skeptic/status/1016",
+   "verdict": "unclear",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/sample_analyst/status/1017",
+   "verdict": "wrong",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/sample_analyst/status/1018",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/sample_analyst/status/1019",
+   "verdict": "wrong",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/sample_analyst/status/1020",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/sample_analyst/status/1021",
+   "verdict": "unclear",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/sample_analyst/status/1022",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/test_futurist/status/1023",
+   "verdict": "wrong",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/test_futurist/status/1024",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/test_futurist/status/1025",
+   "verdict": "wrong",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/test_futurist/status/1026",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/test_futurist/status/1027",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/mock_vc/status/1028",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/mock_vc/status/1029",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/placeholder_dev/status/1030",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  },
+  {
+   "post_url": "https://x.com/placeholder_dev/status/1031",
+   "verdict": "right",
+   "evidence_url": "https://example.org/source",
+   "note": "Demo verdict, not a real event."
+  }
+ ]
+}

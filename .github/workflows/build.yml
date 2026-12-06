@@ -1,0 +1,47 @@
+name: build leaderboard
+
+on:
+  push:
+    branches: [main]
+    paths: ["data/**", "scripts/**", "tests/**"]
+  schedule:
+    - cron: "17 5 * * *"   # daily, so overdue statuses refresh even on quiet days
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-leaderboard
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Test
+        run: |
+          pip install pytest
+          pytest -q
+
+      - name: Build docs/data.json
+        run: python scripts/build.py
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- docs/data.json; then
+            echo "no changes"
+            exit 0
+          fi
+          git config user.name "leaderboard-bot"
+          git config user.email "leaderboard-bot@users.noreply.github.com"
+          git add docs/data.json
+          git commit -m "build: refresh leaderboard"
+          git pull --rebase origin main
+          git push

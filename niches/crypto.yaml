@@ -1,0 +1,19 @@
+# Niche: crypto. Switched off for now.
+# To turn on: set enabled: true and fill in accounts. Nothing else changes.
+
+name: crypto
+enabled: false
+
+accounts: []
+
+topics:
+  - BTC and ETH price calls with a date
+  - ETF approvals, regulation
+  - exchange and protocol events
+
+discovery_phrases:
+  - "by end of year"
+  - "price target"
+discovery_min_followers: 50000
+
+max_new_predictions_per_day: 10

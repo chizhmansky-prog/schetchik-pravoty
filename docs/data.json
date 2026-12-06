@@ -1,0 +1,18 @@
+{
+ "generated_at": "2026-12-06T23:15:19Z",
+ "min_resolved": 3,
+ "niches": [],
+ "stats": {
+  "predictions": 0,
+  "right": 0,
+  "wrong": 0,
+  "unclear": 0,
+  "pending": 0,
+  "overdue": 0,
+  "authors": 0,
+  "last_collected": null
+ },
+ "leaderboard": [],
+ "predictions": [],
+ "warnings": []
+}
