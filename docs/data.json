@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-19T21:26:19Z",
+ "generated_at": "2026-12-19T22:02:38Z",
  "min_resolved": 3,
  "niches": [
   "releases",
   "tech"
  ],
  "stats": {
-  "predictions": 56,
+  "predictions": 61,
   "right": 28,
   "wrong": 7,
   "late": 12,
   "unclear": 9,
-  "pending": 0,
+  "pending": 5,
   "overdue": 0,
-  "authors": 20,
+  "authors": 22,
   "last_collected": "2026-12-19"
  },
  "leaderboard": [
@@ -88,12 +88,12 @@
     "releases",
     "tech"
    ],
-   "total": 8,
+   "total": 9,
    "right": 2,
    "wrong": 4,
    "late": 1,
    "unclear": 1,
-   "pending": 0,
+   "pending": 1,
    "resolved": 7,
    "accuracy": 0.286,
    "score": 0.0822,
@@ -104,12 +104,12 @@
    "niches": [
     "tech"
    ],
-   "total": 3,
+   "total": 4,
    "right": 1,
    "wrong": 0,
    "late": 2,
    "unclear": 0,
-   "pending": 0,
+   "pending": 1,
    "resolved": 3,
    "accuracy": 0.333,
    "score": 0.0615,
@@ -324,7 +324,40 @@
    "ranked": false
   },
   {
+   "author": "@michaelnicollsx",
+   "niches": [
+    "releases"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@satyanadella",
+   "niches": [
+    "releases",
+    "tech"
+   ],
+   "total": 2,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 1,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@tszzl",
    "niches": [
     "tech"
    ],
@@ -332,8 +365,8 @@
    "right": 0,
    "wrong": 0,
    "late": 0,
-   "unclear": 1,
-   "pending": 0,
+   "unclear": 0,
+   "pending": 1,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -341,6 +374,71 @@
   }
  ],
  "predictions": [
+  {
+   "id": "x:2134323388844011738",
+   "niche": "releases",
+   "author": "@michaelnicollsx",
+   "post_url": "https://x.com/michaelnicollsx/status/2134323388844011738",
+   "posted_at": "2026-12-19",
+   "claim": "Starlink will begin providing near-gigabit speeds to consumers and enterprises in 2027.",
+   "quote": "Starlink will begin providing near-gigabit speeds to consumers and enterprises starting in 2027.",
+   "deadline": "2027-12-31",
+   "collected_at": "2026-12-19",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2133743338071212488",
+   "niche": "releases",
+   "author": "@elonmusk",
+   "post_url": "https://x.com/elonmusk/status/2133743338071212488",
+   "posted_at": "2026-12-18",
+   "claim": "xAI will release Grok 4.8 (Grok 1.7T) by the end of next week (December 27, 2026).",
+   "quote": "Grok 1.7T is in RL and releases next week as Grok 4.8.",
+   "deadline": "2026-12-27",
+   "collected_at": "2026-12-19",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2133971370824650921",
+   "niche": "releases",
+   "author": "@satyanadella",
+   "post_url": "https://x.com/satyanadella/status/2133971370824650921",
+   "posted_at": "2026-12-18",
+   "claim": "Microsoft will transition its critical products and services to post-quantum cryptography by the end of 2027.",
+   "quote": "we’re accelerating our transition to post-quantum cryptography for our critical products and services by the end of 2027",
+   "deadline": "2027-12-31",
+   "collected_at": "2026-12-19",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2134008238320283663",
+   "niche": "tech",
+   "author": "@AravSrinivas",
+   "post_url": "https://x.com/AravSrinivas/status/2134008238320283663",
+   "posted_at": "2026-12-18",
+   "claim": "Within three years (by December 2029), there will be 10 to 100 times more AI agents ('AI Teammates') than human knowledge workers worldwide.",
+   "quote": "In the next two to three years, the world will have 10-100x more AI Teammates than human knowledge workers",
+   "deadline": "2029-12-18",
+   "collected_at": "2026-12-19",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2133508914104987868",
+   "niche": "tech",
+   "author": "@tszzl",
+   "post_url": "https://x.com/tszzl/status/2133508914104987868",
+   "posted_at": "2026-12-17",
+   "claim": "AI systems will achieve major model-driven autonomous breakthroughs in deep learning research and capabilities widely regarded as superintelligence by the end of 2027.",
+   "quote": "next year will see autonomous research in the way that matters (huge breakthroughs in deep learning that were primarily model driven) and something that many will defensibly call superintelligence.",
+   "deadline": "2027-12-31",
+   "collected_at": "2026-12-19",
+   "status": "pending",
+   "verdict": null
+  },
   {
    "id": "x:1983651375449076215",
    "niche": "releases",
