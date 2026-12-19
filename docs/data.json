@@ -1,19 +1,1354 @@
 {
- "generated_at": "2026-12-19T21:13:34Z",
+ "generated_at": "2026-12-19T21:26:19Z",
  "min_resolved": 3,
- "niches": [],
+ "niches": [
+  "releases",
+  "tech"
+ ],
  "stats": {
-  "predictions": 0,
-  "right": 0,
-  "wrong": 0,
-  "late": 0,
-  "unclear": 0,
+  "predictions": 56,
+  "right": 28,
+  "wrong": 7,
+  "late": 12,
+  "unclear": 9,
   "pending": 0,
   "overdue": 0,
-  "authors": 0,
-  "last_collected": null
+  "authors": 20,
+  "last_collected": "2026-12-19"
  },
- "leaderboard": [],
- "predictions": [],
+ "leaderboard": [
+  {
+   "author": "@Google",
+   "niches": [
+    "releases"
+   ],
+   "total": 3,
+   "right": 3,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 0,
+   "resolved": 3,
+   "accuracy": 1.0,
+   "score": 0.4385,
+   "ranked": true
+  },
+  {
+   "author": "@sama",
+   "niches": [
+    "releases",
+    "tech"
+   ],
+   "total": 7,
+   "right": 5,
+   "wrong": 0,
+   "late": 1,
+   "unclear": 1,
+   "pending": 0,
+   "resolved": 6,
+   "accuracy": 0.833,
+   "score": 0.4365,
+   "ranked": true
+  },
+  {
+   "author": "@fchollet",
+   "niches": [
+    "tech"
+   ],
+   "total": 3,
+   "right": 2,
+   "wrong": 1,
+   "late": 0,
+   "unclear": 0,
+   "pending": 0,
+   "resolved": 3,
+   "accuracy": 0.667,
+   "score": 0.2077,
+   "ranked": true
+  },
+  {
+   "author": "@GaryMarcus",
+   "niches": [
+    "tech"
+   ],
+   "total": 5,
+   "right": 2,
+   "wrong": 1,
+   "late": 0,
+   "unclear": 2,
+   "pending": 0,
+   "resolved": 3,
+   "accuracy": 0.667,
+   "score": 0.2077,
+   "ranked": true
+  },
+  {
+   "author": "@elonmusk",
+   "niches": [
+    "releases",
+    "tech"
+   ],
+   "total": 8,
+   "right": 2,
+   "wrong": 4,
+   "late": 1,
+   "unclear": 1,
+   "pending": 0,
+   "resolved": 7,
+   "accuracy": 0.286,
+   "score": 0.0822,
+   "ranked": true
+  },
+  {
+   "author": "@AravSrinivas",
+   "niches": [
+    "tech"
+   ],
+   "total": 3,
+   "right": 1,
+   "wrong": 0,
+   "late": 2,
+   "unclear": 0,
+   "pending": 0,
+   "resolved": 3,
+   "accuracy": 0.333,
+   "score": 0.0615,
+   "ranked": true
+  },
+  {
+   "author": "@SpaceX",
+   "niches": [
+    "releases"
+   ],
+   "total": 3,
+   "right": 0,
+   "wrong": 0,
+   "late": 3,
+   "unclear": 0,
+   "pending": 0,
+   "resolved": 3,
+   "accuracy": 0.0,
+   "score": 0.0,
+   "ranked": true
+  },
+  {
+   "author": "@GoogleDeepMind",
+   "niches": [
+    "releases"
+   ],
+   "total": 3,
+   "right": 2,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 1,
+   "pending": 0,
+   "resolved": 2,
+   "accuracy": 1.0,
+   "score": 0.3424,
+   "ranked": false
+  },
+  {
+   "author": "@OpenAI",
+   "niches": [
+    "releases"
+   ],
+   "total": 2,
+   "right": 2,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 0,
+   "resolved": 2,
+   "accuracy": 1.0,
+   "score": 0.3424,
+   "ranked": false
+  },
+  {
+   "author": "@sundarpichai",
+   "niches": [
+    "releases"
+   ],
+   "total": 2,
+   "right": 2,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 0,
+   "resolved": 2,
+   "accuracy": 1.0,
+   "score": 0.3424,
+   "ranked": false
+  },
+  {
+   "author": "@tim_cook",
+   "niches": [
+    "releases"
+   ],
+   "total": 2,
+   "right": 2,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 0,
+   "resolved": 2,
+   "accuracy": 1.0,
+   "score": 0.3424,
+   "ranked": false
+  },
+  {
+   "author": "@Meta",
+   "niches": [
+    "releases"
+   ],
+   "total": 1,
+   "right": 1,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 0,
+   "resolved": 1,
+   "accuracy": 1.0,
+   "score": 0.2065,
+   "ranked": false
+  },
+  {
+   "author": "@ylecun",
+   "niches": [
+    "tech"
+   ],
+   "total": 2,
+   "right": 1,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 1,
+   "pending": 0,
+   "resolved": 1,
+   "accuracy": 1.0,
+   "score": 0.2065,
+   "ranked": false
+  },
+  {
+   "author": "@AnthropicAI",
+   "niches": [
+    "releases"
+   ],
+   "total": 3,
+   "right": 1,
+   "wrong": 1,
+   "late": 0,
+   "unclear": 1,
+   "pending": 0,
+   "resolved": 2,
+   "accuracy": 0.5,
+   "score": 0.0945,
+   "ranked": false
+  },
+  {
+   "author": "@gdb",
+   "niches": [
+    "tech"
+   ],
+   "total": 2,
+   "right": 1,
+   "wrong": 0,
+   "late": 1,
+   "unclear": 0,
+   "pending": 0,
+   "resolved": 2,
+   "accuracy": 0.5,
+   "score": 0.0945,
+   "ranked": false
+  },
+  {
+   "author": "@nvidia",
+   "niches": [
+    "releases"
+   ],
+   "total": 2,
+   "right": 1,
+   "wrong": 0,
+   "late": 1,
+   "unclear": 0,
+   "pending": 0,
+   "resolved": 2,
+   "accuracy": 0.5,
+   "score": 0.0945,
+   "ranked": false
+  },
+  {
+   "author": "@Apple",
+   "niches": [
+    "releases"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 1,
+   "unclear": 0,
+   "pending": 0,
+   "resolved": 1,
+   "accuracy": 0.0,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@Microsoft",
+   "niches": [
+    "releases"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 1,
+   "unclear": 0,
+   "pending": 0,
+   "resolved": 1,
+   "accuracy": 0.0,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@Tesla",
+   "niches": [
+    "releases"
+   ],
+   "total": 2,
+   "right": 0,
+   "wrong": 0,
+   "late": 1,
+   "unclear": 1,
+   "pending": 0,
+   "resolved": 1,
+   "accuracy": 0.0,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@satyanadella",
+   "niches": [
+    "tech"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 1,
+   "pending": 0,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  }
+ ],
+ "predictions": [
+  {
+   "id": "x:1983651375449076215",
+   "niche": "releases",
+   "author": "@sundarpichai",
+   "post_url": "https://x.com/sundarpichai/status/1983651375449076215",
+   "posted_at": "2025-10-29",
+   "claim": "Google will release Gemini 3 before the end of 2025.",
+   "quote": "Looking forward to the Gemini 3 release later this year!",
+   "deadline": "2025-12-31",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://blog.google/products-and-platforms/products/gemini/gemini-3/",
+    "note": "Google released Gemini 3 on November 18, 2025."
+   }
+  },
+  {
+   "id": "x:1967994684912865510",
+   "niche": "releases",
+   "author": "@GoogleDeepMind",
+   "post_url": "https://x.com/GoogleDeepMind/status/1967994684912865510",
+   "posted_at": "2025-09-16",
+   "claim": "Google will release the Edit with AI feature on YouTube Shorts and YouTube Create before the end of 2025.",
+   "quote": "Dropping on @YouTube Shorts and the YouTube Create app later this year.",
+   "deadline": "2025-12-31",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://support.google.com/youtube/thread/385106781/introducing-edit-with-ai-a-new-tool-that-makes-shorts-creation-easier-more-efficient?hl=en",
+    "note": "YouTube rolled out Edit with AI for Shorts creators in late 2025."
+   }
+  },
+  {
+   "id": "x:1958922390731464805",
+   "niche": "tech",
+   "author": "@sama",
+   "post_url": "https://x.com/sama/status/1958922390731464805",
+   "posted_at": "2025-08-22",
+   "claim": "OpenAI will open its first office in India before the end of 2025.",
+   "quote": "we are opening our first office in india later this year!",
+   "deadline": "2025-12-31",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://enterpriseai.economictimes.indiatimes.com/amp/news/industry/openai-launches-first-office-in-india-amidst-growing-ai-demand/125267165",
+    "note": "OpenAI opened its first India office in New Delhi in late 2025."
+   }
+  },
+  {
+   "id": "x:1949938925163962634",
+   "niche": "releases",
+   "author": "@elonmusk",
+   "post_url": "https://x.com/elonmusk/status/1949938925163962634",
+   "posted_at": "2025-07-28",
+   "claim": "SpaceX Starship will launch its next flight test in August 2025.",
+   "quote": "Starship launches again next month",
+   "deadline": "2025-08-31",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://en.wikipedia.org/wiki/Starship_flight_test_10",
+    "note": "Starship Flight 10 launched on August 26, 2025."
+   }
+  },
+  {
+   "id": "x:1949898502688903593",
+   "niche": "releases",
+   "author": "@AnthropicAI",
+   "post_url": "https://x.com/AnthropicAI/status/1949898502688903593",
+   "posted_at": "2025-07-28",
+   "claim": "Anthropic will roll out new weekly rate limits for Claude Pro and Max subscribers by the end of August 2025.",
+   "quote": "We're rolling out new weekly rate limits for Claude Pro and Max in late August.",
+   "deadline": "2025-08-31",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.neowin.net/news/claude-code-gets-throttled-as-anthropic-rolls-out-fresh-usage-caps/",
+    "note": "Anthropic rolled out new weekly rate limits for Claude Pro and Max subscribers on August 28, 2025."
+   }
+  },
+  {
+   "id": "x:1947057625780396512",
+   "niche": "tech",
+   "author": "@sama",
+   "post_url": "https://x.com/sama/status/1947057625780396512",
+   "posted_at": "2025-07-20",
+   "claim": "OpenAI will bring well over 1 million GPUs online by the end of 2025.",
+   "quote": "we will cross well over 1 million GPUs brought online by the end of this year!",
+   "deadline": "2025-12-31",
+   "collected_at": "2026-12-19",
+   "status": "unclear",
+   "verdict": {
+    "verdict": "unclear",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.tomshardware.com/tech-industry/sam-altman-teases-100-million-gpu-scale-for-openai-that-could-cost-usd3-trillion-chatgpt-maker-to-cross-well-over-1-million-by-end-of-year",
+    "note": "OpenAI did not publish an audited year-end GPU count confirming whether it crossed 1 million GPUs online by December 31, 2025."
+   }
+  },
+  {
+   "id": "x:1947062711772488063",
+   "niche": "tech",
+   "author": "@GaryMarcus",
+   "post_url": "https://x.com/GaryMarcus/status/1947062711772488063",
+   "posted_at": "2025-07-20",
+   "claim": "OpenAI's experimental IMO gold-medal AI model will not be publicly released in 2025.",
+   "quote": "A different 'experimental' model did. That model probably won't come out this year.",
+   "deadline": "2025-12-31",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://arstechnica.com/ai/2025/07/openai-jumps-gun-on-international-math-olympiad-gold-medal-announcement/",
+    "note": "OpenAI stated the experimental IMO gold-medal model would not ship for months and did not release it publicly in 2025."
+   }
+  },
+  {
+   "id": "x:1946359308792606842",
+   "niche": "tech",
+   "author": "@GaryMarcus",
+   "post_url": "https://x.com/GaryMarcus/status/1946359308792606842",
+   "posted_at": "2025-07-18",
+   "claim": "World-class AI mathematicians will not emerge within one year of July 2025.",
+   "quote": "world-class AI mathematicians will NOT emerge in the next year",
+   "deadline": "2026-07-18",
+   "collected_at": "2026-12-19",
+   "status": "unclear",
+   "verdict": {
+    "verdict": "unclear",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://reuters.com/world/asia-pacific/google-openais-ai-models-win-milestone-gold-global-math-competition-2025-07-21",
+    "note": "AI models achieved IMO gold-medal scores in July 2025, but whether that constitutes 'world-class AI mathematicians' is subjective."
+   }
+  },
+  {
+   "id": "x:1932499109329654033",
+   "niche": "releases",
+   "author": "@Google",
+   "post_url": "https://x.com/Google/status/1932499109329654033",
+   "posted_at": "2025-06-10",
+   "claim": "Android 16 will roll out to non-Pixel phone brands before the end of 2025.",
+   "quote": "Android 16 launches today on Pixel devices, and will be rolling out to other phone brands later this year.",
+   "deadline": "2025-12-31",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://9to5google.com/2025/09/15/samsung-galaxy-android-16-one-ui-8-initial-list/",
+    "note": "Samsung began rolling out Android 16 (One UI 8) to Galaxy devices in September 2025."
+   }
+  },
+  {
+   "id": "x:1930689309860045184",
+   "niche": "releases",
+   "author": "@elonmusk",
+   "post_url": "https://x.com/elonmusk/status/1930689309860045184",
+   "posted_at": "2025-06-05",
+   "claim": "Tesla will start bringing the Dojo 2 AI training supercomputer online before the end of 2025.",
+   "quote": "We start bringing Dojo 2 online later this year.",
+   "deadline": "2025-12-31",
+   "collected_at": "2026-12-19",
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://techcrunch.com/2025/08/11/elon-musk-confirms-shutdown-of-tesla-dojo-an-evolutionary-dead-end/",
+    "note": "Tesla dissolved its Dojo supercomputer team in August 2025 instead of bringing Dojo 2 online."
+   }
+  },
+  {
+   "id": "x:1929950051415273504",
+   "niche": "tech",
+   "author": "@elonmusk",
+   "post_url": "https://x.com/elonmusk/status/1929950051415273504",
+   "posted_at": "2025-06-03",
+   "claim": "SpaceX annual revenue in 2025 will reach approximately $15.5 billion.",
+   "quote": "SpaceX revenue this year will be ~$15.5B, of which NASA is ~$1.1B.",
+   "deadline": "2025-12-31",
+   "collected_at": "2026-12-19",
+   "status": "unclear",
+   "verdict": {
+    "verdict": "unclear",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.wsj.com/business/spacex-revenue-to-exceed-nasas-budget-in-2026-elon-musk-says-3321ea31",
+    "note": "SpaceX is private and has not published audited 2025 financials; independent estimates place 2025 revenue between $15B and $18.7B."
+   }
+  },
+  {
+   "id": "x:1927375853551235160",
+   "niche": "releases",
+   "author": "@GoogleDeepMind",
+   "post_url": "https://x.com/GoogleDeepMind/status/1927375853551235160",
+   "posted_at": "2025-05-27",
+   "claim": "Google DeepMind will release the open SignGemma sign-language translation model to the Gemma family before the end of 2025.",
+   "quote": "This open model is coming to the Gemma model family later this year",
+   "deadline": "2025-12-31",
+   "collected_at": "2026-12-19",
+   "status": "unclear",
+   "verdict": {
+    "verdict": "unclear",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://x.com/GoogleDeepMind/status/1927375853551235160",
+    "note": "No official public release announcement or model card was found confirming that SignGemma shipped in 2025."
+   }
+  },
+  {
+   "id": "x:1924898491404365884",
+   "niche": "releases",
+   "author": "@Google",
+   "post_url": "https://x.com/Google/status/1924898491404365884",
+   "posted_at": "2025-05-20",
+   "claim": "Samsung's Project Moohan, the first Android XR headset, will become available before the end of 2025.",
+   "quote": "This first Android XR device is available later this year.",
+   "deadline": "2025-12-31",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://arstechnica.com/google/2025/10/samsung-galaxy-xr-is-the-first-android-xr-headset-now-on-sale-for-1800/",
+    "note": "Samsung launched Project Moohan as the Galaxy XR headset on October 21, 2025."
+   }
+  },
+  {
+   "id": "x:1911906570835022319",
+   "niche": "tech",
+   "author": "@sama",
+   "post_url": "https://x.com/sama/status/1911906570835022319",
+   "posted_at": "2025-04-14",
+   "claim": "OpenAI will simplify and fix its AI model naming scheme by the end of summer 2025.",
+   "quote": "how about we fix our model naming by this summer",
+   "deadline": "2025-08-31",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://9to5mac.com/2025/08/08/heres-everything-openai-announced-at-its-gpt-5-event/",
+    "note": "OpenAI unified its ChatGPT model lineup under GPT-5 on August 7, 2025, simplifying its naming before summer ended."
+   }
+  },
+  {
+   "id": "x:1910797566532608035",
+   "niche": "releases",
+   "author": "@Google",
+   "post_url": "https://x.com/Google/status/1910797566532608035",
+   "posted_at": "2025-04-11",
+   "claim": "Google's 7th-generation Ironwood TPU will be available before the end of 2025.",
+   "quote": "Ironwood, our 7th-generation TPU built for inference, will be available later this year",
+   "deadline": "2025-12-31",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.constellationr.com/insights/news/google-clouds-ironwood-ready-general-availability",
+    "note": "Google Cloud's 7th-generation Ironwood TPU became generally available in November 2025."
+   }
+  },
+  {
+   "id": "x:1910019271180394954",
+   "niche": "releases",
+   "author": "@sundarpichai",
+   "post_url": "https://x.com/sundarpichai/status/1910019271180394954",
+   "posted_at": "2025-04-09",
+   "claim": "Google's 7th-generation Ironwood TPU will become available before the end of 2025.",
+   "quote": "Ironwood is coming later this year.",
+   "deadline": "2025-12-31",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.constellationr.com/insights/news/google-clouds-ironwood-ready-general-availability",
+    "note": "Google Cloud brought its 7th-generation Ironwood TPU to general availability in November 2025."
+   }
+  },
+  {
+   "id": "x:1908167621624856998",
+   "niche": "releases",
+   "author": "@sama",
+   "post_url": "https://x.com/sama/status/1908167621624856998",
+   "posted_at": "2025-04-04",
+   "claim": "OpenAI will release o3 and o4-mini within weeks and release GPT-5 within a few months.",
+   "quote": "we are going to release o3 and o4-mini after all, probably in a couple of weeks, and then do GPT-5 in a few months.",
+   "deadline": "2025-08-31",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://openai.com/index/introducing-gpt-5/",
+    "note": "OpenAI released o3 and o4-mini on April 16, 2025 and launched GPT-5 on August 7, 2025."
+   }
+  },
+  {
+   "id": "x:1906793591944646898",
+   "niche": "releases",
+   "author": "@sama",
+   "post_url": "https://x.com/sama/status/1906793591944646898",
+   "posted_at": "2025-03-31",
+   "claim": "OpenAI will release an open-weight language model with reasoning in the coming months.",
+   "quote": "we are excited to release a powerful new open-weight language model with reasoning in the coming months",
+   "deadline": "2025-09-30",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://openai.com/index/introducing-gpt-oss/",
+    "note": "OpenAI released its open-weight reasoning models gpt-oss-120b and gpt-oss-20b on August 5, 2025."
+   }
+  },
+  {
+   "id": "x:1895598258225106984",
+   "niche": "tech",
+   "author": "@elonmusk",
+   "post_url": "https://x.com/elonmusk/status/1895598258225106984",
+   "posted_at": "2025-02-28",
+   "claim": "SpaceX will achieve full reusability of Starship before the end of 2025.",
+   "quote": "There is a good chance of achieving full reusability of Starship this year.",
+   "deadline": "2025-12-31",
+   "collected_at": "2026-12-19",
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.scientificamerican.com/article/spacexs-starship-succeeds-in-final-test-flight-of-2025/",
+    "note": "SpaceX caught Super Heavy boosters but never recovered or reflowed a Starship upper stage in 2025, ending 2025 without full reusability."
+   }
+  },
+  {
+   "id": "x:1885326564977520849",
+   "niche": "releases",
+   "author": "@SpaceX",
+   "post_url": "https://x.com/SpaceX/status/1885326564977520849",
+   "posted_at": "2025-01-31",
+   "claim": "SpaceX will launch the Ax-4 private astronaut mission to the International Space Station in spring 2025.",
+   "quote": "Training is well underway for Ax-4 ... ahead of launching to the orbital lab this spring",
+   "deadline": "2025-06-20",
+   "collected_at": "2026-12-19",
+   "status": "late",
+   "verdict": {
+    "verdict": "late",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.axiomspace.com/mission-blog/ax4-launches",
+    "note": "Axiom Mission 4 launched on June 25, 2025, after the end of spring 2025."
+   }
+  },
+  {
+   "id": "x:1882493892899324227",
+   "niche": "tech",
+   "author": "@AravSrinivas",
+   "post_url": "https://x.com/AravSrinivas/status/1882493892899324227",
+   "posted_at": "2025-01-23",
+   "claim": "Perplexity Assistant will launch read access for Gmail and Google Calendar within three weeks.",
+   "quote": "Read Access for Calendar and GMail for the Perplexity Assistant: work in progress; the intention is to get it out within 3 weeks.",
+   "deadline": "2025-02-13",
+   "collected_at": "2026-12-19",
+   "status": "late",
+   "verdict": {
+    "verdict": "late",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.marktechpost.com/2025/09/22/perplexity-launches-an-ai-email-assistant-agent-for-gmail-and-outlook-aimed-at-scheduling-drafting-and-inbox-triage/",
+    "note": "Perplexity's full Gmail and Google Calendar integrations launched in September 2025, well past the three-week target."
+   }
+  },
+  {
+   "id": "x:1881375063246835910",
+   "niche": "tech",
+   "author": "@AravSrinivas",
+   "post_url": "https://x.com/AravSrinivas/status/1881375063246835910",
+   "posted_at": "2025-01-20",
+   "claim": "An open-source reasoning model at OpenAI o3 level will be released by the end of 2025.",
+   "quote": "We should fully expect an o3 level model that's open-sourced by the end of the year",
+   "deadline": "2025-12-31",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://openai.com/index/introducing-gpt-oss/",
+    "note": "Open-weight reasoning models matching o3/o4-mini-class benchmarks, including OpenAI's gpt-oss-120b, were released in 2025."
+   }
+  },
+  {
+   "id": "u:4a182b43b5c5",
+   "niche": "releases",
+   "author": "@nvidia",
+   "post_url": "https://nvidianews.nvidia.com/news/nvidia-puts-grace-blackwell-on-every-desk-and-at-every-ai-developers-fingertips",
+   "posted_at": "2025-01-06",
+   "claim": "NVIDIA's Project DIGITS personal AI supercomputer (DGX Spark) will become available starting in May 2025.",
+   "quote": "Project DIGITS will be available in May from NVIDIA and top partners",
+   "deadline": "2025-05-31",
+   "collected_at": "2026-12-19",
+   "status": "late",
+   "verdict": {
+    "verdict": "late",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://nvidianews.nvidia.com/news/nvidia-dgx-spark-arrives-for-worlds-ai-developers",
+    "note": "Originally slated for May 2025 as Project DIGITS, the renamed NVIDIA DGX Spark went on sale on October 15, 2025."
+   }
+  },
+  {
+   "id": "x:1874586247340908788",
+   "niche": "tech",
+   "author": "@GaryMarcus",
+   "post_url": "https://x.com/GaryMarcus/status/1874586247340908788",
+   "posted_at": "2025-01-01",
+   "claim": "Artificial general intelligence will not be achieved by the end of 2025.",
+   "quote": "1. We will not see artificial general intelligence this year, despite claims by Elon Musk to the contrary.",
+   "deadline": "2025-12-31",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.newscientist.com/article/2462000-openais-o3-model-aced-a-test-of-ai-reasoning-but-its-still-not-agi/",
+    "note": "No AI system achieved broadly recognized artificial general intelligence by the end of 2025."
+   }
+  },
+  {
+   "id": "x:1873930478795055297",
+   "niche": "tech",
+   "author": "@elonmusk",
+   "post_url": "https://x.com/elonmusk/status/1873930478795055297",
+   "posted_at": "2024-12-31",
+   "claim": "SpaceX will solve a truly reusable orbital heat shield for Starship in 2025.",
+   "quote": "I think SpaceX has a decent chance of solving it in 2025",
+   "deadline": "2025-12-31",
+   "collected_at": "2026-12-19",
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://techcrunch.com/2025/10/14/spacex-wraps-action-packed-starship-v2-era-as-program-moves-to-v3/",
+    "note": "SpaceX completed Starship V2 flights with ocean splashdowns in 2025 without recovering or reusing an orbital heat shield."
+   }
+  },
+  {
+   "id": "x:1870186524182229014",
+   "niche": "releases",
+   "author": "@OpenAI",
+   "post_url": "https://x.com/OpenAI/status/1870186524182229014",
+   "posted_at": "2024-12-20",
+   "claim": "OpenAI will deploy its o3-series frontier models in the first half of 2025.",
+   "quote": "We plan to deploy these models early next year",
+   "deadline": "2025-06-30",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://openai.com/index/introducing-o3-and-o4-mini/",
+    "note": "OpenAI deployed o3-mini on January 31, 2025 and full o3 on April 16, 2025."
+   }
+  },
+  {
+   "id": "x:1869439574101074041",
+   "niche": "tech",
+   "author": "@AravSrinivas",
+   "post_url": "https://x.com/AravSrinivas/status/1869439574101074041",
+   "posted_at": "2024-12-18",
+   "claim": "Perplexity will connect to Notion, Google Docs, and Slack in the first half of 2025.",
+   "quote": "Starting early next year, Perplexity will not just let you search over the web. It will connect to Notion, Docs, Slack, and more.",
+   "deadline": "2025-06-30",
+   "collected_at": "2026-12-19",
+   "status": "late",
+   "verdict": {
+    "verdict": "late",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://x.com/franktepas/status/1968050605064425500",
+    "note": "Perplexity launched its Notion and workplace app connectors in September 2025, after the first half of 2025."
+   }
+  },
+  {
+   "id": "x:1865865271728390515",
+   "niche": "tech",
+   "author": "@fchollet",
+   "post_url": "https://x.com/fchollet/status/1865865271728390515",
+   "posted_at": "2024-12-08",
+   "claim": "The ARC-AGI v2 benchmark will be released in the first half of 2025.",
+   "quote": "we'll be releasing a v2 of the benchmark early next year",
+   "deadline": "2025-06-30",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://arcprize.org/blog/announcing-arc-agi-2-and-arc-prize-2025",
+    "note": "ARC Prize released the ARC-AGI-2 benchmark on March 24, 2025."
+   }
+  },
+  {
+   "id": "x:1865096566467686909",
+   "niche": "releases",
+   "author": "@sama",
+   "post_url": "https://x.com/sama/status/1865096566467686909",
+   "posted_at": "2024-12-06",
+   "claim": "OpenAI will launch reinforcement fine-tuning publicly in Q1 2025.",
+   "quote": "today we are announcing reinforcement finetuning ... alpha program starting now, launching publicly in q1",
+   "deadline": "2025-03-31",
+   "collected_at": "2026-12-19",
+   "status": "late",
+   "verdict": {
+    "verdict": "late",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://community.openai.com/t/fine-tuning-updates-reinforcement-fine-tuning-now-available-gpt-4-1-nano-fine-tuning/1255539",
+    "note": "OpenAI launched reinforcement fine-tuning publicly on May 8, 2025, after Q1 2025."
+   }
+  },
+  {
+   "id": "x:1865142859697131774",
+   "niche": "tech",
+   "author": "@gdb",
+   "post_url": "https://x.com/gdb/status/1865142859697131774",
+   "posted_at": "2024-12-06",
+   "claim": "OpenAI will launch reinforcement fine-tuning for custom domain models in Q1 2025.",
+   "quote": "Build a custom model for your domain, using a small amount of expert data. In alpha now, for launch in first quarter next year.",
+   "deadline": "2025-03-31",
+   "collected_at": "2026-12-19",
+   "status": "late",
+   "verdict": {
+    "verdict": "late",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://community.openai.com/t/fine-tuning-updates-reinforcement-fine-tuning-now-available-gpt-4-1-nano-fine-tuning/1255539",
+    "note": "OpenAI launched reinforcement fine-tuning publicly with o4-mini on May 8, 2025, missing the Q1 2025 target."
+   }
+  },
+  {
+   "id": "x:1861825141581152440",
+   "niche": "tech",
+   "author": "@elonmusk",
+   "post_url": "https://x.com/elonmusk/status/1861825141581152440",
+   "posted_at": "2024-11-27",
+   "claim": "SpaceX Falcon rockets will complete more than 150 flights in 2025.",
+   "quote": "And next year, Falcon is aiming for >150 flights!",
+   "deadline": "2025-12-31",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.space.com/space-exploration/private-spaceflight/spacex-shatters-its-rocket-launch-record-yet-again-167-orbital-flights-in-2025",
+    "note": "SpaceX completed 165 Falcon 9 orbital flights in 2025, exceeding the 150-flight target."
+   }
+  },
+  {
+   "id": "x:1849180540408041859",
+   "niche": "releases",
+   "author": "@Tesla",
+   "post_url": "https://x.com/Tesla/status/1849180540408041859",
+   "posted_at": "2024-10-23",
+   "claim": "Tesla will begin launching new vehicles, including more affordable models, in the first half of 2025.",
+   "quote": "Preparations for new vehicles remain underway (including more affordable models), which we'll begin launching in the first half of 2025",
+   "deadline": "2025-06-30",
+   "collected_at": "2026-12-19",
+   "status": "late",
+   "verdict": {
+    "verdict": "late",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.businessinsider.com/tesla-model-y-3-standard-price-release-date-2025-10",
+    "note": "Tesla delayed its more affordable models past H1 2025 and revealed lower-cost Standard trims of Model Y and Model 3 on October 7, 2025."
+   }
+  },
+  {
+   "id": "u:c557843b511d",
+   "niche": "releases",
+   "author": "@Microsoft",
+   "post_url": "https://blogs.windows.com/windowsexperience/2024/10/01/new-experiences-coming-to-copilot-pcs-and-windows-11/",
+   "posted_at": "2024-10-01",
+   "claim": "Microsoft will begin rolling out the Windows Recall preview on Copilot+ PCs to Windows Insiders in October 2024.",
+   "quote": "Recall will begin rolling out to Windows Insiders on Copilot+ PCs starting in October",
+   "deadline": "2024-10-31",
+   "collected_at": "2026-12-19",
+   "status": "late",
+   "verdict": {
+    "verdict": "late",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.theverge.com/2024/10/31/24284572/microsoft-recall-delay-december-windows-insider-testing",
+    "note": "Microsoft delayed the Windows Insider Recall preview on October 31, 2024 to December 2024, with general release arriving in April 2025."
+   }
+  },
+  {
+   "id": "u:563cf71b25d5",
+   "niche": "releases",
+   "author": "@Meta",
+   "post_url": "https://about.fb.com/news/2024/09/meta-quest-3s-our-most-affordable-mixed-reality-headset/",
+   "posted_at": "2024-09-25",
+   "claim": "Meta will launch the Meta Quest 3S mixed reality headset on October 15, 2024.",
+   "quote": "Meta Quest 3S launches October 15, 2024.",
+   "deadline": "2024-10-15",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://en.wikipedia.org/wiki/Meta_Quest_3S",
+    "note": "Meta Quest 3S launched on schedule on October 15, 2024."
+   }
+  },
+  {
+   "id": "x:1837152238579380499",
+   "niche": "releases",
+   "author": "@nvidia",
+   "post_url": "https://x.com/nvidia/status/1837152238579380499",
+   "posted_at": "2024-09-20",
+   "claim": "All NVIDIA operations will run on 100% renewable energy by the end of January 2025.",
+   "quote": "By end of January, all NVIDIA operations will run on renewable energy.",
+   "deadline": "2025-01-31",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.datacenterdynamics.com/en/news/nvidia-reaches-100-percent-renewable-energy-target/",
+    "note": "NVIDIA confirmed in its 2025 sustainability report that it achieved 100% renewable electricity across operations for FY2025 (ended January 2025)."
+   }
+  },
+  {
+   "id": "x:1836824020337185131",
+   "niche": "tech",
+   "author": "@GaryMarcus",
+   "post_url": "https://x.com/GaryMarcus/status/1836824020337185131",
+   "posted_at": "2024-09-19",
+   "claim": "Reliable general-purpose AI agents will not arrive by the end of 2025.",
+   "quote": "Reliable general-purpose AI agents won't come in 2024 Reliable general-purpose AI agents won't come in 2025",
+   "deadline": "2025-12-31",
+   "collected_at": "2026-12-19",
+   "status": "unclear",
+   "verdict": {
+    "verdict": "unclear",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://arstechnica.com/ai/2025/08/openai-launches-gpt-5-free-to-all-chatgpt-users/",
+    "note": "General-purpose AI agent products launched in 2025, but whether they qualify as 'reliable' lacks an objective public standard."
+   }
+  },
+  {
+   "id": "x:1836448996925063413",
+   "niche": "releases",
+   "author": "@GoogleDeepMind",
+   "post_url": "https://x.com/GoogleDeepMind/status/1836448996925063413",
+   "posted_at": "2024-09-18",
+   "claim": "Google DeepMind will enable 6-second standalone Veo video clips in YouTube Shorts Dream Screen in the first half of 2025.",
+   "quote": "Early next year, we're also making it possible to create 6 second standalone video clips.",
+   "deadline": "2025-06-30",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://techcrunch.com/2025/02/13/youtube-shorts-adds-veo-2-so-creators-can-make-gen-ai-videos/",
+    "note": "YouTube Shorts launched Veo 2 in Dream Screen for standalone AI video clips on February 13, 2025."
+   }
+  },
+  {
+   "id": "x:1833301864844349463",
+   "niche": "releases",
+   "author": "@tim_cook",
+   "post_url": "https://x.com/tim_cook/status/1833301864844349463",
+   "posted_at": "2024-09-10",
+   "claim": "Apple will launch the AirPods Pro 2 Hearing Aid feature in fall 2024.",
+   "quote": "introduce a first-of-its-kind Hearing Aid feature, coming this fall with AirPods Pro 2",
+   "deadline": "2024-12-21",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.phonearena.com/news/apple-adds-hearing-aid-and-health-features-to-airpods-pro-2-via-ios-18.1-software-update_id164198",
+    "note": "Apple released the AirPods Pro 2 Hearing Aid feature with iOS 18.1 in October 2024."
+   }
+  },
+  {
+   "id": "x:1831348825341981042",
+   "niche": "releases",
+   "author": "@AnthropicAI",
+   "post_url": "https://x.com/AnthropicAI/status/1831348825341981042",
+   "posted_at": "2024-09-04",
+   "claim": "Anthropic will make Claude's native GitHub integration more broadly available before the end of 2024.",
+   "quote": "We plan to make it more broadly available later this year.",
+   "deadline": "2024-12-31",
+   "collected_at": "2026-12-19",
+   "status": "unclear",
+   "verdict": {
+    "verdict": "unclear",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://claude.com/docs/connectors/github",
+    "note": "Anthropic's GitHub integration is broadly available now, but public sources do not confirm whether broad rollout finished before December 31, 2024."
+   }
+  },
+  {
+   "id": "x:1803790691199336484",
+   "niche": "releases",
+   "author": "@AnthropicAI",
+   "post_url": "https://x.com/AnthropicAI/status/1803790691199336484",
+   "posted_at": "2024-06-20",
+   "claim": "Anthropic will release both Claude 3.5 Haiku and Claude 3.5 Opus before the end of 2024.",
+   "quote": "To complete the Claude 3.5 model family, we'll be releasing Claude 3.5 Haiku and Claude 3.5 Opus later this year.",
+   "deadline": "2024-12-31",
+   "collected_at": "2026-12-19",
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://arstechnica.com/ai/2024/11/anthropic-raises-eyebrows-with-haiku-price-hike-citing-increased-intelligence/",
+    "note": "Anthropic released Claude 3.5 Haiku in late 2024, but Claude 3.5 Opus was never released."
+   }
+  },
+  {
+   "id": "x:1801367670186520759",
+   "niche": "releases",
+   "author": "@Tesla",
+   "post_url": "https://x.com/Tesla/status/1801367670186520759",
+   "posted_at": "2024-06-13",
+   "claim": "Tesla will ramp Cybertruck production to 2,500 units per week by the end of 2024.",
+   "quote": "Our goal is to ramp production to 2500 units/week by end of year",
+   "deadline": "2024-12-31",
+   "collected_at": "2026-12-19",
+   "status": "unclear",
+   "verdict": {
+    "verdict": "unclear",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.torquenews.com/11826/elon-musk-confirms-cybertruck-starting-price-will-go-down-20k-next-quarter-production-will-be",
+    "note": "Tesla does not report model-specific weekly Cybertruck production rates in official filings, so reaching 2,500/week by year-end 2024 cannot be confirmed."
+   }
+  },
+  {
+   "id": "x:1800644449975803986",
+   "niche": "tech",
+   "author": "@fchollet",
+   "post_url": "https://x.com/fchollet/status/1800644449975803986",
+   "posted_at": "2024-06-11",
+   "claim": "State-of-the-art performance on the ARC-AGI benchmark will reach at least 45% by the end of 2024.",
+   "quote": "I would be disappointed if we don't get to at least 45% (maybe even 50!) by the end of the year",
+   "deadline": "2024-12-31",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://arcprize.org/blog/arc-prize-2024-winners-technical-report",
+    "note": "ARC Prize 2024 winners reached 53.5% in November 2024 and OpenAI's o3 scored above 75% in December 2024, exceeding 45%."
+   }
+  },
+  {
+   "id": "x:1800240380220473552",
+   "niche": "releases",
+   "author": "@OpenAI",
+   "post_url": "https://x.com/OpenAI/status/1800240380220473552",
+   "posted_at": "2024-06-10",
+   "claim": "OpenAI and Apple will integrate ChatGPT into iOS, iPadOS, and macOS before the end of 2024.",
+   "quote": "We're partnering with Apple to integrate ChatGPT into iOS, iPadOS, and macOS—coming later this year",
+   "deadline": "2024-12-31",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.theverge.com/2024/12/11/24317119/ios-18-2-apple-intelligence-chatgpt-genmoji",
+    "note": "ChatGPT integration shipped in iOS 18.2, iPadOS 18.2, and macOS 15.2 on December 11, 2024."
+   }
+  },
+  {
+   "id": "x:1800237314360127905",
+   "niche": "releases",
+   "author": "@sama",
+   "post_url": "https://x.com/sama/status/1800237314360127905",
+   "posted_at": "2024-06-10",
+   "claim": "OpenAI will integrate ChatGPT into Apple devices before the end of 2024.",
+   "quote": "very happy to be partnering with apple to integrate chatgpt into their devices later this year!",
+   "deadline": "2024-12-31",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://techcrunch.com/2024/12/11/apple-releases-new-apple-intelligence-features-including-chatgpt-integration-with-ios-18-2/",
+    "note": "Apple rolled out ChatGPT integration across iPhone, iPad, and Mac on December 11, 2024."
+   }
+  },
+  {
+   "id": "u:901e81f39eec",
+   "niche": "releases",
+   "author": "@Apple",
+   "post_url": "https://www.apple.com/newsroom/2024/06/introducing-apple-intelligence-for-iphone-ipad-and-mac/",
+   "posted_at": "2024-06-10",
+   "claim": "Apple will roll out Apple Intelligence, including personalized Siri with onscreen awareness and in-app actions, over the course of the next year.",
+   "quote": "additional features and languages will roll out over the course of the next year.",
+   "deadline": "2025-06-30",
+   "collected_at": "2026-12-19",
+   "status": "late",
+   "verdict": {
+    "verdict": "late",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.reuters.com/technology/apple-says-some-ai-improvements-siri-delayed-2026-2025-03-07",
+    "note": "Apple delayed its personalized Siri features to 2026 in March 2025, eventually shipping Siri AI in September 2026."
+   }
+  },
+  {
+   "id": "x:1800237897871921435",
+   "niche": "tech",
+   "author": "@gdb",
+   "post_url": "https://x.com/gdb/status/1800237897871921435",
+   "posted_at": "2024-06-10",
+   "claim": "OpenAI and Apple will integrate ChatGPT into iOS, iPadOS, and macOS before the end of 2024.",
+   "quote": "We're partnering with Apple to integrate ChatGPT right into iOS, iPadOS, and macOS. Will be available later this year",
+   "deadline": "2024-12-31",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.theverge.com/2024/12/11/24317119/ios-18-2-apple-intelligence-chatgpt-genmoji",
+    "note": "Apple rolled out ChatGPT integration in iOS 18.2, iPadOS 18.2, and macOS Sequoia 15.2 on December 11, 2024."
+   }
+  },
+  {
+   "id": "x:1792981845296160791",
+   "niche": "releases",
+   "author": "@SpaceX",
+   "post_url": "https://x.com/SpaceX/status/1792981845296160791",
+   "posted_at": "2024-05-21",
+   "claim": "Starlink Direct to Cell service will go live with T-Mobile before the end of 2024.",
+   "quote": "We're excited to go live with @TMobile later this year",
+   "deadline": "2024-12-31",
+   "collected_at": "2026-12-19",
+   "status": "late",
+   "verdict": {
+    "verdict": "late",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://broadbandbreakfast.com/t-mobile-and-starlink-satellite-service-to-officially-launch-july-23/",
+    "note": "T-Mobile only opened beta registration in December 2024 and officially launched the commercial Starlink Direct to Cell service on July 23, 2025."
+   }
+  },
+  {
+   "id": "x:1785174185842769981",
+   "niche": "tech",
+   "author": "@satyanadella",
+   "post_url": "https://x.com/satyanadella/status/1785174185842769981",
+   "posted_at": "2024-04-30",
+   "claim": "Microsoft will equip 2.5 million people across Southeast Asia with AI skills by the end of 2025.",
+   "quote": "we'll equip 2.5 million people across Southeast Asia with AI skills by 2025.",
+   "deadline": "2025-12-31",
+   "collected_at": "2026-12-19",
+   "status": "unclear",
+   "verdict": {
+    "verdict": "unclear",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://news.microsoft.com/apac/2024/04/30/microsoft-announces-ai-skilling-opportunities-for-2-5-million-people-in-the-asean-region-by-2025/",
+    "note": "Microsoft pledged to train 2.5 million people in ASEAN by 2025, but no public completion audit confirmed the final number."
+   }
+  },
+  {
+   "id": "x:1779845304788955292",
+   "niche": "tech",
+   "author": "@ylecun",
+   "post_url": "https://x.com/ylecun/status/1779845304788955292",
+   "posted_at": "2024-04-15",
+   "claim": "AI will not reach and surpass human intelligence in all domains by the end of 2025.",
+   "quote": "AI will eventually reach and surpass human intelligence in all domains. But it won't happen next year.",
+   "deadline": "2025-12-31",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.newscientist.com/article/2462000-openais-o3-model-aced-a-test-of-ai-reasoning-but-its-still-not-agi/",
+    "note": "AI systems did not reach or surpass human intelligence across all domains by the end of 2025."
+   }
+  },
+  {
+   "id": "x:1776144738971693245",
+   "niche": "releases",
+   "author": "@elonmusk",
+   "post_url": "https://x.com/elonmusk/status/1776144738971693245",
+   "posted_at": "2024-04-05",
+   "claim": "SpaceX Starship Flight 4 will launch in May 2024.",
+   "quote": "Flight 4 next month",
+   "deadline": "2024-05-31",
+   "collected_at": "2026-12-19",
+   "status": "late",
+   "verdict": {
+    "verdict": "late",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.spacex.com/launches/starship-flight-4",
+    "note": "Starship Flight 4 launched on June 6, 2024, six days after the May 2024 target."
+   }
+  },
+  {
+   "id": "x:1775633866688213417",
+   "niche": "releases",
+   "author": "@SpaceX",
+   "post_url": "https://x.com/SpaceX/status/1775633866688213417",
+   "posted_at": "2024-04-03",
+   "claim": "SpaceX will launch the Polaris Dawn crewed mission to orbit in summer 2024.",
+   "quote": "ahead of launching to orbit this summer",
+   "deadline": "2024-08-31",
+   "collected_at": "2026-12-19",
+   "status": "late",
+   "verdict": {
+    "verdict": "late",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.spacex.com/launches/polarisdawn",
+    "note": "Polaris Dawn launched on September 10, 2024, after the summer 2024 deadline."
+   }
+  },
+  {
+   "id": "x:1768122987595886712",
+   "niche": "tech",
+   "author": "@GaryMarcus",
+   "post_url": "https://x.com/GaryMarcus/status/1768122987595886712",
+   "posted_at": "2024-03-14",
+   "claim": "Microsoft's market capitalization will be below $3.085 trillion at the end of 2024.",
+   "quote": "Prediction: MSFT will not still be worth $3.085T by the end of the year.",
+   "deadline": "2024-12-31",
+   "collected_at": "2026-12-19",
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.statmuse.com/money/ask/microsoft-market-cap-december-31-2024",
+    "note": "Microsoft closed December 31, 2024 with a market capitalization of about $3.10 trillion, above $3.085 trillion."
+   }
+  },
+  {
+   "id": "x:1767738797276451090",
+   "niche": "tech",
+   "author": "@elonmusk",
+   "post_url": "https://x.com/elonmusk/status/1767738797276451090",
+   "posted_at": "2024-03-13",
+   "claim": "AI will become smarter than any single human by the end of 2025.",
+   "quote": "AI will probably be smarter than any single human next year.",
+   "deadline": "2025-12-31",
+   "collected_at": "2026-12-19",
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.newscientist.com/article/2462000-openais-o3-model-aced-a-test-of-ai-reasoning-but-its-still-not-agi/",
+    "note": "Despite strong benchmark gains, no AI system achieved general intelligence surpassing any single human across all domains by the end of 2025."
+   }
+  },
+  {
+   "id": "x:1765749836903817526",
+   "niche": "tech",
+   "author": "@fchollet",
+   "post_url": "https://x.com/fchollet/status/1765749836903817526",
+   "posted_at": "2024-03-07",
+   "claim": "The total consumer and enterprise generative AI market will be around $10–12 billion by 2025.",
+   "quote": "By 2025 it might be $10-12B in total.",
+   "deadline": "2025-12-31",
+   "collected_at": "2026-12-19",
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.reuters.com/technology/openai-tops-25-billion-annualized-revenue-last-month-information-reports-2026-03-05/",
+    "note": "OpenAI alone surpassed $10B–$25B in annualized revenue by late 2025/early 2026, far exceeding a $10–12B estimate for the entire generative AI market."
+   }
+  },
+  {
+   "id": "x:1753431180861419947",
+   "niche": "tech",
+   "author": "@ylecun",
+   "post_url": "https://x.com/ylecun/status/1753431180861419947",
+   "posted_at": "2024-02-02",
+   "claim": "Meta will deploy 350,000 Nvidia H100 GPUs by the end of 2024.",
+   "quote": "AI at Meta: 350k H100s by the end of the year",
+   "deadline": "2024-12-31",
+   "collected_at": "2026-12-19",
+   "status": "unclear",
+   "verdict": {
+    "verdict": "unclear",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://www.tomshardware.com/tech-industry/meta-will-have-350000-of-nvidias-fastest-ai-gpus-by-end-of-year-buying-amds-mi300-too",
+    "note": "Meta publicly announced plans to acquire 350,000 H100 GPUs by end of 2024, but never disclosed an audited year-end deployed H100 count."
+   }
+  },
+  {
+   "id": "x:1744362067786682797",
+   "niche": "releases",
+   "author": "@tim_cook",
+   "post_url": "https://x.com/tim_cook/status/1744362067786682797",
+   "posted_at": "2024-01-08",
+   "claim": "Apple Vision Pro will become available in the United States on February 2, 2024.",
+   "quote": "Apple Vision Pro is available in the US on February 2.",
+   "deadline": "2024-02-02",
+   "collected_at": "2026-12-19",
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-19",
+    "evidence_url": "https://9to5mac.com/2024/01/08/vision-pro-launching-on-february-2-pre-orders-begin-next-week/",
+    "note": "Apple Vision Pro launched in the United States on February 2, 2024."
+   }
+  }
+ ],
  "warnings": []
 }
