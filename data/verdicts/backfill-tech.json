@@ -1,0 +1,149 @@
+{
+  "checked_at": "2026-12-19",
+  "verdicts": [
+    {
+      "post_url": "https://x.com/sama/status/1947057625780396512",
+      "verdict": "unclear",
+      "evidence_url": "https://www.tomshardware.com/tech-industry/sam-altman-teases-100-million-gpu-scale-for-openai-that-could-cost-usd3-trillion-chatgpt-maker-to-cross-well-over-1-million-by-end-of-year",
+      "note": "OpenAI did not publish an audited year-end GPU count confirming whether it crossed 1 million GPUs online by December 31, 2025."
+    },
+    {
+      "post_url": "https://x.com/sama/status/1958922390731464805",
+      "verdict": "right",
+      "evidence_url": "https://enterpriseai.economictimes.indiatimes.com/amp/news/industry/openai-launches-first-office-in-india-amidst-growing-ai-demand/125267165",
+      "note": "OpenAI opened its first India office in New Delhi in late 2025."
+    },
+    {
+      "post_url": "https://x.com/sama/status/1911906570835022319",
+      "verdict": "right",
+      "evidence_url": "https://9to5mac.com/2025/08/08/heres-everything-openai-announced-at-its-gpt-5-event/",
+      "note": "OpenAI unified its ChatGPT model lineup under GPT-5 on August 7, 2025, simplifying its naming before summer ended."
+    },
+    {
+      "post_url": "https://x.com/elonmusk/status/1929950051415273504",
+      "verdict": "unclear",
+      "evidence_url": "https://www.wsj.com/business/spacex-revenue-to-exceed-nasas-budget-in-2026-elon-musk-says-3321ea31",
+      "note": "SpaceX is private and has not published audited 2025 financials; independent estimates place 2025 revenue between $15B and $18.7B."
+    },
+    {
+      "post_url": "https://x.com/elonmusk/status/1895598258225106984",
+      "verdict": "wrong",
+      "evidence_url": "https://www.scientificamerican.com/article/spacexs-starship-succeeds-in-final-test-flight-of-2025/",
+      "note": "SpaceX caught Super Heavy boosters but never recovered or reflowed a Starship upper stage in 2025, ending 2025 without full reusability."
+    },
+    {
+      "post_url": "https://x.com/elonmusk/status/1873930478795055297",
+      "verdict": "wrong",
+      "evidence_url": "https://techcrunch.com/2025/10/14/spacex-wraps-action-packed-starship-v2-era-as-program-moves-to-v3/",
+      "note": "SpaceX completed Starship V2 flights with ocean splashdowns in 2025 without recovering or reusing an orbital heat shield."
+    },
+    {
+      "post_url": "https://x.com/elonmusk/status/1861825141581152440",
+      "verdict": "right",
+      "evidence_url": "https://www.space.com/space-exploration/private-spaceflight/spacex-shatters-its-rocket-launch-record-yet-again-167-orbital-flights-in-2025",
+      "note": "SpaceX completed 165 Falcon 9 orbital flights in 2025, exceeding the 150-flight target."
+    },
+    {
+      "post_url": "https://x.com/elonmusk/status/1767738797276451090",
+      "verdict": "wrong",
+      "evidence_url": "https://www.newscientist.com/article/2462000-openais-o3-model-aced-a-test-of-ai-reasoning-but-its-still-not-agi/",
+      "note": "Despite strong benchmark gains, no AI system achieved general intelligence surpassing any single human across all domains by the end of 2025."
+    },
+    {
+      "post_url": "https://x.com/ylecun/status/1753431180861419947",
+      "verdict": "unclear",
+      "evidence_url": "https://www.tomshardware.com/tech-industry/meta-will-have-350000-of-nvidias-fastest-ai-gpus-by-end-of-year-buying-amds-mi300-too",
+      "note": "Meta publicly announced plans to acquire 350,000 H100 GPUs by end of 2024, but never disclosed an audited year-end deployed H100 count."
+    },
+    {
+      "post_url": "https://x.com/ylecun/status/1779845304788955292",
+      "verdict": "right",
+      "evidence_url": "https://www.newscientist.com/article/2462000-openais-o3-model-aced-a-test-of-ai-reasoning-but-its-still-not-agi/",
+      "note": "AI systems did not reach or surpass human intelligence across all domains by the end of 2025."
+    },
+    {
+      "post_url": "https://x.com/GaryMarcus/status/1836824020337185131",
+      "verdict": "unclear",
+      "evidence_url": "https://arstechnica.com/ai/2025/08/openai-launches-gpt-5-free-to-all-chatgpt-users/",
+      "note": "General-purpose AI agent products launched in 2025, but whether they qualify as 'reliable' lacks an objective public standard."
+    },
+    {
+      "post_url": "https://x.com/GaryMarcus/status/1947062711772488063",
+      "verdict": "right",
+      "evidence_url": "https://arstechnica.com/ai/2025/07/openai-jumps-gun-on-international-math-olympiad-gold-medal-announcement/",
+      "note": "OpenAI stated the experimental IMO gold-medal model would not ship for months and did not release it publicly in 2025."
+    },
+    {
+      "post_url": "https://x.com/GaryMarcus/status/1946359308792606842",
+      "verdict": "unclear",
+      "evidence_url": "https://reuters.com/world/asia-pacific/google-openais-ai-models-win-milestone-gold-global-math-competition-2025-07-21",
+      "note": "AI models achieved IMO gold-medal scores in July 2025, but whether that constitutes 'world-class AI mathematicians' is subjective."
+    },
+    {
+      "post_url": "https://x.com/GaryMarcus/status/1768122987595886712",
+      "verdict": "wrong",
+      "evidence_url": "https://www.statmuse.com/money/ask/microsoft-market-cap-december-31-2024",
+      "note": "Microsoft closed December 31, 2024 with a market capitalization of about $3.10 trillion, above $3.085 trillion."
+    },
+    {
+      "post_url": "https://x.com/GaryMarcus/status/1874586247340908788",
+      "verdict": "right",
+      "evidence_url": "https://www.newscientist.com/article/2462000-openais-o3-model-aced-a-test-of-ai-reasoning-but-its-still-not-agi/",
+      "note": "No AI system achieved broadly recognized artificial general intelligence by the end of 2025."
+    },
+    {
+      "post_url": "https://x.com/AravSrinivas/status/1881375063246835910",
+      "verdict": "right",
+      "evidence_url": "https://openai.com/index/introducing-gpt-oss/",
+      "note": "Open-weight reasoning models matching o3/o4-mini-class benchmarks, including OpenAI's gpt-oss-120b, were released in 2025."
+    },
+    {
+      "post_url": "https://x.com/AravSrinivas/status/1869439574101074041",
+      "verdict": "late",
+      "evidence_url": "https://x.com/franktepas/status/1968050605064425500",
+      "note": "Perplexity launched its Notion and workplace app connectors in September 2025, after the first half of 2025."
+    },
+    {
+      "post_url": "https://x.com/AravSrinivas/status/1882493892899324227",
+      "verdict": "late",
+      "evidence_url": "https://www.marktechpost.com/2025/09/22/perplexity-launches-an-ai-email-assistant-agent-for-gmail-and-outlook-aimed-at-scheduling-drafting-and-inbox-triage/",
+      "note": "Perplexity's full Gmail and Google Calendar integrations launched in September 2025, well past the three-week target."
+    },
+    {
+      "post_url": "https://x.com/satyanadella/status/1785174185842769981",
+      "verdict": "unclear",
+      "evidence_url": "https://news.microsoft.com/apac/2024/04/30/microsoft-announces-ai-skilling-opportunities-for-2-5-million-people-in-the-asean-region-by-2025/",
+      "note": "Microsoft pledged to train 2.5 million people in ASEAN by 2025, but no public completion audit confirmed the final number."
+    },
+    {
+      "post_url": "https://x.com/gdb/status/1865142859697131774",
+      "verdict": "late",
+      "evidence_url": "https://community.openai.com/t/fine-tuning-updates-reinforcement-fine-tuning-now-available-gpt-4-1-nano-fine-tuning/1255539",
+      "note": "OpenAI launched reinforcement fine-tuning publicly with o4-mini on May 8, 2025, missing the Q1 2025 target."
+    },
+    {
+      "post_url": "https://x.com/gdb/status/1800237897871921435",
+      "verdict": "right",
+      "evidence_url": "https://www.theverge.com/2024/12/11/24317119/ios-18-2-apple-intelligence-chatgpt-genmoji",
+      "note": "Apple rolled out ChatGPT integration in iOS 18.2, iPadOS 18.2, and macOS Sequoia 15.2 on December 11, 2024."
+    },
+    {
+      "post_url": "https://x.com/fchollet/status/1800644449975803986",
+      "verdict": "right",
+      "evidence_url": "https://arcprize.org/blog/arc-prize-2024-winners-technical-report",
+      "note": "ARC Prize 2024 winners reached 53.5% in November 2024 and OpenAI's o3 scored above 75% in December 2024, exceeding 45%."
+    },
+    {
+      "post_url": "https://x.com/fchollet/status/1865865271728390515",
+      "verdict": "right",
+      "evidence_url": "https://arcprize.org/blog/announcing-arc-agi-2-and-arc-prize-2025",
+      "note": "ARC Prize released the ARC-AGI-2 benchmark on March 24, 2025."
+    },
+    {
+      "post_url": "https://x.com/fchollet/status/1765749836903817526",
+      "verdict": "wrong",
+      "evidence_url": "https://www.reuters.com/technology/openai-tops-25-billion-annualized-revenue-last-month-information-reports-2026-03-05/",
+      "note": "OpenAI alone surpassed $10B–$25B in annualized revenue by late 2025/early 2026, far exceeding a $10–12B estimate for the entire generative AI market."
+    }
+  ]
+}
