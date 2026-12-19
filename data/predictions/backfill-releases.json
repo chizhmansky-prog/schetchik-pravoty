@@ -1,0 +1,262 @@
+{
+  "collected_at": "2026-12-19",
+  "niche": "releases",
+  "predictions": [
+    {
+      "author": "@Tesla",
+      "post_url": "https://x.com/Tesla/status/1849180540408041859",
+      "posted_at": "2024-10-23",
+      "claim": "Tesla will begin launching new vehicles, including more affordable models, in the first half of 2025.",
+      "quote": "Preparations for new vehicles remain underway (including more affordable models), which we'll begin launching in the first half of 2025",
+      "deadline": "2025-06-30"
+    },
+    {
+      "author": "@Tesla",
+      "post_url": "https://x.com/Tesla/status/1801367670186520759",
+      "posted_at": "2024-06-13",
+      "claim": "Tesla will ramp Cybertruck production to 2,500 units per week by the end of 2024.",
+      "quote": "Our goal is to ramp production to 2500 units/week by end of year",
+      "deadline": "2024-12-31"
+    },
+    {
+      "author": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/1930689309860045184",
+      "posted_at": "2025-06-05",
+      "claim": "Tesla will start bringing the Dojo 2 AI training supercomputer online before the end of 2025.",
+      "quote": "We start bringing Dojo 2 online later this year.",
+      "deadline": "2025-12-31"
+    },
+    {
+      "author": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/1949938925163962634",
+      "posted_at": "2025-07-28",
+      "claim": "SpaceX Starship will launch its next flight test in August 2025.",
+      "quote": "Starship launches again next month",
+      "deadline": "2025-08-31"
+    },
+    {
+      "author": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/1776144738971693245",
+      "posted_at": "2024-04-05",
+      "claim": "SpaceX Starship Flight 4 will launch in May 2024.",
+      "quote": "Flight 4 next month",
+      "deadline": "2024-05-31"
+    },
+    {
+      "author": "@SpaceX",
+      "post_url": "https://x.com/SpaceX/status/1792981845296160791",
+      "posted_at": "2024-05-21",
+      "claim": "Starlink Direct to Cell service will go live with T-Mobile before the end of 2024.",
+      "quote": "We're excited to go live with @TMobile later this year",
+      "deadline": "2024-12-31"
+    },
+    {
+      "author": "@SpaceX",
+      "post_url": "https://x.com/SpaceX/status/1885326564977520849",
+      "posted_at": "2025-01-31",
+      "claim": "SpaceX will launch the Ax-4 private astronaut mission to the International Space Station in spring 2025.",
+      "quote": "Training is well underway for Ax-4 ... ahead of launching to the orbital lab this spring",
+      "deadline": "2025-06-20"
+    },
+    {
+      "author": "@SpaceX",
+      "post_url": "https://x.com/SpaceX/status/1775633866688213417",
+      "posted_at": "2024-04-03",
+      "claim": "SpaceX will launch the Polaris Dawn crewed mission to orbit in summer 2024.",
+      "quote": "ahead of launching to orbit this summer",
+      "deadline": "2024-08-31"
+    },
+    {
+      "author": "@OpenAI",
+      "post_url": "https://x.com/OpenAI/status/1800240380220473552",
+      "posted_at": "2024-06-10",
+      "claim": "OpenAI and Apple will integrate ChatGPT into iOS, iPadOS, and macOS before the end of 2024.",
+      "quote": "We're partnering with Apple to integrate ChatGPT into iOS, iPadOS, and macOS—coming later this year",
+      "deadline": "2024-12-31"
+    },
+    {
+      "author": "@OpenAI",
+      "post_url": "https://x.com/OpenAI/status/1870186524182229014",
+      "posted_at": "2024-12-20",
+      "claim": "OpenAI will deploy its o3-series frontier models in the first half of 2025.",
+      "quote": "We plan to deploy these models early next year",
+      "deadline": "2025-06-30"
+    },
+    {
+      "author": "@sama",
+      "post_url": "https://x.com/sama/status/1800237314360127905",
+      "posted_at": "2024-06-10",
+      "claim": "OpenAI will integrate ChatGPT into Apple devices before the end of 2024.",
+      "quote": "very happy to be partnering with apple to integrate chatgpt into their devices later this year!",
+      "deadline": "2024-12-31"
+    },
+    {
+      "author": "@sama",
+      "post_url": "https://x.com/sama/status/1865096566467686909",
+      "posted_at": "2024-12-06",
+      "claim": "OpenAI will launch reinforcement fine-tuning publicly in Q1 2025.",
+      "quote": "today we are announcing reinforcement finetuning ... alpha program starting now, launching publicly in q1",
+      "deadline": "2025-03-31"
+    },
+    {
+      "author": "@sama",
+      "post_url": "https://x.com/sama/status/1908167621624856998",
+      "posted_at": "2025-04-04",
+      "claim": "OpenAI will release o3 and o4-mini within weeks and release GPT-5 within a few months.",
+      "quote": "we are going to release o3 and o4-mini after all, probably in a couple of weeks, and then do GPT-5 in a few months.",
+      "deadline": "2025-08-31"
+    },
+    {
+      "author": "@sama",
+      "post_url": "https://x.com/sama/status/1906793591944646898",
+      "posted_at": "2025-03-31",
+      "claim": "OpenAI will release an open-weight language model with reasoning in the coming months.",
+      "quote": "we are excited to release a powerful new open-weight language model with reasoning in the coming months",
+      "deadline": "2025-09-30"
+    },
+    {
+      "author": "@AnthropicAI",
+      "post_url": "https://x.com/AnthropicAI/status/1803790691199336484",
+      "posted_at": "2024-06-20",
+      "claim": "Anthropic will release both Claude 3.5 Haiku and Claude 3.5 Opus before the end of 2024.",
+      "quote": "To complete the Claude 3.5 model family, we'll be releasing Claude 3.5 Haiku and Claude 3.5 Opus later this year.",
+      "deadline": "2024-12-31"
+    },
+    {
+      "author": "@AnthropicAI",
+      "post_url": "https://x.com/AnthropicAI/status/1949898502688903593",
+      "posted_at": "2025-07-28",
+      "claim": "Anthropic will roll out new weekly rate limits for Claude Pro and Max subscribers by the end of August 2025.",
+      "quote": "We're rolling out new weekly rate limits for Claude Pro and Max in late August.",
+      "deadline": "2025-08-31"
+    },
+    {
+      "author": "@AnthropicAI",
+      "post_url": "https://x.com/AnthropicAI/status/1831348825341981042",
+      "posted_at": "2024-09-04",
+      "claim": "Anthropic will make Claude's native GitHub integration more broadly available before the end of 2024.",
+      "quote": "We plan to make it more broadly available later this year.",
+      "deadline": "2024-12-31"
+    },
+    {
+      "author": "@GoogleDeepMind",
+      "post_url": "https://x.com/GoogleDeepMind/status/1836448996925063413",
+      "posted_at": "2024-09-18",
+      "claim": "Google DeepMind will enable 6-second standalone Veo video clips in YouTube Shorts Dream Screen in the first half of 2025.",
+      "quote": "Early next year, we're also making it possible to create 6 second standalone video clips.",
+      "deadline": "2025-06-30"
+    },
+    {
+      "author": "@GoogleDeepMind",
+      "post_url": "https://x.com/GoogleDeepMind/status/1927375853551235160",
+      "posted_at": "2025-05-27",
+      "claim": "Google DeepMind will release the open SignGemma sign-language translation model to the Gemma family before the end of 2025.",
+      "quote": "This open model is coming to the Gemma model family later this year",
+      "deadline": "2025-12-31"
+    },
+    {
+      "author": "@GoogleDeepMind",
+      "post_url": "https://x.com/GoogleDeepMind/status/1967994684912865510",
+      "posted_at": "2025-09-16",
+      "claim": "Google will release the Edit with AI feature on YouTube Shorts and YouTube Create before the end of 2025.",
+      "quote": "Dropping on @YouTube Shorts and the YouTube Create app later this year.",
+      "deadline": "2025-12-31"
+    },
+    {
+      "author": "@sundarpichai",
+      "post_url": "https://x.com/sundarpichai/status/1910019271180394954",
+      "posted_at": "2025-04-09",
+      "claim": "Google's 7th-generation Ironwood TPU will become available before the end of 2025.",
+      "quote": "Ironwood is coming later this year.",
+      "deadline": "2025-12-31"
+    },
+    {
+      "author": "@sundarpichai",
+      "post_url": "https://x.com/sundarpichai/status/1983651375449076215",
+      "posted_at": "2025-10-29",
+      "claim": "Google will release Gemini 3 before the end of 2025.",
+      "quote": "Looking forward to the Gemini 3 release later this year!",
+      "deadline": "2025-12-31"
+    },
+    {
+      "author": "@Google",
+      "post_url": "https://x.com/Google/status/1932499109329654033",
+      "posted_at": "2025-06-10",
+      "claim": "Android 16 will roll out to non-Pixel phone brands before the end of 2025.",
+      "quote": "Android 16 launches today on Pixel devices, and will be rolling out to other phone brands later this year.",
+      "deadline": "2025-12-31"
+    },
+    {
+      "author": "@Google",
+      "post_url": "https://x.com/Google/status/1910797566532608035",
+      "posted_at": "2025-04-11",
+      "claim": "Google's 7th-generation Ironwood TPU will be available before the end of 2025.",
+      "quote": "Ironwood, our 7th-generation TPU built for inference, will be available later this year",
+      "deadline": "2025-12-31"
+    },
+    {
+      "author": "@Google",
+      "post_url": "https://x.com/Google/status/1924898491404365884",
+      "posted_at": "2025-05-20",
+      "claim": "Samsung's Project Moohan, the first Android XR headset, will become available before the end of 2025.",
+      "quote": "This first Android XR device is available later this year.",
+      "deadline": "2025-12-31"
+    },
+    {
+      "author": "@nvidia",
+      "post_url": "https://x.com/nvidia/status/1837152238579380499",
+      "posted_at": "2024-09-20",
+      "claim": "All NVIDIA operations will run on 100% renewable energy by the end of January 2025.",
+      "quote": "By end of January, all NVIDIA operations will run on renewable energy.",
+      "deadline": "2025-01-31"
+    },
+    {
+      "author": "@nvidia",
+      "post_url": "https://nvidianews.nvidia.com/news/nvidia-puts-grace-blackwell-on-every-desk-and-at-every-ai-developers-fingertips",
+      "posted_at": "2025-01-06",
+      "claim": "NVIDIA's Project DIGITS personal AI supercomputer (DGX Spark) will become available starting in May 2025.",
+      "quote": "Project DIGITS will be available in May from NVIDIA and top partners",
+      "deadline": "2025-05-31"
+    },
+    {
+      "author": "@Microsoft",
+      "post_url": "https://blogs.windows.com/windowsexperience/2024/10/01/new-experiences-coming-to-copilot-pcs-and-windows-11/",
+      "posted_at": "2024-10-01",
+      "claim": "Microsoft will begin rolling out the Windows Recall preview on Copilot+ PCs to Windows Insiders in October 2024.",
+      "quote": "Recall will begin rolling out to Windows Insiders on Copilot+ PCs starting in October",
+      "deadline": "2024-10-31"
+    },
+    {
+      "author": "@tim_cook",
+      "post_url": "https://x.com/tim_cook/status/1744362067786682797",
+      "posted_at": "2024-01-08",
+      "claim": "Apple Vision Pro will become available in the United States on February 2, 2024.",
+      "quote": "Apple Vision Pro is available in the US on February 2.",
+      "deadline": "2024-02-02"
+    },
+    {
+      "author": "@tim_cook",
+      "post_url": "https://x.com/tim_cook/status/1833301864844349463",
+      "posted_at": "2024-09-10",
+      "claim": "Apple will launch the AirPods Pro 2 Hearing Aid feature in fall 2024.",
+      "quote": "introduce a first-of-its-kind Hearing Aid feature, coming this fall with AirPods Pro 2",
+      "deadline": "2024-12-21"
+    },
+    {
+      "author": "@Apple",
+      "post_url": "https://www.apple.com/newsroom/2024/06/introducing-apple-intelligence-for-iphone-ipad-and-mac/",
+      "posted_at": "2024-06-10",
+      "claim": "Apple will roll out Apple Intelligence, including personalized Siri with onscreen awareness and in-app actions, over the course of the next year.",
+      "quote": "additional features and languages will roll out over the course of the next year.",
+      "deadline": "2025-06-30"
+    },
+    {
+      "author": "@Meta",
+      "post_url": "https://about.fb.com/news/2024/09/meta-quest-3s-our-most-affordable-mixed-reality-headset/",
+      "posted_at": "2024-09-25",
+      "claim": "Meta will launch the Meta Quest 3S mixed reality headset on October 15, 2024.",
+      "quote": "Meta Quest 3S launches October 15, 2024.",
+      "deadline": "2024-10-15"
+    }
+  ]
+}
