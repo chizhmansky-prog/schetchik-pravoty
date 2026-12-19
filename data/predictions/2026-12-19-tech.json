@@ -1,0 +1,22 @@
+{
+  "collected_at": "2026-12-19",
+  "niche": "tech",
+  "predictions": [
+    {
+      "author": "@tszzl",
+      "post_url": "https://x.com/tszzl/status/2133508914104987868",
+      "posted_at": "2026-12-17",
+      "claim": "AI systems will achieve major model-driven autonomous breakthroughs in deep learning research and capabilities widely regarded as superintelligence by the end of 2027.",
+      "quote": "next year will see autonomous research in the way that matters (huge breakthroughs in deep learning that were primarily model driven) and something that many will defensibly call superintelligence.",
+      "deadline": "2027-12-31"
+    },
+    {
+      "author": "@AravSrinivas",
+      "post_url": "https://x.com/AravSrinivas/status/2134008238320283663",
+      "posted_at": "2026-12-18",
+      "claim": "Within three years (by December 2029), there will be 10 to 100 times more AI agents ('AI Teammates') than human knowledge workers worldwide.",
+      "quote": "In the next two to three years, the world will have 10-100x more AI Teammates than human knowledge workers",
+      "deadline": "2029-12-18"
+    }
+  ]
+}
