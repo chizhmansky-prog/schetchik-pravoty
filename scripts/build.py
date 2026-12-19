@@ -98,6 +98,7 @@ def _collect_predictions(data_dir: Path, warnings: list[str]) -> dict[str, dict]
                 "claim": str(item["claim"]).strip(),
                 "quote": str(item.get("quote") or "").strip() or None,
                 "deadline": item["deadline"],
+                "screenshot": str(item.get("screenshot") or "").strip() or None,
                 "collected_at": collected,
                 "status": "pending",
                 "verdict": None,
@@ -168,14 +169,19 @@ def _leaderboard(preds: list[dict]) -> list[dict]:
     return out
 
 
-def build(data_dir: Path, today: str | None = None) -> dict:
+def build(data_dir: Path, today: str | None = None, screenshots_dir: Path | None = None) -> dict:
     data_dir = Path(data_dir)
     today = today or date.today().isoformat()
+    shots_dir = Path(screenshots_dir) if screenshots_dir is not None else data_dir.resolve().parent / "docs" / "screenshots"
     warnings: list[str] = []
     preds = _collect_predictions(data_dir, warnings)
     _apply_verdicts(data_dir, preds, warnings)
     items = list(preds.values())
     for p in items:
+        if not p.get("screenshot") and shots_dir.is_dir():
+            m = STATUS_RE.search(p["post_url"])
+            if m and (shots_dir / f"{m.group(1)}.png").is_file():
+                p["screenshot"] = f"screenshots/{m.group(1)}.png"
         if p["status"] == "pending" and p["deadline"] < today:
             p["status"] = "overdue"
     items.sort(key=lambda p: (p["collected_at"], p["posted_at"]), reverse=True)

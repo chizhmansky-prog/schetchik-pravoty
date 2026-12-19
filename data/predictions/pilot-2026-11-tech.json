@@ -1,0 +1,1680 @@
+{
+  "collected_at": "2026-11-19",
+  "niche": "tech",
+  "predictions": [
+    {
+      "author": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/1975262861346951212",
+      "posted_at": "2025-10-06",
+      "claim": "Grok (xAI) will produce a movie that is at least watchable before the end of 2026.",
+      "quote": "Grok will make a movie that is at least watchable before the end of next year and really good movies in 2027 https://t.co/5Fy42WRFLM",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/1975262861346951212.png"
+    },
+    {
+      "author": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/2079758604656316619",
+      "posted_at": "2026-07-22",
+      "claim": "Before the end of 2026, Grok Imagine will produce a full-length movie of The Odyssey.",
+      "quote": "Before this year ends, Grok Imagine will make a full-length movie of The Odyssey that is historically accurate and true to the art of Homer https://t.co/bVHzUmY9WN",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2079758604656316619.png"
+    },
+    {
+      "author": "@GaryMarcus",
+      "post_url": "https://x.com/GaryMarcus/status/1777730295586001097",
+      "posted_at": "2024-04-09",
+      "claim": "AI will not be smarter than any individual human by the end of 2025.",
+      "quote": "Dear @elonmusk,\n\n$1 million says your latest prediction – that AI will be smarter than any individual human by the end of 2025 – is wrong.\n\nGame? I can suggest some rules for your approval.\n\nBest wishes,\nGary\n\nP.S. Note that in some respects (but not all)  computers have been",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1777730295586001097.png"
+    },
+    {
+      "author": "@GaryMarcus",
+      "post_url": "https://x.com/GaryMarcus/status/1777904244932432320",
+      "posted_at": "2024-04-10",
+      "claim": "OpenAI's valuation will have declined by at least 20% from $86 billion by the end of 2025.",
+      "quote": "Elon's prediction for the end of 2025: AGI will be here and smarter than the smartest human\n\nMine: Nope; there will still be many cognitive things that smart humans can do that AI can't. Also: OpenAI's $86B valuation will have declined by at least 20% https://t.co/Aqj1kVeKUQ",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1777904244932432320.png"
+    },
+    {
+      "author": "@GaryMarcus",
+      "post_url": "https://x.com/GaryMarcus/status/1751403287071563859",
+      "posted_at": "2024-01-28",
+      "claim": "By the end of 2025, Gemini-n (Google's Gemini successors) and GPT-5 will have plateaued and converged at roughly the same capability level.",
+      "quote": "Prediction: Gemini-n and GPT-5 will both plateau by the end of 2025, converging in roughly the same place. https://t.co/BpFVviapO0",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1751403287071563859.png"
+    },
+    {
+      "author": "@GaryMarcus",
+      "post_url": "https://x.com/GaryMarcus/status/1947062993382228072",
+      "posted_at": "2025-07-20",
+      "claim": "OpenAI's 2025 IMO-gold experimental model will not be publicly released in 2025.",
+      "quote": "You think AGI is coming this year?\n\nGPT-5 (which will) didn’t win IMO Gold.\n\nA different “experimental” model did.\n\nThat model probably won’t come out this year.\n\nAnd it didn’t even win IMO (25+ high school students did better; most professional mathematicians probably could if",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1947062993382228072.png"
+    },
+    {
+      "author": "@ylecun",
+      "post_url": "https://x.com/ylecun/status/1769088426882547968",
+      "posted_at": "2024-03-16",
+      "claim": "Human-level AI will not be reached in 2025.",
+      "quote": "@RabidMonkies @aosuenth Human-level AI will be reached, just not next year, and not just with souped up Auto-Regressive LLMs.",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1769088426882547968.png"
+    },
+    {
+      "author": "@kimmonismus",
+      "post_url": "https://x.com/kimmonismus/status/1795448173260857363",
+      "posted_at": "2024-05-28",
+      "claim": "OpenAI will release GPT-5 by the end of 2024.",
+      "quote": "GPT-5 by the end of the year. Absolutely certain absolut that. https://t.co/Q52Q593tSw",
+      "deadline": "2024-12-31",
+      "screenshot": "screenshots/1795448173260857363.png"
+    },
+    {
+      "author": "@kimmonismus",
+      "post_url": "https://x.com/kimmonismus/status/1810953789722984774",
+      "posted_at": "2024-07-10",
+      "claim": "OpenAI Sora will not be publicly available in 2024.",
+      "quote": "Somehow it doesn't surprise me one bit. Sora will not be available this year. And I have my doubts whether it will be available next year. My assumption is that it will be a commercial tool for Hollywood and not a public application. https://t.co/ggwmUDXb3y",
+      "deadline": "2024-12-31",
+      "screenshot": "screenshots/1810953789722984774.png"
+    },
+    {
+      "author": "@kimmonismus",
+      "post_url": "https://x.com/kimmonismus/status/1887980154007556474",
+      "posted_at": "2025-02-07",
+      "claim": "By the end of 2025, AI will beat humans on all standard public knowledge/skill benchmarks.",
+      "quote": "It really seems that this year will be the tipping point at which AI will surpass humans in probably all areas of knowledge and beat them in all benchmarks.\n\nAlthough there is no single definition of AGI, I can well imagine that by the end of 2025 we will be at a point where the https://t.co/P2M5BJgoGl",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1887980154007556474.png"
+    },
+    {
+      "author": "@bindureddy",
+      "post_url": "https://x.com/bindureddy/status/1837338873539809365",
+      "posted_at": "2024-09-21",
+      "claim": "By the end of 2025, AI will contribute almost 30% of the code in a medium-complexity codebase.",
+      "quote": "Realistically AI does not contribute more than 10% to a code base of medium complexity today \n\nBy the end of next year it will be almost 30% \n\nThat’s a very big leap forward! 🚀",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1837338873539809365.png"
+    },
+    {
+      "author": "@iruletheworldmo",
+      "post_url": "https://x.com/iruletheworldmo/status/1877391558305001747",
+      "posted_at": "2025-01-09",
+      "claim": "Google Gemini 2, xAI Grok 3, and OpenAI o3 will all be released by the end of January 2025.",
+      "quote": "gemini 2\n\ngrok 3\n\no3\n\nall coming at the end of this month. i wonder if anthropic will drop.\n\ni predict grok 3 will be the best of these newer releases.\n\nany guesses?",
+      "deadline": "2025-01-31",
+      "screenshot": "screenshots/1877391558305001747.png"
+    },
+    {
+      "author": "@iruletheworldmo",
+      "post_url": "https://x.com/iruletheworldmo/status/1889973960340812014",
+      "posted_at": "2025-02-13",
+      "claim": "GPT-4.5 and/or o3, Claude 4, and Grok 3 will be delivered within two months of 2025-02-13 (by 2025-04-13).",
+      "quote": "the next two months will be our most critical point.\n\nwe’re at a pivotal moment in human history.\n\nlet’s see what gpt 4.5 / o3\n\nclaude 4\n\ngrok 3\n\nall have to deliver.",
+      "deadline": "2025-04-13",
+      "screenshot": "screenshots/1889973960340812014.png"
+    },
+    {
+      "author": "@iruletheworldmo",
+      "post_url": "https://x.com/iruletheworldmo/status/1925124688847536419",
+      "posted_at": "2025-05-21",
+      "claim": "Anthropic Claude 4 and xAI Grok 3.5 will be announced this week (by 2025-05-25).",
+      "quote": "as i said. huge announcements this week\n\ngoogle deep reasoning \nclaude 4\ngrok 3.5 \n\none down, two more to follow. https://t.co/PXfBcc4Yqb",
+      "deadline": "2025-05-25",
+      "screenshot": "screenshots/1925124688847536419.png"
+    },
+    {
+      "author": "@iruletheworldmo",
+      "post_url": "https://x.com/iruletheworldmo/status/2120682002521202844",
+      "posted_at": "2026-11-12",
+      "claim": "By the end of 2026, Google Gemini will comfortably be the best frontier LLM.",
+      "quote": "by the end of this year gemini will comfortably have the best frontier llm. \n\nanthropic and openai’s ipo are falling apart. cut in half. twice. \n\nprediction markets have gemini as the top model by eoy \n\nthese are some simple facts. \n\ni have to hand it to the team because they",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2120682002521202844.png"
+    },
+    {
+      "author": "@iruletheworldmo",
+      "post_url": "https://x.com/iruletheworldmo/status/2021564550638657753",
+      "posted_at": "2026-02-11",
+      "claim": "By the end of 2026, most AI research and progress will be done by AI systems rather than humans.",
+      "quote": "we will see an oscar winning level movie this year. \n\nby the end of the year most ai research and progress will be done by ai\n\nmajor model updates will start to roll out each month\n\nby july this year knowledge work will be swallowed, you’ll start to see companies simply being a",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2021564550638657753.png"
+    },
+    {
+      "author": "@DeryaTR_",
+      "post_url": "https://x.com/DeryaTR_/status/1891544479749824695",
+      "posted_at": "2025-02-17",
+      "claim": "AGI will be achieved in 2025 (stated as 90% probable, conservatively).",
+      "quote": "My prediction was that AGI is 90% probable this year and 99% next year, conservatively. ☺️\n\nCan’t wait to “feel the AGI”—it will be the moment of truth that few of us have been waiting for so long! https://t.co/JcYZtyD55q",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1891544479749824695.png"
+    },
+    {
+      "author": "@DeryaTR_",
+      "post_url": "https://x.com/DeryaTR_/status/1947297024669335782",
+      "posted_at": "2025-07-21",
+      "claim": "By the end of 2025, at least one foundation-model company will have an internal system that qualifies as AGI.",
+      "quote": "Reiterating my prediction that we will reach AGI this year-with an increased probability of 99% before the end of the year, at 100% internally in one of the foundation model companies. I also revised my timeline for achieving ASI (superintelligence) forward from 2029 to 2028. https://t.co/qfxBQe29g2",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1947297024669335782.png"
+    },
+    {
+      "author": "@DeryaTR_",
+      "post_url": "https://x.com/DeryaTR_/status/2002480875997626375",
+      "posted_at": "2025-12-20",
+      "claim": "In 2026 the field will have level-2 AGI with self-learning.",
+      "quote": "@AlwaysUhhJustin @breedenlaw GPT-5.2 Pro is level 1 AGI, possibly the full Gemini release as well, and Claude Opus 4.5 is very close. Next year, we will have level 2 AGI with self-learning. Nano Banana is AGI for imaging and Codex/Claude code AGI for coding. Next versions of Sora & Veo will be AGI for video",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2002480875997626375.png"
+    },
+    {
+      "author": "@rowancheung",
+      "post_url": "https://x.com/rowancheung/status/1783544995162525849",
+      "posted_at": "2024-04-25",
+      "claim": "OpenAI will release a new major model in 2024 (not necessarily named GPT-5).",
+      "quote": "@minchoi A new model is coming this year 100%, but not sure if it'll be called GPT-5\n\nSam Altman on the Lex Fridman pod in March:\n\n'We will release an amazing model this year. I don't know what we will call it' https://t.co/pB8EyiwrLl",
+      "deadline": "2024-12-31",
+      "screenshot": "screenshots/1783544995162525849.png"
+    },
+    {
+      "author": "@Yuchenj_UW",
+      "post_url": "https://x.com/Yuchenj_UW/status/1827371256980877611",
+      "posted_at": "2024-08-24",
+      "claim": "AGI will be achieved in 2025.",
+      "quote": "@lm_zheng with this speed, AGI is next year",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1827371256980877611.png"
+    },
+    {
+      "author": "@haider1",
+      "post_url": "https://x.com/haider1/status/1979356757693530362",
+      "posted_at": "2025-10-18",
+      "claim": "OpenAI will not release GPT-6 by the end of 2025.",
+      "quote": "GPT-6 by the end of this year is highly unlikely\n\ninstead, they will likely release the internal reasoning model that won IMO/IOI/ICPC gold\n\nan openAI employee, after the IMO gold, tweeted that the model wasn't GPT-5 and that they plan to release it by year-end\n\ni think GPT-6, https://t.co/PSdfstdsUK",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1979356757693530362.png"
+    },
+    {
+      "author": "@haider1",
+      "post_url": "https://x.com/haider1/status/1984161290391372282",
+      "posted_at": "2025-10-31",
+      "claim": "OpenAI will release GPT-6 on June 7, 2026.",
+      "quote": "GPT-6, on 7th june 2026... i cracked it https://t.co/15batLiGKs",
+      "deadline": "2026-06-07",
+      "screenshot": "screenshots/1984161290391372282.png"
+    },
+    {
+      "author": "@haider1",
+      "post_url": "https://x.com/haider1/status/1974878498763489333",
+      "posted_at": "2025-10-05",
+      "claim": "Grok 5, Gemini 3.0, and DeepSeek R2 will be released by early 2026 (through Q1 2026).",
+      "quote": "the last 2-3 major models expected this year or early next year are:\n\n> grok 5\n> gemini 3.0\n> deepseek r2\n\nthat said, deepseek r2 might be hard to release if Nvidia chip supply stays tight due to tariffs\n\nstill, China has made big leaps with high-end chips, which could change",
+      "deadline": "2026-03-31",
+      "screenshot": "screenshots/1974878498763489333.png"
+    },
+    {
+      "author": "@haider1",
+      "post_url": "https://x.com/haider1/status/2005134111443484942",
+      "posted_at": "2025-12-28",
+      "claim": "By the end of 2026, a model will score 90%+ on ARC-AGI-2 at under $0.10 per task.",
+      "quote": "2026 rough benchmark predictions:\n\narc-agi-2: 90%+ with cost dropping to under $0.10 per task\n\narc-agi-3: hitting human baseline (or getting very close)\n\nMETR: models pushing past 20 hrs of reliable work\n\naa-omniscience index: 50+\n\nsimplebench: above the human baseline 83.7%",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2005134111443484942.png"
+    },
+    {
+      "author": "@haider1",
+      "post_url": "https://x.com/haider1/status/2020102742765920754",
+      "posted_at": "2026-02-07",
+      "claim": "By the end of 2026, almost all new code will be written by AI.",
+      "quote": "in jan 2025, only a small part of the code was written by AI\nby winter 2025, most code was written by AI\nby the end of this year, almost all code will be written by AI\n\nif that isn't acceleration, i don't know what is\n\nit took from 2022 to 2026 to move from 0% to 100% of code",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2020102742765920754.png"
+    },
+    {
+      "author": "@VraserX",
+      "post_url": "https://x.com/VraserX/status/1954971683359490155",
+      "posted_at": "2025-08-11",
+      "claim": "GPT-5 will be available by the end of 2025, with that level of reasoning.",
+      "quote": "@adonis_singh Incredible achievement. I can’t wait to use this level of reasoning in GPT-5 by the end of this year.",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1954971683359490155.png"
+    },
+    {
+      "author": "@scaling01",
+      "post_url": "https://x.com/scaling01/status/2006774538990715280",
+      "posted_at": "2026-01-01",
+      "claim": "In 2026, the public METR 50% time horizon for frontier models will be above 24 hours (author mean estimate 30.8 hours).",
+      "quote": "My predictions for 2026:\n\nCoding and Mathematics AGI\n - METR 50% time horizons above 24 hours - my mean estimate is 30.8 hours, 2 day time horizons possible within frontier labs when accounting for 60 day lag\n - if 2025 was the year of agents, then 2026 will be the year of",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2006774538990715280.png"
+    },
+    {
+      "author": "@scaling01",
+      "post_url": "https://x.com/scaling01/status/2021635487711309959",
+      "posted_at": "2026-02-11",
+      "claim": "The METR time horizon will reach 100 hours by the end of 2026.",
+      "quote": "@natolambert @METR_Evals we will be at 100 hours by end of this year sir",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2021635487711309959.png"
+    },
+    {
+      "author": "@zephyr_z9",
+      "post_url": "https://x.com/zephyr_z9/status/2092615182396936586",
+      "posted_at": "2026-08-26",
+      "claim": "Several companies in the US and China will have an AGI-level model by the first half of 2027.",
+      "quote": "\"Sam Altman believes OpenAI will have an internal system that will qualify as AGI by the end of 2026.\"\nSo, 10T-15T is all u need for AGI\nThis also means that a bunch of companies will have an AGI-level model by H1 2027 in the US & China https://t.co/ZURpTbPPM6",
+      "deadline": "2027-06-30",
+      "screenshot": "screenshots/2092615182396936586.png"
+    },
+    {
+      "author": "@ayoships",
+      "post_url": "https://x.com/ayoships/status/2006964954537324797",
+      "posted_at": "2026-01-02",
+      "claim": "In 2026, continuous learning and long context will be solved, and the field will generally admit that AGI has been achieved.",
+      "quote": "My predictions for 2026:\n\nContinuous learning and long context get solved and we finally admit this is AGI",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2006964954537324797.png"
+    },
+    {
+      "author": "@teortaxesTex",
+      "post_url": "https://x.com/teortaxesTex/status/1954411969324122397",
+      "posted_at": "2025-08-10",
+      "claim": "DeepSeek will release either V3-final (around 2025-08-29) or V4 by October 2025.",
+      "quote": "@deepseek_ai reason for my prediction: Qixi Festival is on 29th, their modal shipping day is Wednesday\nI may be wrong, this is not some «leak»\nI predict either V3-final, with V4 postponed to Sep/Oct, or V4 proper. Not sure. Don't think V3 is cooked; their post-training stack is evolving. https://t.co/LcZwGqldwn",
+      "deadline": "2025-10-31",
+      "screenshot": "screenshots/1954411969324122397.png"
+    },
+    {
+      "author": "@teortaxesTex",
+      "post_url": "https://x.com/teortaxesTex/status/2086324447410115022",
+      "posted_at": "2026-08-09",
+      "claim": "DeepSeek will reach Fable-level benchmark scores by the end of 2026, likely at lower cost than current Fable.",
+      "quote": "to be clear: DeepSeek-V3.2 scored 4.0% at 3 times the cost of V4-Flash's 61.4%. This is 9 months of progress (give or take; V3.2 Speciale not tested, but V4-Pro Official not yet available). I can see them reaching Fable scores (likely at a lower cost) by the end of this year. https://t.co/vhiQG0FPdU https://t.co/7CV...",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2086324447410115022.png"
+    },
+    {
+      "author": "@tszzl",
+      "post_url": "https://x.com/tszzl/status/2095040470871331013",
+      "posted_at": "2026-09-02",
+      "claim": "Within one year (by 2027-09-02), mechanistic-interpretability monitoring will be Pareto-optimal relative to chain-of-thought monitors.",
+      "quote": "*monitor-ability* is the invariant that must be preserved, and the real solution will be via strong mechanistic interpretability. i predict in the next year there’ll be mechinterp monitoring that’s pareto optimal to cot monitors",
+      "deadline": "2027-09-02",
+      "screenshot": "screenshots/2095040470871331013.png"
+    },
+    {
+      "author": "@apples_jimmy",
+      "post_url": "https://x.com/apples_jimmy/status/1856845846010368099",
+      "posted_at": "2024-11-13",
+      "claim": "Frontier labs will not deliver actual continuous learning in 2024.",
+      "quote": "Unless you’re Dutch, or have a PhD and think you know best, or even worse, are Dutch with a PhD who thinks they know best.. then relax.\n\nIt’s all slowly coming together.\n\nActual continuous learning though, thats a missing piece that I was hoping we would get this year ..unlikely",
+      "deadline": "2024-12-31",
+      "screenshot": "screenshots/1856845846010368099.png"
+    },
+    {
+      "author": "@apples_jimmy",
+      "post_url": "https://x.com/apples_jimmy/status/1848839494382063636",
+      "posted_at": "2024-10-22",
+      "claim": "Anthropic will release a response to OpenAI's o1 model by the end of 2024.",
+      "quote": "This is an apple and lawn care maintenance account.\n\nFor any leaks you can follow @Wendys\n\nAnthropic apparently by end of the year should have a response to OpenAI’s o1 model.\n\nLet’s see, training models is hard.\n\nDid you know Apples are part of the rose family, Rosaceae?",
+      "deadline": "2024-12-31",
+      "screenshot": "screenshots/1848839494382063636.png"
+    },
+    {
+      "author": "@Uttupaaji",
+      "post_url": "https://x.com/Uttupaaji/status/1795449518017704379",
+      "posted_at": "2024-05-28",
+      "claim": "OpenAI will release GPT-5 by the end of 2024.",
+      "quote": "GPT-5 by the end of year👀 https://t.co/5OWjyfP97m",
+      "deadline": "2024-12-31",
+      "screenshot": "screenshots/1795449518017704379.png"
+    },
+    {
+      "author": "@teortaxesTex",
+      "post_url": "https://x.com/teortaxesTex/status/2093862548776902970",
+      "posted_at": "2026-08-30",
+      "claim": "DeepSeek will not release a V5 model in 2026.",
+      "quote": "@TShirtnJeans2 @Mr_Salio @zephyr_z9 Yes, not the first time it circulates\n as far as I know absolutely groundless\n there will be a V5 at some point but unlikely this year imo, and by 2027 matching/beating Fable is not a big deal",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2093862548776902970.png"
+    },
+    {
+      "author": "@VraserX",
+      "post_url": "https://x.com/VraserX/status/2111026421799801270",
+      "posted_at": "2026-10-16",
+      "claim": "OpenAI will release GPT-6.5 Bell before the end of 2026.",
+      "quote": "OpenAI has two more models coming this year.\n\nGPT-6.1 Astra, an early checkpoint of GPT-6.5 Bell, followed by Bell itself before the end of 2026.\n\nI expect Bell to basically saturate science benchmarks across math, physics, biology, chemistry, etc.\n\nOpus 5.5-level taste or",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2111026421799801270.png"
+    },
+    {
+      "author": "@VraserX",
+      "post_url": "https://x.com/VraserX/status/2013619221498826936",
+      "posted_at": "2026-01-20",
+      "claim": "OpenAI will release a GPT-6 with persistent memory and continual learning by the end of Q1 2027.",
+      "quote": "@Angaisb_ I think we will get GPT-6 with persistent memory and continual learning by the end of this year or Q1 2027. GPT-6 will essentially be AGI.",
+      "deadline": "2027-03-31",
+      "screenshot": "screenshots/2013619221498826936.png"
+    },
+    {
+      "author": "@kimmonismus",
+      "post_url": "https://x.com/kimmonismus/status/2019781249557201305",
+      "posted_at": "2026-02-06",
+      "claim": "Claude Code will account for 20% or more of all daily commits on GitHub by the end of 2026.",
+      "quote": "Claude Code will be 20%+ of all daily commits to GitHub by the end of 2026.\n\n2027 is getting even more interesting day by day.",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2019781249557201305.png"
+    },
+    {
+      "author": "@kimmonismus",
+      "post_url": "https://x.com/kimmonismus/status/1989715561287208990",
+      "posted_at": "2025-11-15",
+      "claim": "Google will release Gemini 3.0 the week after 2025-11-15 (by 2025-11-23).",
+      "quote": "More and more Google employees are referencing the Gemini 3 Polymarket bet and posting cryptic symbols related to Gemini 3.\n\nAfter Google's CEO hinted at an imminent release yesterday, it now seems certain: Gemini 3.0 next week!\n\nI expect next week to be a milestone in AI",
+      "deadline": "2025-11-23",
+      "screenshot": "screenshots/1989715561287208990.png"
+    },
+    {
+      "author": "@bindureddy",
+      "post_url": "https://x.com/bindureddy/status/1998179045650108799",
+      "posted_at": "2025-12-08",
+      "claim": "In the week of 2025-12-08, OpenAI will launch GPT-5.2 that beats Gemini 3.0 Pro, and Google will launch Gemini 3.0 Flash.",
+      "quote": "I expect GPT 5.2 to launch and beat Gemini 3.0 Pro\n\nAnd then I expect Gemini 3.0 Flash to launch and wow us all with a cheap, robust model....\n\nprobably all happening this week",
+      "deadline": "2025-12-14",
+      "screenshot": "screenshots/1998179045650108799.png"
+    },
+    {
+      "author": "@ai_for_success",
+      "post_url": "https://x.com/ai_for_success/status/1839295732337226008",
+      "posted_at": "2024-09-26",
+      "claim": "By the end of 2024, OpenAI will release GPT-5 or GPT-4.5, Google will release Gemini 2, and Anthropic will release Claude Opus 3.5.",
+      "quote": "o1 is definitely ahead, but new Google Gemini 1.5 Pro made a huge leap from May to September.\nBy the end of this year, we’ll likely see the following models:\n- GPT-5 or 4.5 from OpenAI\n- Gemini 2 from Google\n- Claude Opus 3.5 from Anthropic https://t.co/9CnNrK33Kf",
+      "deadline": "2024-12-31",
+      "screenshot": "screenshots/1839295732337226008.png"
+    },
+    {
+      "author": "@ai_for_success",
+      "post_url": "https://x.com/ai_for_success/status/1795463366514983393",
+      "posted_at": "2024-05-28",
+      "claim": "OpenAI will release GPT-5 by the end of 2024.",
+      "quote": "@OpenAI GPT-6 in training means we are getting GPT-5 by end of this year.",
+      "deadline": "2024-12-31",
+      "screenshot": "screenshots/1795463366514983393.png"
+    },
+    {
+      "author": "@ai_for_success",
+      "post_url": "https://x.com/ai_for_success/status/1954756377731330447",
+      "posted_at": "2025-08-11",
+      "claim": "ChatGPT will reach 1 billion active users by the end of 2025.",
+      "quote": "Prediction : OpenAI will probably hit 1 billion active ChatGPT users by the end of this year.",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1954756377731330447.png"
+    },
+    {
+      "author": "@ai_for_success",
+      "post_url": "https://x.com/ai_for_success/status/2011485928041431054",
+      "posted_at": "2026-01-14",
+      "claim": "Google Gemini will overtake ChatGPT by the end of 2026.",
+      "quote": "Gemini will eat ChatGPT by the end of this year.\n\nGemini Personal Intelligence is the first real step toward an AI that understands your life, context, and habits deeply.\n\nCODE RED. CODE RED. 🔴",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2011485928041431054.png"
+    },
+    {
+      "author": "@ai_for_success",
+      "post_url": "https://x.com/ai_for_success/status/2098178689024544972",
+      "posted_at": "2026-09-10",
+      "claim": "All Clay Millennium Prize Problems will be solved by the end of 2026.",
+      "quote": "Prediction: All Millennium Prize Problems will be solved by the end of this year.",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2098178689024544972.png"
+    },
+    {
+      "author": "@bindureddy",
+      "post_url": "https://x.com/bindureddy/status/1894772096754241700",
+      "posted_at": "2025-02-26",
+      "claim": "OpenAI will release GPT-6 by the end of 2025.",
+      "quote": "Got 4.5 apparently ships this week \n\nAt this pace, we will have GPT 6 by the end of the year\n\nMaybe we all stop working in the next decade and AGI can take over! 😃",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1894772096754241700.png"
+    },
+    {
+      "author": "@bindureddy",
+      "post_url": "https://x.com/bindureddy/status/1773686430075965748",
+      "posted_at": "2024-03-29",
+      "claim": "By the end of 2024 there will be 7-8 GPT-4-class models (including a couple open-source) and at least 3 GPT-5-class models.",
+      "quote": "Both Mistral and Grok 1.5 have almost caught up to Claude / GPT4 in a year!\n\nBy the end of the year we should have  7-8 GPT-4 class models with a couple of them being open-source!\n\nWe will also likely have at least 3 GPT-5 class models as well!\n\nAt some point, we will lose",
+      "deadline": "2024-12-31",
+      "screenshot": "screenshots/1773686430075965748.png"
+    },
+    {
+      "author": "@ChrisGPT",
+      "post_url": "https://x.com/ChrisGPT/status/2042397240409387278",
+      "posted_at": "2026-04-10",
+      "claim": "OpenAI will have 2 gigawatts of data-center capacity by the end of 2026.",
+      "quote": "@circlerotator Anthropic has a giga watt now, OpenAI will have 2 end of this year. Xai isn’t doing anything with theirs",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2042397240409387278.png"
+    },
+    {
+      "author": "@Yuchenj_UW",
+      "post_url": "https://x.com/Yuchenj_UW/status/2041731132929273962",
+      "posted_at": "2026-04-08",
+      "claim": "An open-source model at Anthropic Mythos level will be released by the end of 2026.",
+      "quote": "@josephnordqvist If open source remains about 6 months behind closed source, as it likely will, yeah we should see an open source Mythos by the end of this year.",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2041731132929273962.png"
+    },
+    {
+      "author": "@IntuitMachine",
+      "post_url": "https://x.com/IntuitMachine/status/1976614846398407000",
+      "posted_at": "2025-10-10",
+      "claim": "Extremely useful and robust humanoid robots will be for sale within a year of 2025-10-10 (by 2026-10-10).",
+      "quote": "The dexterity and smooth motion of this humanoid bot are next-level.  So at this speed of progress, I expect extremely useful and robust versions for sale in a year from now.   The stuff that is out there right available just aren't useful enough.  Meanwhile, nobody will",
+      "deadline": "2026-10-10",
+      "screenshot": "screenshots/1976614846398407000.png"
+    },
+    {
+      "author": "@zephyr_z9",
+      "post_url": "https://x.com/zephyr_z9/status/1983680121577074866",
+      "posted_at": "2025-10-29",
+      "claim": "OpenAI will reach a $1 trillion valuation by the end of 2026.",
+      "quote": "OpenAI will reach $1T in valuation within 2 funding rounds (end of 2026)\nPrivate markets can't support their financial appetite anymore, so they are planning to go public by 2027 https://t.co/r1kVKYOwzV",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/1983680121577074866.png"
+    },
+    {
+      "author": "@zephyr_z9",
+      "post_url": "https://x.com/zephyr_z9/status/2052825916183830705",
+      "posted_at": "2026-05-08",
+      "claim": "Anthropic will cross $100 billion in ARR by the end of 2026.",
+      "quote": "80 public companies generate $100B+/yr in revenue\nAnthropic was founded in 2021 and will likely cross $100B in ARR by the end of this year\nARR went from $9B in Jan to $45B in May (500% growth)\nWhich company achieved this in 1999-2000??",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2052825916183830705.png"
+    },
+    {
+      "author": "@zephyr_z9",
+      "post_url": "https://x.com/zephyr_z9/status/1974510221172097218",
+      "posted_at": "2025-10-04",
+      "claim": "Wan 3, Kling 3, and/or Hailuo 3 will match OpenAI Sora 2 quality by the end of 2025.",
+      "quote": "Wan3/Kling3/Hailuo3 will be able to match Sora 2 by the end of this year\nI don't really care about generating copyright stuff",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1974510221172097218.png"
+    },
+    {
+      "author": "@aravind",
+      "post_url": "https://x.com/aravind/status/2046840814928900601",
+      "posted_at": "2026-04-22",
+      "claim": "xAI will release Grok 5 by the end of 2026.",
+      "quote": "I predict Grok to near AGI in late 2028 based on current trends and compounding acceleration.\n\nGrok 5 should be 8-10X Grok 4 in capability and I estimate it released by end of this year in 2026.\n\nBy the end of 2027, we must have truly AI assisted AI research and development.",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2046840814928900601.png"
+    },
+    {
+      "author": "@Knesix",
+      "post_url": "https://x.com/Knesix/status/2087567673647419767",
+      "posted_at": "2026-08-12",
+      "claim": "Grok will overtake every other LLM before the end of 2026.",
+      "quote": "Impressive. It seems that my prediction of Grok overtaking every other LLM before the end of this year is going to be a bit faster than expected https://t.co/rVjPIob1PK",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2087567673647419767.png"
+    },
+    {
+      "author": "@fchollet",
+      "post_url": "https://x.com/fchollet/status/2037132780505624867",
+      "posted_at": "2026-03-26",
+      "claim": "ARC-AGI-4 will be released in early 2027.",
+      "quote": "For those wondering about ARC-AGI-4 timing: it will be released in early 2027. We are aiming for a yearly release schedule for new benchmarks. We are also aiming for each new benchmark to be fully unsaturated upon release, and to target the most important unanswered research",
+      "deadline": "2027-03-31",
+      "screenshot": "screenshots/2037132780505624867.png"
+    },
+    {
+      "author": "@swyx",
+      "post_url": "https://x.com/swyx/status/2076727753924337706",
+      "posted_at": "2026-07-13",
+      "claim": "OpenAI will release GPT-6 by the end of 2026.",
+      "quote": "By the end of the year we should have:\n\nGPT 6\nFable 5.5\nGemini 3.5 Pro\nGrok 5\nSpark 2\nKimi 3\nMinimax M3.5\nGLM 6\nDeepSeek v4.5\nMistral 4\nQwen 4\nMiMo 3\n\nNever in the history of LLMs has the frontier been so multipolar. The benefits to agent labs and agent orchestration / LLM",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2076727753924337706.png"
+    },
+    {
+      "author": "@VictorTaelin",
+      "post_url": "https://x.com/VictorTaelin/status/1979852849384444347",
+      "posted_at": "2025-10-19",
+      "claim": "AGI will arrive in 2026 (more likely than not).",
+      "quote": "(Low quality opinion post / feel free to skip)\n\nNow that AGI isn't cool anymore, I'd like to register the opposing position.\n\n- AGI is coming in 2026, more likely than not\n\n- LLMs are big memorization/interpolation machines, incapable of doing scientific discoveries and working",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/1979852849384444347.png"
+    },
+    {
+      "author": "@ChrisGPT",
+      "post_url": "https://x.com/ChrisGPT/status/1929247647107322085",
+      "posted_at": "2025-06-01",
+      "claim": "OpenAI will announce a GPT-5 event in mid-to-late June 2025, and the event will take place in July 2025.",
+      "quote": "My prediction.\n\nO3 pro will keep us satiated for a couple weeks. Then they will announce the GPT 5 event in mid-to-late June that will take place in July https://t.co/qbn5UrDfvO",
+      "deadline": "2025-07-31",
+      "screenshot": "screenshots/1929247647107322085.png"
+    },
+    {
+      "author": "@nextbigfuture",
+      "post_url": "https://x.com/nextbigfuture/status/1894555227069845961",
+      "posted_at": "2025-02-26",
+      "claim": "xAI will release Grok 4 before the end of 2025.",
+      "quote": "Superintelligence IS going to happen and it is superfast from data centers being built this year. AGI 2025 will very likely be Grok 4 and XAI will release it before the end of this year. Real super intelligence 2026-2027 will be from Grok 5 with the 1.2 gigawatt data center built",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1894555227069845961.png"
+    },
+    {
+      "author": "@nicdunz",
+      "post_url": "https://x.com/nicdunz/status/2017011843986845733",
+      "posted_at": "2026-01-29",
+      "claim": "OpenAI will release a new ChatGPT voice model by the end of 2026.",
+      "quote": "We never know when things will release, but it's at least nice to know that by the end of this year we will have a new voice model in ChatGPT, images V2, and possibly GPT-6. Also, we'll definitely have many new features to go along with it all. Everything will be more refined and",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2017011843986845733.png"
+    },
+    {
+      "author": "@fchollet",
+      "post_url": "https://x.com/fchollet/status/2018456237256613917",
+      "posted_at": "2026-02-02",
+      "claim": "Waymo will roughly double its city count about every 18 months starting from 2026-02-02 (so roughly 2x by August 2027).",
+      "quote": "Large capital raise from Waymo to accelerate deployment. They plan to add +20 cities in 2026.\n\nI expect they will roughly double their city count every ~18 months from now on, using their new Zeekr-based platform (~$40,000 per vehicle). They should also double their weekly rides",
+      "deadline": "2027-08-02",
+      "screenshot": "screenshots/2018456237256613917.png"
+    },
+    {
+      "author": "@nextbigfuture",
+      "post_url": "https://x.com/nextbigfuture/status/1953170254877896860",
+      "posted_at": "2025-08-06",
+      "claim": "Tesla will release an FSD version with 10x the parameters by the end of September 2025.",
+      "quote": "Tesla FSD with 10X the parameters should release by the end of September 2025 $TSLA https://t.co/NV5OxmTDde",
+      "deadline": "2025-09-30",
+      "screenshot": "screenshots/1953170254877896860.png"
+    },
+    {
+      "author": "@daltonbrewer",
+      "post_url": "https://x.com/daltonbrewer/status/1889479615938265148",
+      "posted_at": "2025-02-12",
+      "claim": "Tesla will deploy Robotaxi in Austin in June 2025.",
+      "quote": "$TSLA is setting up for the most epic run in history\n\nI predict $1500+ early 2026\n\nHere’s why:\n\n• Robotaxi deployed in June in Austin and then many more cities by end of year\n• Cybercab in June and mass production beginning next year\n• Shanghai Megafactory started mass",
+      "deadline": "2025-06-30",
+      "screenshot": "screenshots/1889479615938265148.png"
+    },
+    {
+      "author": "@rohanpaul_ai",
+      "post_url": "https://x.com/rohanpaul_ai/status/1889635998432116792",
+      "posted_at": "2025-02-12",
+      "claim": "By the end of 2026 it will be impossible to identify whether a video was created with AI.",
+      "quote": "Like it or not, by the end of this year it will be difficult to identify if a video is created with AI or not. And by 2026-end it will be impossible. Go figure 😆 and say it will never succeed, while the AI creator gets all the success from his creation.",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/1889635998432116792.png"
+    },
+    {
+      "author": "@adcock_brett",
+      "post_url": "https://x.com/adcock_brett/status/1826845516019507673",
+      "posted_at": "2024-08-23",
+      "claim": "Figure will ramp humanoid manufacturing to 2 robots per week within 60 days of 2024-08-23.",
+      "quote": "We are currently manufacturing 1 humanoid/week and ramping to 2/week within 60 days  \n\nAnd next year will be much higher volumes 🚀",
+      "deadline": "2024-10-22",
+      "screenshot": "screenshots/1826845516019507673.png"
+    },
+    {
+      "author": "@demishassabis",
+      "post_url": "https://x.com/demishassabis/status/2032056117983850795",
+      "posted_at": "2026-03-12",
+      "claim": "Google DeepMind's AI Exchange at Platform 37 will host its first visitors later in 2026.",
+      "quote": "And on the ground floor of Platform 37, we’ll be opening ‘The AI Exchange’ - a public space with exhibitions & events to help people learn about AI. Looking forward to hosting our first visitors later this year! Read more on our blog: https://t.co/94RmRPlUuz",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2032056117983850795.png"
+    },
+    {
+      "author": "@davidpattersonx",
+      "post_url": "https://x.com/davidpattersonx/status/2096633797764637042",
+      "posted_at": "2026-09-06",
+      "claim": "AGI and ASI will arrive by the end of 2026.",
+      "quote": "I predicted AGI and ASI by the end of 2026.\n\nIt's happening.\n\nI predicted that autonomous cars and humanoid robots would arrive with AGI.\n\nThat's happening too.\n\nI predict mass unemployment starting in 2028, with all jobs replaced by 2030.\n\nThat will happen too.",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2096633797764637042.png"
+    },
+    {
+      "author": "@ChrisGPT",
+      "post_url": "https://x.com/ChrisGPT/status/1925599583653990894",
+      "posted_at": "2025-05-22",
+      "claim": "The SWE benchmark will be close to saturation by the end of 2025, with OpenAI's o5.",
+      "quote": "I wasn’t lying anon 🫴\n\nThe SWE benchmark will be close to saturation end of this year with o5 https://t.co/LkX8eMgmF2 https://t.co/PvHebWP9N3",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1925599583653990894.png"
+    },
+    {
+      "author": "@ChrisGPT",
+      "post_url": "https://x.com/ChrisGPT/status/1902842138049778055",
+      "posted_at": "2025-03-20",
+      "claim": "There will be some beta testers for robots in the home in 2025.",
+      "quote": "There will be some beta testers for robots in the home this year @kimmonismus ! Very exciting \n\nFigure is scaling fast and Tesla Optimus will scale end of this year as well https://t.co/lGcWdIfs68",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1902842138049778055.png"
+    },
+    {
+      "author": "@zephyr_z9",
+      "post_url": "https://x.com/zephyr_z9/status/1965778446417813992",
+      "posted_at": "2025-09-10",
+      "claim": "Alibaba will be classified as a frontier lab by the end of 2025.",
+      "quote": "Alibaba will be classified as a frontier lab by the end of this year https://t.co/H4A7GBlCZu",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1965778446417813992.png"
+    },
+    {
+      "author": "@aravind",
+      "post_url": "https://x.com/aravind/status/1956741320216887551",
+      "posted_at": "2025-08-16",
+      "claim": "By the end of 2025, Google will release the best publicly accessible frontier AI model, ahead of OpenAI and Grok.",
+      "quote": "I think mostly this month, or before the end of this year, Google will come out with the best publicly accesible frontier AI model better than OpenAI and Grok. And soon a full integration of an AI agent powered by this model into their Chrome browser and their Android OS for all.",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1956741320216887551.png"
+    },
+    {
+      "author": "@VraserX",
+      "post_url": "https://x.com/VraserX/status/2096660772784873934",
+      "posted_at": "2026-09-06",
+      "claim": "OpenAI will have a fully autonomous AI researcher internally by Q2 2027, able to run meaningful research loops with little or no human intervention.",
+      "quote": "OpenAI has reached its goal of an autonomous AI research intern. 🤯\n\nMy prediction is that internally they’ll have a fully autonomous AI researcher by Q2 2027, capable of running meaningful research loops with little to no human intervention.\n\nThat’s when the fast take off goes https://t.co/EFrd1LWA5f",
+      "deadline": "2027-06-30",
+      "screenshot": "screenshots/2096660772784873934.png"
+    },
+    {
+      "author": "@VraserX",
+      "post_url": "https://x.com/VraserX/status/2097000692884058574",
+      "posted_at": "2026-09-07",
+      "claim": "OpenAI will launch its io device by early 2027 (or by the end of 2026).",
+      "quote": "I genuinely think interactions this natural will be reality within a year. And I’d bet OpenAI’s io device lands by the end of this year or early next year.\n\nOpenAI will literally release HER. https://t.co/ZMz4tRukO8",
+      "deadline": "2027-03-31",
+      "screenshot": "screenshots/2097000692884058574.png"
+    },
+    {
+      "author": "@Yuchenj_UW",
+      "post_url": "https://x.com/Yuchenj_UW/status/2023067727846580631",
+      "posted_at": "2026-02-15",
+      "claim": "By the end of 2026, AI will be writing Minecraft-level games or generating entire Minecraft worlds from a world model, without a traditional game engine.",
+      "quote": "I stopped reading at “AI is dying.”\n\nBy the end of 2026, AI will likely be writing Minecraft-level games, or just generating entire Minecraft worlds from a world model. No game engine needed.\n\nBetting against the exponential curve is not going to age well. https://t.co/2ARkqyIGTf",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2023067727846580631.png"
+    },
+    {
+      "author": "@teortaxesTex",
+      "post_url": "https://x.com/teortaxesTex/status/2113463634013610048",
+      "posted_at": "2026-10-23",
+      "claim": "By Q1 2027 there will be a second wave of Chinese AI startup die-off (shutdowns, fire sales, or Baichuan-style absorptions).",
+      "quote": "Speaking of the ruthlessness of the sage\nI think that by Q1 2027 we'll see the second wave of Chinese AI startup die-off (since they're Chinese, they might keep resisting as they get Baichuanized, but…); more decent ones will go this time, ones I root for, even. Capex needs are https://t.co/OZPHcM0cX6 https://t.co/O...",
+      "deadline": "2027-03-31",
+      "screenshot": "screenshots/2113463634013610048.png"
+    },
+    {
+      "author": "@peterwildeford",
+      "post_url": "https://x.com/peterwildeford/status/2041338736936464488",
+      "posted_at": "2026-04-07",
+      "claim": "By the end of 2026, the largest AI data centers will be about 1 GW and will hold about 500,000 Nvidia Blackwell chips.",
+      "quote": "@mlipman13 I expect the largest data centers at the end of 2026 will be ~1GW and will hold ~500,000 Nvidia Blackwell chips",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2041338736936464488.png"
+    },
+    {
+      "author": "@scaling01",
+      "post_url": "https://x.com/scaling01/status/2006904112311578875",
+      "posted_at": "2026-01-02",
+      "claim": "By the end of 2026, frontier models will have a roughly 89% win rate on benchmarks against the then-current best models (as of early January 2026, e.g. GPT-5.2).",
+      "quote": "by the end of 2026 frontier models will have a roughly 89% winrate on benchmarks against current best models\n\nthe performance gap will be like the one between GPT-4-Turbo and o1, or o1 and gpt-5.2 https://t.co/lruj6ajplU",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2006904112311578875.png"
+    },
+    {
+      "author": "@nextbigfuture",
+      "post_url": "https://x.com/nextbigfuture/status/2076054187805442527",
+      "posted_at": "2026-07-11",
+      "claim": "Grok will run on Tesla/xAI AI5 chips starting in Q1 or Q2 2027.",
+      "quote": "Best value in AI will get wven better with future Grok running on AI5 chips starting q1 or q2 2027. And then at scale late in 2027. @elonmusk https://t.co/xXtdvHvggL",
+      "deadline": "2027-06-30",
+      "screenshot": "screenshots/2076054187805442527.png"
+    },
+    {
+      "author": "@nextbigfuture",
+      "post_url": "https://x.com/nextbigfuture/status/2057275376783814986",
+      "posted_at": "2026-05-21",
+      "claim": "xAI will have 2 gigawatts or more of AI data-center capacity completed by the end of 2026.",
+      "quote": "xAI can be more profitable than spacex. Xai is building 2 gigawatts or more of ai data center. And they will be done by Ty end of this year. 1 gigawatt of data center would be $50 billion per year. $40-45 billion per year of gross margin. Based upon the $15 billion per year to",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2057275376783814986.png"
+    },
+    {
+      "author": "@bindureddy",
+      "post_url": "https://x.com/bindureddy/status/2033229896017997966",
+      "posted_at": "2026-03-15",
+      "claim": "Artificial Super Intelligence will be achieved within 12 months of 2026-03-15 (by 2027-03-15).",
+      "quote": "We are shockingly close to automating frontier model training\n \nAI models will train and evaluate new versions of itself\n\nGPT 6 will be trained by GPT 5.4 and 6 will turn train GPT-7 10x faster than before!!\n\n12 months from now - we should have Artificial Super Intelligence",
+      "deadline": "2027-03-15",
+      "screenshot": "screenshots/2033229896017997966.png"
+    },
+    {
+      "author": "@JOBhakdi",
+      "post_url": "https://x.com/JOBhakdi/status/2071514470023668118",
+      "posted_at": "2026-06-29",
+      "claim": "Grok will surpass Anthropic (Claude) by mid-2027.",
+      "quote": "I said a few months ago that Grok has a high likelihood of surpassing Anthropic by mid 2027.\n\nCursor and compute , plus compounding Elon insight into the nature of AGI, plus SpaceX war chest and AI focus = extreme progress https://t.co/rU5HMLBOB2",
+      "deadline": "2027-06-30",
+      "screenshot": "screenshots/2071514470023668118.png"
+    },
+    {
+      "author": "@nextbigfuture",
+      "post_url": "https://x.com/nextbigfuture/status/2113027212589113527",
+      "posted_at": "2026-10-21",
+      "claim": "Tesla will turn on (open to) customers for its robotaxi fleet in Q2 2027.",
+      "quote": "Q2 2027 turn on the customers for the robotaxi fleet.",
+      "deadline": "2027-06-30",
+      "screenshot": "screenshots/2113027212589113527.png"
+    },
+    {
+      "author": "@zephyr_z9",
+      "post_url": "https://x.com/zephyr_z9/status/2053847747389014086",
+      "posted_at": "2026-05-11",
+      "claim": "Anthropic and OpenAI combined will hit $200 billion in revenue/ARR by the end of 2026.",
+      "quote": "OK\nSO Anthropic + OAI are already at $80B in 4 months\nThey will easily hit $200B by the end of this year https://t.co/DpYSnSiI9x",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2053847747389014086.png"
+    },
+    {
+      "author": "@markgurman",
+      "post_url": "https://x.com/markgurman/status/1832055411136184788",
+      "posted_at": "2024-09-06",
+      "claim": "Apple will release a new iPhone SE with an OLED, edge-to-edge display and no home button in 2025.",
+      "quote": "A new iPhone SE with an OLED display, edge-to-edge screen and no home button is in advanced testing, but a release isn’t planned until next year. A fresh AirTag is also in development, though Apple isn’t planning a release until next year either. https://t.co/F0iRgsxMOS",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1832055411136184788.png"
+    },
+    {
+      "author": "@markgurman",
+      "post_url": "https://x.com/markgurman/status/1859705125528535235",
+      "posted_at": "2024-11-21",
+      "claim": "Apple will launch its revamped LLM-powered Siri by spring 2026.",
+      "quote": "NEW: Apple is racing to develop a more conversational version of its Siri digital assistant, aiming to catch up with OpenAI’s ChatGPT and other voice services. The company plans to introduce the revamped LLM Siri next year and launch it by spring 2026. https://t.co/wDaUSsKdP9",
+      "deadline": "2026-06-21",
+      "screenshot": "screenshots/1859705125528535235.png"
+    },
+    {
+      "author": "@markgurman",
+      "post_url": "https://x.com/markgurman/status/1922079746847895913",
+      "posted_at": "2025-05-13",
+      "claim": "Apple will launch the thin iPhone 17 “Air” in 2025.",
+      "quote": "Samsung on Monday rolled out a slimmed-down Galaxy S25 Edge smartphone, kicking off a wave of drastically thinner handsets expected to launch this year, including the iPhone 17 “Air.” Here are the details: https://t.co/nm8JQeI3me",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1922079746847895913.png"
+    },
+    {
+      "author": "@markgurman",
+      "post_url": "https://x.com/markgurman/status/1925630384542232690",
+      "posted_at": "2025-05-22",
+      "claim": "Apple will release Meta-like smart glasses at the end of 2026.",
+      "quote": "NEW: Apple is aiming to release Meta-like smart glasses at the end of next year as part of a push into AI-enhanced gadgets, but it has shelved plans for a smartwatch that can analyze its surroundings with a built-in camera. https://t.co/rlsKKRQFDK",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/1925630384542232690.png"
+    },
+    {
+      "author": "@markgurman",
+      "post_url": "https://x.com/markgurman/status/2116925585423528324",
+      "posted_at": "2026-11-01",
+      "claim": "Apple will release a wave of iPad updates in the first half of 2027, including a new model, an OLED iPad Air, and a faster iPad Pro with a vapor chamber.",
+      "quote": "Also in Power On: Apple is planning a wave of iPad updates in the first half of 2027, including a new model, OLED iPad Air and a faster iPad Pro with a vapor chamber. Don’t expect new iPad launches in the second half of the year. https://t.co/XYkzglVR8h",
+      "deadline": "2027-06-30",
+      "screenshot": "screenshots/2116925585423528324.png"
+    },
+    {
+      "author": "@mingchikuo",
+      "post_url": "https://x.com/mingchikuo/status/1828959136421425493",
+      "posted_at": "2024-08-29",
+      "claim": "In the 2025 iPhone lineup, only iPhone 17 Pro Max will have 12GB of RAM; the ultra-thin iPhone, iPhone 17, iPhone 17 Pro, and SE4 will all have 8GB.",
+      "quote": "Among the 2025 new iPhone models, only the iPhone 17 Pro Max will feature the following specifications:\n\n1. 12GB DRAM (while the ultra-thin iPhone, iPhone 17, iPhone 17 Pro, and SE4 will all have 8GB). Enhanced on-device AI capabilities will likely be a major selling point for",
+      "deadline": "2025-09-30",
+      "screenshot": "screenshots/1828959136421425493.png"
+    },
+    {
+      "author": "@mingchikuo",
+      "post_url": "https://x.com/mingchikuo/status/1833474083201421528",
+      "posted_at": "2024-09-10",
+      "claim": "The 2025 MacBook Pro will continue to use a mini-LED display (not OLED).",
+      "quote": "@SamuelErdl1999 @filipvabrousek @DSCCRoss Ross @DSCCRoss is an expert on displays (not just Apple products). I think the 2025 MacBook Pro will continue to use the mini-LED.",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1833474083201421528.png"
+    },
+    {
+      "author": "@mingchikuo",
+      "post_url": "https://x.com/mingchikuo/status/1853045198416490806",
+      "posted_at": "2024-11-03",
+      "claim": "Apple's only new head-mounted display device in 2025 will be a Vision Pro with an upgraded M5 processor.",
+      "quote": "As I understand it, production of the cheaper Vision Pro has been delayed beyond 2027 for a while now. This means Apple's only new head-mounted display device in 2025 will be the Vision Pro with an upgraded M5 processor.\n\nI think what really drove Apple to delay the cheaper",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1853045198416490806.png"
+    },
+    {
+      "author": "@mingchikuo",
+      "post_url": "https://x.com/mingchikuo/status/1897706262240149915",
+      "posted_at": "2025-03-06",
+      "claim": "Xiaomi 16 Pro will launch in late 2025 and will use a metal mid-frame produced with Bright Laser Technologies 3D printing.",
+      "quote": "My latest industry survey shows that Xiaomi’s upcoming flagship, the Xiaomi 16 Pro, set to launch in late 2025, is also adopting a metal mid-frame produced with Bright Laser Technologies (BLT)’s 3D printing technology. This points to an accelerating trend of using 3D printing for",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1897706262240149915.png"
+    },
+    {
+      "author": "@mingchikuo",
+      "post_url": "https://x.com/mingchikuo/status/1894076780602151351",
+      "posted_at": "2025-02-24",
+      "claim": "In 2026, Apple's new Houston factory will begin producing AI servers powered by the high-end M5 processor.",
+      "quote": "In 2026, Apple's new Houston, USA factory will begin producing AI servers powered by the high-end M5 processor.\n\nApple announced on Feb 24, 2025, that it will invest over $500 billion in the U.S. over the next four years, including opening a Houston factory in 2026 to build AI https://t.co/QoqXqnOhl9",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/1894076780602151351.png"
+    },
+    {
+      "author": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/1900858831237767246",
+      "posted_at": "2025-03-15",
+      "claim": "SpaceX will launch over 90% of all of Earth's payload mass to orbit in 2025, with China around 5% and the rest of the world around 5%.",
+      "quote": "SpaceX will launch over 90% of all of Earth’s payload mass to orbit this year. \n\nChina will be ~5% and rest of world, including rest of America, around 5%.\n\nWhen Starship is launching at high rate, SpaceX will probably carry &gt;99% of Earth’s payload mass to orbit. This is https://t.co/BtpzIAg3Nj",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1900858831237767246.png"
+    },
+    {
+      "author": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/1866806393606639973",
+      "posted_at": "2024-12-11",
+      "claim": "Tesla will start unsupervised FSD (true driverless / unsupervised Full Self-Driving) in 2025.",
+      "quote": "@stats_feed Not Teslas, once unsupervised FSD starts to happen next year",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1866806393606639973.png"
+    },
+    {
+      "author": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/2006513491105165411",
+      "posted_at": "2025-12-31",
+      "claim": "In 2026 Neuralink will start high-volume production of brain-computer interface devices and move to a streamlined, almost entirely automated surgical procedure.",
+      "quote": "Neuralink will start high-volume production of brain-computer interface devices and move to a streamlined, almost entirely automated surgical procedure in 2026. \n\nDevice threads will go through the dura, without the need to remove it. This is a big deal. https://t.co/nfNmtFHKsp",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2006513491105165411.png"
+    },
+    {
+      "author": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/1900774290682683612",
+      "posted_at": "2025-03-15",
+      "claim": "A SpaceX Starship will depart for Mars at the end of 2026, carrying Optimus robots.",
+      "quote": "Starship departs for Mars at the end of next year, carrying Optimus. \n\nIf those landings go well, then human landings may start as soon as 2029, although 2031 is more likely. https://t.co/JRBB95sgNN",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/1900774290682683612.png"
+    },
+    {
+      "author": "@MKBHD",
+      "post_url": "https://x.com/MKBHD/status/1879902219459600795",
+      "posted_at": "2025-01-16",
+      "claim": "Nintendo will present full Switch 2 specs in April 2025, and the hardware will have a larger display with smaller bezels, magnetic Joy-Cons, a full-width kickstand, and a top USB-C port.",
+      "quote": "Nintendo Switch 2 - Full specs coming April 2025\n- Larger display with smaller bezels\n- Magnetic Joy-cons\n- Full width kickstand\n- Top USB-C Port\n\nhttps://t.co/TkYC9bEgSP https://t.co/fOz2jgYSzz",
+      "deadline": "2025-04-30",
+      "screenshot": "screenshots/1879902219459600795.png"
+    },
+    {
+      "author": "@garyblack00",
+      "post_url": "https://x.com/garyblack00/status/1873745632684327073",
+      "posted_at": "2024-12-30",
+      "claim": "Tesla will launch a $25,000–$30,000 compact vehicle in the first half of 2025.",
+      "quote": "$TSLA Summary - 12/30/2024\n\nPositive Catalysts:\n1/ Trump streamlines federal process for securing autonomous driving licensure\n2/ $25K-30K TSLA compact launch in 2025 1H expands TSLA TAM; 2020 redux\n3/ FSD licensing deal with one or more OEMs\n4/ TSLA likely first to market with",
+      "deadline": "2025-06-30",
+      "screenshot": "screenshots/1873745632684327073.png"
+    },
+    {
+      "author": "@garyblack00",
+      "post_url": "https://x.com/garyblack00/status/1935114681405841489",
+      "posted_at": "2025-06-17",
+      "claim": "Tesla will launch a more affordable vehicle in 2025 Q3 (a different form factor such as a hatchback or smaller Model Y).",
+      "quote": "$TSLA Summary - 6/17/2025\n\nPositive Catalysts:\n1/ Trump streamlines federal process allowing TSLA to secure general unsupervised autonomy license nationally \n2/ More affordable vehicle launch in 2025/3Q can expand TAM if it’s a different form factor (e.g. hatchback, smaller M-Y).",
+      "deadline": "2025-09-30",
+      "screenshot": "screenshots/1935114681405841489.png"
+    },
+    {
+      "author": "@SawyerMerritt",
+      "post_url": "https://x.com/SawyerMerritt/status/2005670898335121598",
+      "posted_at": "2025-12-29",
+      "claim": "SpaceX will conduct the first launch of Starship V3 (including the debut of the Raptor V3 engine) in 2026.",
+      "quote": "2026 is going to be an epic year!\n\nSpaceX:\n• First launch of Starship V3, including the debut of the Raptor V3 engine\n• First launch of Starlink V3 satellites, bringing gigabit connectivity\n• Potential IPO\n\nNeuralink:\n• First patient will receive the new Blindsight brain chip https://t.co/v1xOrUgfTI",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2005670898335121598.png"
+    },
+    {
+      "author": "@Teslaconomics",
+      "post_url": "https://x.com/Teslaconomics/status/1873921911157383558",
+      "posted_at": "2024-12-31",
+      "claim": "SpaceX Starship Flight 7 will launch on January 10, 2025.",
+      "quote": "STARSHIP IS GETTING LIT ON JANUARY 10, 2025. 🔥\n\nI’M SO PUMPED!!! https://t.co/JzBo0iAukZ",
+      "deadline": "2025-01-10",
+      "screenshot": "screenshots/1873921911157383558.png"
+    },
+    {
+      "author": "@Teslaconomics",
+      "post_url": "https://x.com/Teslaconomics/status/2006375104994009497",
+      "posted_at": "2025-12-31",
+      "claim": "In 2026 Tesla will bring the Cybercab into real-world use, and software will turn existing Teslas into revenue-generating robotaxis.",
+      "quote": "Last day of 2025. Tomorrow, the calendar flips to 2026. And I truly believe 2026 will be the yr of the Tesla Cybercab. The next book of Tesla. This will be the yr software turns millions of Teslas into $ revenue generating robots, and changes the meaning of transportation https://t.co/NKOUmzkOUM",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2006375104994009497.png"
+    },
+    {
+      "author": "@Teslarati",
+      "post_url": "https://x.com/Teslarati/status/1928243548513620175",
+      "posted_at": "2025-05-30",
+      "claim": "Starship's next-generation build will be ready in late 2025 for future flights.",
+      "quote": "🚨 Starship’s Next-Gen build will be the ship that enables multiplanetary life, and will be ready in late 2025 for future flights. \n\nEventually, SpaceX will build “Future Starship,” which will likely be what will be used for manned flights in the coming years. \n\nManned flights https://t.co/JuaA58JpSl",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1928243548513620175.png"
+    },
+    {
+      "author": "@NASASpaceflight",
+      "post_url": "https://x.com/NASASpaceflight/status/1874098582338650617",
+      "posted_at": "2024-12-31",
+      "claim": "Raptor 3 will be the engine of choice for Starship later in 2025.",
+      "quote": "NSF's Gary Blair flew past SpaceX's McGregor test site and spotted a Raptor 3 on one of the test stands.\n\nRaptor 3 is expected to be the engine of choice for Starship later in 2025.\n\nMcGregor is the most active rocket engine test site in the world.\n.\nhttps://t.co/FPLtWlCyWx https://t.co/2QDsLBlfle",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1874098582338650617.png"
+    },
+    {
+      "author": "@SemiAnalysis_",
+      "post_url": "https://x.com/SemiAnalysis_/status/1990449859321888935",
+      "posted_at": "2025-11-17",
+      "claim": "Nobody else will have NVL72-class networking until the end of 2026.",
+      "quote": "Jensen’s Mellanox acquisition was one of the best in history, giving NVIDIA at least a two-year lead in scale-up networking. Nobody else will have NVL72-class networking until the end of 2026. The GB200 NVL72 was the first system in the world to have 72 GPUs in an all-to-all, https://t.co/JWn0ad99Ql",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/1990449859321888935.png"
+    },
+    {
+      "author": "@SemiAnalysis_",
+      "post_url": "https://x.com/SemiAnalysis_/status/1951301284436345059",
+      "posted_at": "2025-08-01",
+      "claim": "Meta's Prometheus cluster will be delivered by the end of 2026 with 500,000 GB200/300 GPUs and 1,020 MW of IT power.",
+      "quote": "Meta is now set on building the largest AI training cluster in the world — and it’s not in buildings, it’s in tents.\nThe Prometheus cluster is expected to deliver by the end of 2026:\n♦️500,000 GB200/300 GPUs\n♦️1,020 MW of IT power\n♦️Over 3.17 trillion TFLOPS — more than OpenAI’s https://t.co/wYZlw4zivh",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/1951301284436345059.png"
+    },
+    {
+      "author": "@SciGuySpace",
+      "post_url": "https://x.com/SciGuySpace/status/2110773397617578410",
+      "posted_at": "2026-10-15",
+      "claim": "Blue Origin's New Glenn will return to flight in the first half of 2027 and should quickly reach a monthly cadence.",
+      "quote": "New Glenn has demonstrated reuse, and once it returns to flight (1H of 2027) it should quickly reach a monthly cadence with 3X the lift capacity of Neutron. New Glenn has a bajillion dollars of Artemis related launches on the books.\n\nBy contrast Neutron is likely to debut in mid- https://t.co/bbtCFAQfGI",
+      "deadline": "2027-06-30",
+      "screenshot": "screenshots/2110773397617578410.png"
+    },
+    {
+      "author": "@UniverseIce",
+      "post_url": "https://x.com/UniverseIce/status/1949820077425250595",
+      "posted_at": "2025-07-28",
+      "claim": "Samsung Galaxy S26 Ultra will launch with a thinner ~7.x mm body, slightly increased width and height, a slightly lower weight, and a 6.9-inch display using CoE depolarizer and third-generation anti-reflective technology.",
+      "quote": "This is what we currently know about the Samsung Galaxy S26 Ultra:\n\nThe body will become even thinner at 7.x mm, with slightly increased width and height, while weighing a few grams less\n\n6.9-inch display featuring CoE depolarizer technology + third-generation anti-reflective https://t.co/Jp0M8RtQ9m",
+      "deadline": "2026-02-28",
+      "screenshot": "screenshots/1949820077425250595.png"
+    },
+    {
+      "author": "@UniverseIce",
+      "post_url": "https://x.com/UniverseIce/status/1965368429134971265",
+      "posted_at": "2025-09-09",
+      "claim": "The Samsung Galaxy S26 Ultra's camera bump will be 4.5 mm (vs 2.4 mm on S25 Ultra).",
+      "quote": "The Samsung Galaxy S26 Ultra's camera bump reaches 4.5mm (compared to 2.4mm on the S25 Ultra), driven by the large-aperture main camera and telephoto lens. Hopefully, the improvement will justify this increased thickness. Samsung could easily accommodate a larger telephoto sensor https://t.co/hyKT8KuHNn",
+      "deadline": "2026-02-28",
+      "screenshot": "screenshots/1965368429134971265.png"
+    },
+    {
+      "author": "@UniverseIce",
+      "post_url": "https://x.com/UniverseIce/status/2118220509473320983",
+      "posted_at": "2026-11-05",
+      "claim": "The Galaxy S27 series and iPhone 18 will compete on the same stage early in 2027.",
+      "quote": "The Galaxy S27 series and iPhone 18 will compete on the same stage early next year. Which one will you choose?",
+      "deadline": "2027-03-31",
+      "screenshot": "screenshots/2118220509473320983.png"
+    },
+    {
+      "author": "@jon_prosser",
+      "post_url": "https://x.com/jon_prosser/status/1892316263440896346",
+      "posted_at": "2025-02-19",
+      "claim": "The iPhone 17 Air will come in September 2025, with the rest of the iPhone 17 lineup.",
+      "quote": "There seems to be some confusion in the comments of our iPhone Air video 😂\n\nThe iPhone 17 Air is not the same phone as the iPhone 16e— iPhone 17 Air is coming in September.. with the rest of the phones that have “17” at the end. https://t.co/PxTjZSEXjR",
+      "deadline": "2025-09-30",
+      "screenshot": "screenshots/1892316263440896346.png"
+    },
+    {
+      "author": "@OnLeaks",
+      "post_url": "https://x.com/OnLeaks/status/1941092359166640332",
+      "posted_at": "2025-07-04",
+      "claim": "Samsung Galaxy Z Fold7, Z Flip7, Z Flip7 FE, Galaxy Watch8, Watch8 Ultra and Watch8 Classic will be available to pre-order starting July 9, 2025 at 3pm and available on July 25, 2025.",
+      "quote": "#Samsung #GalaxyZFold7 #GalaxyZFlip7 #GalaxyZFlip7FE #GalaxyWatch8 #GalaxyWatch8Ultra2025 #GalaxyWatch8Classic will be available to pre-order starting 07/09 3PM and available on 07/25 #GalaxyUnpacked https://t.co/4FlUnlVjMI",
+      "deadline": "2025-07-25",
+      "screenshot": "screenshots/1941092359166640332.png"
+    },
+    {
+      "author": "@NotATeslaApp",
+      "post_url": "https://x.com/NotATeslaApp/status/2091330461490405762",
+      "posted_at": "2026-08-23",
+      "claim": "Tesla will not sell Cybercab units to the public before the end of 2026; everything produced in 2026 will be for testing and Tesla's own robotaxi network.",
+      "quote": "@wholemars I don’t think Tesla is going to be selling any before the end for 2026. Everything will be for testing and their Robotaxi network.",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2091330461490405762.png"
+    },
+    {
+      "author": "@MKBHD",
+      "post_url": "https://x.com/MKBHD/status/2121423916006617237",
+      "posted_at": "2026-11-14",
+      "claim": "The Tesla Cybercab will not be publicly available for under $30,000 by the end of 2026.",
+      "quote": "The memes are everywhere, so let’s go back over the bet: Cybercab publicly available for under $30k by the end of 2026\n\nMy hair is safe for several reasons\n1: No deliveries yet. But they’re estimating starting in December so that’s neat\n2: Invite only, not actually publicly https://t.co/NCD2aFbe2c",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2121423916006617237.png"
+    },
+    {
+      "author": "@UniverseIce",
+      "post_url": "https://x.com/UniverseIce/status/2104758778726109407",
+      "posted_at": "2026-09-29",
+      "claim": "Galaxy S27 Ultra will no longer have a 3× telephoto camera; its rear system will jump from a 1× main camera to a 5× telephoto, with an ISOCELL HP6 main sensor.",
+      "quote": "It is now confirmed that the Galaxy S27 Ultra will no longer have a 3× telephoto camera.\nThis means its rear camera system will jump directly from the 1× main camera to the 5× telephoto camera.\nThe main camera uses the ISOCELL HP6, essentially a Galaxy-customized version of the https://t.co/qYGcdX93oy",
+      "deadline": "2027-03-31",
+      "screenshot": "screenshots/2104758778726109407.png"
+    },
+    {
+      "author": "@zacbowden",
+      "post_url": "https://x.com/zacbowden/status/1990812815385399304",
+      "posted_at": "2025-11-18",
+      "claim": "New AI productivity features, including a text generator that works across the entire OS in any text box, are coming to Windows 11 in 2026.",
+      "quote": "Some handy new AI productivity features are coming to Windows 11 in 2026. There's a new text generator that works across the entire OS, in any text box, and more https://t.co/3PqOZf1UuC",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/1990812815385399304.png"
+    },
+    {
+      "author": "@MacRumors",
+      "post_url": "https://x.com/MacRumors/status/2123020024634040645",
+      "posted_at": "2026-11-18",
+      "claim": "iPhone 18 and iPhone Air 2 will launch in March 2027, with display production beginning soon ahead of that launch.",
+      "quote": "iPhone 18 and iPhone Air 2 Display Production to Begin Soon Ahead of March Launch https://t.co/95YiRoT9XV https://t.co/2qXUPsZFCn",
+      "deadline": "2027-03-31",
+      "screenshot": "screenshots/2123020024634040645.png"
+    },
+    {
+      "author": "@MacRumors",
+      "post_url": "https://x.com/MacRumors/status/2121251054348304414",
+      "posted_at": "2026-11-13",
+      "claim": "iPhone 18 and iPhone 18e will come in spring 2027 with an A20 chip.",
+      "quote": "iPhone 18 and 18e Coming in Spring 2027 With A20 Chip https://t.co/az5FbStb4W https://t.co/4tEOIWSMtk",
+      "deadline": "2027-06-21",
+      "screenshot": "screenshots/2121251054348304414.png"
+    },
+    {
+      "author": "@MacRumors",
+      "post_url": "https://x.com/MacRumors/status/2115119980266258451",
+      "posted_at": "2026-10-27",
+      "claim": "Apple will release MacBook Neo 2 in the first half of 2027.",
+      "quote": "Apple Reportedly Plans to Release MacBook Neo 2 in First Half of 2027 https://t.co/GxoJPlcgg0 https://t.co/vtv7Khn3jt",
+      "deadline": "2027-06-30",
+      "screenshot": "screenshots/2115119980266258451.png"
+    },
+    {
+      "author": "@wccftech",
+      "post_url": "https://x.com/wccftech/status/2123153241752129894",
+      "posted_at": "2026-11-18",
+      "claim": "Consumer NAND prices will decline another 5–10% in early 2027, after a 20% decline already observed.",
+      "quote": "Consumer NAND prices decline by 20% as the SSD market finally shows signs of relief, with another 5-10% decline expected in early 2027. 🔗 https://t.co/fXTIz3SgWQ https://t.co/Rhnjc23e36",
+      "deadline": "2027-03-31",
+      "screenshot": "screenshots/2123153241752129894.png"
+    },
+    {
+      "author": "@MarcusHouse",
+      "post_url": "https://x.com/MarcusHouse/status/2118466559350026386",
+      "posted_at": "2026-11-05",
+      "claim": "Blue Origin's New Glenn will not fly again in 2026.",
+      "quote": "Surprising absolutely no one, New Glenn will not fly again this year.\n\nIMPRESSIVE speed all the same. What they've done in such a short time is remarkable. I think it was kind of silly to suggest a 2026 return to flight was even remotely realistic. https://t.co/tcA5HWoF3q",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2118466559350026386.png"
+    },
+    {
+      "author": "@TroyTeslike",
+      "post_url": "https://x.com/TroyTeslike/status/1870610763494445190",
+      "posted_at": "2024-12-21",
+      "claim": "Tesla will release its actual quarterly delivery numbers on January 2, 2025.",
+      "quote": "@DataCentersBTC I will tweet my final estimate on December 31st. Tesla will release the actual numbers on January 2nd.\n\nSales are down this year in Europe and the US compared to last year, but they are up in China.",
+      "deadline": "2025-01-02",
+      "screenshot": "screenshots/1870610763494445190.png"
+    },
+    {
+      "author": "@TroyTeslike",
+      "post_url": "https://x.com/TroyTeslike/status/1869924485299601843",
+      "posted_at": "2024-12-20",
+      "claim": "Tesla will have a compact car on sale that contributes to deliveries in Q3 and Q4 2025.",
+      "quote": "@garyblack00 @JimPurewal When calculating 2025 deliveries. I assumed Congress will have to approve it which will most likely happen in March 2025. The $7,500 difference will affect sales in Q2, Q3, Q4 next year. The compact car will help in Q3 and Q4.",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1869924485299601843.png"
+    },
+    {
+      "author": "@SemiAnalysis_",
+      "post_url": "https://x.com/SemiAnalysis_/status/2071840399627288746",
+      "posted_at": "2026-06-30",
+      "claim": "Nvidia data-center compute revenue will be about 20% higher than then-consensus expectations for the second half of Nvidia's FY2027.",
+      "quote": "We are seeing a huge second half ramp for Nvidia this year. Our Accelerator Model estimate has Nvidia DC compute revenue 20% higher compared to consensus expectations for 2H FY2027. Rubin will have a big ramp after being pushed out due to earlier HBM4 issues that are now resolved https://t.co/VV2XejLiCj",
+      "deadline": "2027-02-28",
+      "screenshot": "screenshots/2071840399627288746.png"
+    },
+    {
+      "author": "@zacbowden",
+      "post_url": "https://x.com/zacbowden/status/2088571374205878348",
+      "posted_at": "2026-08-15",
+      "claim": "Microsoft will begin shipping its big Taskbar and Start menu upgrades for Windows 11 in 2026.",
+      "quote": "It looks like Microsoft is finally gearing up to begin shipping its big Taskbar and Start menu upgrades for Windows 11 in 2026!\n\nhttps://t.co/mFXQNXNAHF\n\nThe latest Release Preview update includes the new movable and resizable Taskbar, along with the more customizable Start menu https://t.co/F6pGDPIfSB",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2088571374205878348.png"
+    },
+    {
+      "author": "@wccftech",
+      "post_url": "https://x.com/wccftech/status/2109703528969335112",
+      "posted_at": "2026-10-12",
+      "claim": "The NVIDIA RTX 5080 24 GB GPU is expected to arrive in Q1 2027 as the new flagship Blackwell GeForce GPU.",
+      "quote": "NVIDIA RTX 5080 24 GB GPU expected to arrive in Q1 2027 as the new flagship Blackwell GeForce GPU. 🔗 https://t.co/lGTGMZ02XS https://t.co/0QevHXdQW1",
+      "deadline": "2027-03-31",
+      "screenshot": "screenshots/2109703528969335112.png"
+    },
+    {
+      "author": "@wccftech",
+      "post_url": "https://x.com/wccftech/status/2095536765939654871",
+      "posted_at": "2026-09-03",
+      "claim": "Intel Nova Lake 'Core Ultra 400' 28-core desktop CPUs will launch in Q1 2027.",
+      "quote": "Intel Nova Lake \"Core Ultra 400\" 28-core desktop CPUs launch in Q1 2027, followed by 52-core models, Razor Lake eyes Q4 2027 and Hammer Lake positioned for LGA 1954. 🔗 https://t.co/Db0Ta3J0df https://t.co/3mS9jUuWjF",
+      "deadline": "2027-03-31",
+      "screenshot": "screenshots/2095536765939654871.png"
+    },
+    {
+      "author": "@markgurman",
+      "post_url": "https://x.com/markgurman/status/1827356247408165025",
+      "posted_at": "2024-08-24",
+      "claim": "The updated MacBook Air will not come until spring 2025.",
+      "quote": "Sticking to the usual pattern, I don’t expect new Macs to be announced until October. I do expect the Mac mini to be the most notable M4 Mac this year, but there are also new MacBook Pros. The updated MacBook Air isn’t coming until spring, with pro Mac desktops coming later.",
+      "deadline": "2025-06-21",
+      "screenshot": "screenshots/1827356247408165025.png"
+    },
+    {
+      "author": "@markgurman",
+      "post_url": "https://x.com/markgurman/status/1868280900267434355",
+      "posted_at": "2024-12-15",
+      "claim": "Apple’s AirTag 2, coming in 2025, will have a new ultra-wideband chip from the iPhone 15 that triples its finding range.",
+      "quote": "Apple’s AirTag 2 — coming next year — will have a new ultra-wide-band chip from the iPhone 15 to triple its finding range. https://t.co/FtUcR2XSnL",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1868280900267434355.png"
+    },
+    {
+      "author": "@mingchikuo",
+      "post_url": "https://x.com/mingchikuo/status/1832075299460399578",
+      "posted_at": "2024-09-06",
+      "claim": "Apple's in-house 5G chip shipments will reach 35–40 million units in 2025.",
+      "quote": "My latest supply chain survey indicates that Apple's in-house 5G chip shipments will grow rapidly and replace Qualcomm's 5G chips. It's estimated that Apple's in-house 5G chip shipments will reach 35-40 million units in 2025, 90-110 million in 2026, and 160-180 million in 2027. https://t.co/miNhd324S9",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1832075299460399578.png"
+    },
+    {
+      "author": "@mingchikuo",
+      "post_url": "https://x.com/mingchikuo/status/1981051589000671742",
+      "posted_at": "2025-10-22",
+      "claim": "Most iPhone Air suppliers will reduce capacity by more than 80% by 1Q 2026.",
+      "quote": "iPhone Air demand has fallen short of expectations, leading the supply chain to begin scaling back both shipments and production capacity. Most suppliers are expected to reduce capacity by more than 80% by 1Q26, while some components with longer lead times are expected to be",
+      "deadline": "2026-03-31",
+      "screenshot": "screenshots/1981051589000671742.png"
+    },
+    {
+      "author": "@munster_gene",
+      "post_url": "https://x.com/munster_gene/status/2006400808565215746",
+      "posted_at": "2025-12-31",
+      "claim": "Tesla’s December / Q4 2025 deliveries will come in at 415k, versus the Street at 449k.",
+      "quote": "$TSLA and Elon signaling today that robotaxi production will start in April takes some pressure off December deliveries, which we should get this Friday.\n\nHere’s what I expect for Friday deliveries:\n\n1. I expect December deliveries to come in at 415k vs. the Street at 449k. This",
+      "deadline": "2026-01-02",
+      "screenshot": "screenshots/2006400808565215746.png"
+    },
+    {
+      "author": "@munster_gene",
+      "post_url": "https://x.com/munster_gene/status/1986129863120691273",
+      "posted_at": "2025-11-05",
+      "claim": "Tesla shareholders will approve Elon Musk’s pay package (the vote after the close the next day).",
+      "quote": "Tomorrow after the close, we find out about the Musk pay package. I think it will pass because shareholders win along with Elon. If I’m wrong and it gets voted down, $TSLA shareholders will slowly lose out.\n\nhttps://t.co/Pgp0wgbqBA",
+      "deadline": "2025-11-06",
+      "screenshot": "screenshots/1986129863120691273.png"
+    },
+    {
+      "author": "@munster_gene",
+      "post_url": "https://x.com/munster_gene/status/1991281463006744947",
+      "posted_at": "2025-11-19",
+      "claim": "Nvidia’s stock will be up 5–10% over the next week after the Nov 19, 2025 earnings call (it was already up 4% immediately after the call).",
+      "quote": "The $NVDA call just wrapped. Stock is up 4%.  I think it will be up 5-10% over the next week.\n\nThe takeaways:\n\n1. Jensen was over the top near and long term bullish.\n2. Guided Jan to 65% revenue growth up from 62% in July.\n3. Suggest revenue next year should be up at least 54%,",
+      "deadline": "2025-11-26",
+      "screenshot": "screenshots/1991281463006744947.png"
+    },
+    {
+      "author": "@munster_gene",
+      "post_url": "https://x.com/munster_gene/status/1984016560248209695",
+      "posted_at": "2025-10-30",
+      "claim": "Apple’s capex in 2025 will be about $12 billion (and about $14 billion in 2026 — not the scored claim).",
+      "quote": "$APPL expects small increases in Capex for AI and the private cloud, but the hybrid model of first and third party capacity will continue to be their approach going forward.\n\nMy take: Capex in 2025 will be about $12B, about $14B in 2026. Amazon, Microsoft, Google and Meta will",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1984016560248209695.png"
+    },
+    {
+      "author": "@munster_gene",
+      "post_url": "https://x.com/munster_gene/status/1995629098195190168",
+      "posted_at": "2025-12-01",
+      "claim": "The new Siri is likely on track for a spring 2026 release.",
+      "quote": "Three takeaways from the news that $AAPL’s head of AI, John Giannandrea, is going to “retire” in the spring of 2026.  Stock up a fraction in after hours on the news. \n\n1. The new Siri is likely on track for a spring release. While there was no mention in the press release about",
+      "deadline": "2026-06-21",
+      "screenshot": "screenshots/1995629098195190168.png"
+    },
+    {
+      "author": "@DivesTech",
+      "post_url": "https://x.com/DivesTech/status/1900492554031833265",
+      "posted_at": "2025-03-14",
+      "claim": "Apple will still sell roughly 225–230 million iPhones in FY2025 (Wedbush / Dan Ives forecast), even in a worst-case AI-delay scenario.",
+      "quote": "In a worst case scenario AI delays for Apple takes 10 million iPhone units (~4%) out of FY25 into FY26. We still expect Apple to sell roughly 225 million to 230 million iPhones in FY25 and see a major upward growth trend towards 245 million/250 million units in FY26. $325 PT 🍎🍏",
+      "deadline": "2025-09-27",
+      "screenshot": "screenshots/1900492554031833265.png"
+    },
+    {
+      "author": "@DivesTech",
+      "post_url": "https://x.com/DivesTech/status/1971513792975806676",
+      "posted_at": "2025-09-26",
+      "claim": "Tesla (TSLA) shares will reach about $600 within 12 months of Wedbush raising its price target to $600 (by 2026-09-26).",
+      "quote": "We are raising price target on Tesla to $600 reflecting our view that an accelerated AI autonomous path is now on the horizon in 2026 and investors are underestimating the major transformation underway.  We believe this will be the biggest growth chapter in Tesla’s history 🔥🐂",
+      "deadline": "2026-09-26",
+      "screenshot": "screenshots/1971513792975806676.png"
+    },
+    {
+      "author": "@DivesTech",
+      "post_url": "https://x.com/DivesTech/status/1989414253976252894",
+      "posted_at": "2025-11-14",
+      "claim": "There will be a major tech-stock rally into year-end 2025.",
+      "quote": "We expect a major tech rally into year-end as the Street is underestimating the scale and scope of this AI Revolution. Top of the 3rd inning in AI game in our view  @SquawkStreet 🔥🏆🐂📺👇@CNBC https://t.co/YPv2GzBHOA https://t.co/QMm6iCYxdV",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1989414253976252894.png"
+    },
+    {
+      "author": "@DivesTech",
+      "post_url": "https://x.com/DivesTech/status/1985297025877860447",
+      "posted_at": "2025-11-03",
+      "claim": "Wedbush is raising its CrowdStrike price target to $600 (12-month PT from Nov 3, 2025).",
+      "quote": "Raising PT CRWD to $600 reflecting increased momentum in the field around its cyber platform approach based on our recent checks coming in very strong with healthy momentum into 2026. The AI era is now coming to CRWD..so well positioned with new products and AI/cyber market🔥🐂🎯",
+      "deadline": "2026-11-03",
+      "screenshot": "screenshots/1985297025877860447.png"
+    },
+    {
+      "author": "@SemiAnalysis_",
+      "post_url": "https://x.com/SemiAnalysis_/status/1998132061501059541",
+      "posted_at": "2025-12-08",
+      "claim": "For full-year 2025, TSMC is tracking greater than 35% year-over-year revenue growth.",
+      "quote": "We project the industry will grow +66% y/y and +1% q/q in 4Q25. Major foundries are expected to see flat sequential growth in 4Q due to tariff-related pull-ins and a limited recovery in non-AI segments. For the full year 2025, TSMC is tracking &gt;35% y/y growth, while the rest of",
+      "deadline": "2026-01-16",
+      "screenshot": "screenshots/1998132061501059541.png"
+    },
+    {
+      "author": "@UniverseIce",
+      "post_url": "https://x.com/UniverseIce/status/2104495848617111838",
+      "posted_at": "2026-09-28",
+      "claim": "Over the next year the Huawei Mate 90 series will become one of the best-selling flagship smartphone lineups in China, second only to the iPhone 18 Pro series.",
+      "quote": "Remember this phone: the Huawei Mate 90 series.\n\nI predict that over the next year, it will become one of the best-selling flagship smartphone lineups in China, second only to the iPhone 18 Pro series.\n\nIt will be one of the two most important flagship lineups in the Chinese https://t.co/IoNF3rvTMX",
+      "deadline": "2027-09-28",
+      "screenshot": "screenshots/2104495848617111838.png"
+    },
+    {
+      "author": "@munster_gene",
+      "post_url": "https://x.com/munster_gene/status/1986557983745077358",
+      "posted_at": "2025-11-06",
+      "claim": "Cybercab production will be ramped by the end of 2026 (Munster’s own take on Musk’s April 2026 production-start comment).",
+      "quote": "Says starting production of Cybercab in April. I believe that's the first specifics on timing. Previously they talked about production starting in 2026. \n\nMy take: That means its ramped by the end of 2026.",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/1986557983745077358.png"
+    },
+    {
+      "author": "@DivesTech",
+      "post_url": "https://x.com/DivesTech/status/2052700569341395402",
+      "posted_at": "2026-05-08",
+      "claim": "Wedbush is raising its Apple price target to $400 (12-month PT from May 8, 2026).",
+      "quote": "We are raising our price target to $400 reflecting this new AI age coming to Apple that will enable Cupertino to finally get into the AI Revolution as we estimate roughly 20% of the world's population will access AI through an Apple device over the coming years. WWDC key 🍎📱🏆🐂",
+      "deadline": "2027-05-08",
+      "screenshot": "screenshots/2052700569341395402.png"
+    },
+    {
+      "author": "@DivesTech",
+      "post_url": "https://x.com/DivesTech/status/2016486310521827630",
+      "posted_at": "2026-01-28",
+      "claim": "Tesla Robotaxis will be rolled out to over 30 US cities in 2026.",
+      "quote": "Big focus on Tesla call will be Robotaxi rollout. Musk is now driving Tesla into its next stage of growth as \"wartime CEO\" and we expect Robotaxis to be rolled out to over 30 US cities in 2026. We believe the most important chapter in Tesla's growth story is\nnow beginning 🐂🍿",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2016486310521827630.png"
+    },
+    {
+      "author": "@DivesTech",
+      "post_url": "https://x.com/DivesTech/status/2016855198233141747",
+      "posted_at": "2026-01-29",
+      "claim": "Wedbush now has a $900 price target on Meta.",
+      "quote": "Meta: Ongoing investments across the business, including the infusion of AI capabilities across the company's ad stack and content recommendation engines, are already driving tangible benefits for the core advertising segment. Now $900 price target 🏆🐂",
+      "deadline": "2027-01-29",
+      "screenshot": "screenshots/2016855198233141747.png"
+    },
+    {
+      "author": "@AIDRIVR",
+      "post_url": "https://x.com/AIDRIVR/status/2000636673466782004",
+      "posted_at": "2025-12-15",
+      "claim": "Tesla will be operating beyond SAE Level 2 by December 2026 (AIDRIVR’s offered stake: his Model Y against a Cybertruck).",
+      "quote": "my Model Y to your Cybertruck that Tesla is operating beyond Level 2 by Dec 2026\n\nhow about it @ZacksJerryRig \nhttps://t.co/eiZpRObwh9 https://t.co/K998ENJeD0",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2000636673466782004.png"
+    },
+    {
+      "author": "@AIDRIVR",
+      "post_url": "https://x.com/AIDRIVR/status/2000703406487527461",
+      "posted_at": "2025-12-15",
+      "claim": "A nationwide Tesla Robotaxi rollout will not happen in 2026.",
+      "quote": "@ZacksJerryRig I highly doubt nationwide will happen next year (this bet was supposed to be about your claims about HW4 being L2 forever) but deal nonetheless 🤝\n\nalso FYI I’ve never given a timeline on when FSD will be finished, in fact I’ve called out Elon’s insane timeline promises many",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2000703406487527461.png"
+    },
+    {
+      "author": "@SemiAnalysis_",
+      "post_url": "https://x.com/SemiAnalysis_/status/2092371719835009030",
+      "posted_at": "2026-08-25",
+      "claim": "Western semiconductor-toolmakers’ China sales will remain resilient in 2026 on stockpiling (they decline in 2027–2028, which is not the scored claim).",
+      "quote": "We expect western toolmakers’ China sales to remain resilient in 2026 on stockpiling, but to decline in 2027 and 2028 due to China domestic substitution. (4/5)",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2092371719835009030.png"
+    },
+    {
+      "author": "@SciGuySpace",
+      "post_url": "https://x.com/SciGuySpace/status/2118435011435085848",
+      "posted_at": "2026-11-05",
+      "claim": "Stoke Space will conduct its first launch in early to mid-2027.",
+      "quote": "Stoke Space shipped its flight one first stage from Washington last night, and it is bound for the launch pad in Cape Canaveral. Big step toward a launch in early to mid-2027.",
+      "deadline": "2027-06-30",
+      "screenshot": "screenshots/2118435011435085848.png"
+    },
+    {
+      "author": "@SciGuySpace",
+      "post_url": "https://x.com/SciGuySpace/status/2103244729605664909",
+      "posted_at": "2026-09-24",
+      "claim": "A ULA Delta ship will not launch before April 2027.",
+      "quote": "I don’t bet on this garbage because I think it’s terrible for society, and in the case of space it would be unethical. But I have to say that a launch of a Delta ship before April would … be surprising.\n\nhttps://t.co/SNkRjSY7Cm",
+      "deadline": "2027-03-31",
+      "screenshot": "screenshots/2103244729605664909.png"
+    },
+    {
+      "author": "@TroyTeslike",
+      "post_url": "https://x.com/TroyTeslike/status/1906829878592524446",
+      "posted_at": "2025-03-31",
+      "claim": "Tesla Q1 2025 deliveries will be 355,000 units.",
+      "quote": "Here are my final Tesla delivery estimates for this quarter. I’m aiming for a lower error rate than my 2.6% average over the last 12 quarters.\n\nTesla Delivery Estimates for Q1 2025:\n• My estimate: 355,000\n• Analyst consensus: 377,592\n• Last year’s Q1 deliveries: 386,810\n\nThe https://t.co/TD3kj1vnnA",
+      "deadline": "2025-04-02",
+      "screenshot": "screenshots/1906829878592524446.png"
+    },
+    {
+      "author": "@TroyTeslike",
+      "post_url": "https://x.com/TroyTeslike/status/1939811745943396729",
+      "posted_at": "2025-06-30",
+      "claim": "Tesla Q2 2025 deliveries will be 356,000 units.",
+      "quote": "Here are my final Tesla delivery estimates for this quarter. I’m aiming for a lower error rate than my 3.0% average over the last 12 quarters.\n\nTesla Delivery Estimates for Q2 2025:\n• My estimate: 356,000\n• Analyst consensus: 385,086\n• Q2 2024 deliveries: 443,956\n\nThe analyst https://t.co/rRtBPGSHly",
+      "deadline": "2025-07-02",
+      "screenshot": "screenshots/1939811745943396729.png"
+    },
+    {
+      "author": "@TroyTeslike",
+      "post_url": "https://x.com/TroyTeslike/status/1973150745613500728",
+      "posted_at": "2025-09-30",
+      "claim": "Tesla Q3 2025 deliveries will be 481,000 units.",
+      "quote": "Hi everyone, here are the final Tesla delivery estimates for Q3 2025. For reference, deliveries were 462,890 units in Q3 2024.\n\n• My estimate: 481,000\n• Analyst consensus: 443,079 (from Tesla’s survey of 25 analysts, known as the Company-Compiled Consensus, published on Sep 26) https://t.co/2ngHCSq58i",
+      "deadline": "2025-10-02",
+      "screenshot": "screenshots/1973150745613500728.png"
+    },
+    {
+      "author": "@TroyTeslike",
+      "post_url": "https://x.com/TroyTeslike/status/1980735448298205643",
+      "posted_at": "2025-10-21",
+      "claim": "Tesla's Q3 2025 non-GAAP EPS will be $0.66.",
+      "quote": "Hi everyone. Here’s my detailed calculation for Tesla’s Q3 2025 earnings:\n\nNon-GAAP EPS:\n• My Estimate: $0.66\n• Analyst Consensus: $0.59\n\nThe last two columns show my estimate and the analyst consensus. Tesla will report the actual numbers tomorrow, October 22, after market https://t.co/4NZ1EeqEHd",
+      "deadline": "2025-10-22",
+      "screenshot": "screenshots/1980735448298205643.png"
+    },
+    {
+      "author": "@garyblack00",
+      "post_url": "https://x.com/garyblack00/status/1938016714479817071",
+      "posted_at": "2025-06-25",
+      "claim": "Tesla Q2 2025 deliveries will be 375,000 units (about −16% year-over-year), below Wall Street consensus of 397,000.",
+      "quote": "$TSLA ‘s next catalyst is 2Q deliveries next Wed July 2.  We now forecast 2Q delivs of 375K -16% YoY vs WS consensus of 397K -11% YoY.  This YoY decline would be worse than 1Q delivs of 337K -13% YoY reported on April 2.  \n\nWhile many investors argue that EV deliveries no longer https://t.co/q6OMJDYr8f",
+      "deadline": "2025-07-02",
+      "screenshot": "screenshots/1938016714479817071.png"
+    },
+    {
+      "author": "@garyblack00",
+      "post_url": "https://x.com/garyblack00/status/1980989486012989561",
+      "posted_at": "2025-10-22",
+      "claim": "Tesla will beat Q3 2025 Wall Street non-GAAP EPS consensus of $0.59; Gary's point estimate is $0.64.",
+      "quote": "@piloly @CuriousPejjy I expect a $TSLA 3Q beat today (WS non-GAAP  EPS $.59, my est $.64) and Elon being even more optimistic than usual in his commentary on Robotaxi timing and efficacy given the pending shareholder vote on his comp plan at the Annual Meeting on Nov 6, the outcome which was never in https://t.co/tv...",
+      "deadline": "2025-10-22",
+      "screenshot": "screenshots/1980989486012989561.png"
+    },
+    {
+      "author": "@garyblack00",
+      "post_url": "https://x.com/garyblack00/status/1980573135931048148",
+      "posted_at": "2025-10-21",
+      "claim": "Elon Musk's new compensation plan will win overwhelming 70–75% approval at Tesla's November 6, 2025 annual meeting.",
+      "quote": "Re-posting. I expect a bullish @elonmusk on Wednesday’s $TSLA earnings call in front of the Annual Meeting vote on Elon’s new comp plan in two weeks (11/6).  We expect overwhelming (70-75%) approval for Elon’s new comp plan at the Annual Meeting. https://t.co/CEkvP1nYGK",
+      "deadline": "2025-11-06",
+      "screenshot": "screenshots/1980573135931048148.png"
+    },
+    {
+      "author": "@NateTheHate2",
+      "post_url": "https://x.com/NateTheHate2/status/1962214416339833244",
+      "posted_at": "2025-08-31",
+      "claim": "There will be a Nintendo Direct in September 2025, in the second week of the month, on or around September 11 or 12.",
+      "quote": "Yes, there is a Nintendo Direct in September. \n\nWhen: The second week of the month, in the latter half on or around Sept 11 or 12th.",
+      "deadline": "2025-09-14",
+      "screenshot": "screenshots/1962214416339833244.png"
+    },
+    {
+      "author": "@NateTheHate2",
+      "post_url": "https://x.com/NateTheHate2/status/1950618051998523879",
+      "posted_at": "2025-07-30",
+      "claim": "Red Dead Redemption 2 will be released on Nintendo Switch 2 later in 2025.",
+      "quote": "@GTAVI_Countdown Where does that confirm me saying or expecting it will be in this Direct? I confirmed RDR2 as coming to SW2 later this year... nothing more.",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1950618051998523879.png"
+    },
+    {
+      "author": "@NateTheHate2",
+      "post_url": "https://x.com/NateTheHate2/status/1957886310896796027",
+      "posted_at": "2025-08-19",
+      "claim": "Starfield will be released on Nintendo Switch 2 in 2026.",
+      "quote": "Indiana Jones & the Great Circle won't be the only Bethesda game coming to Nintendo Switch 2 in 2026.\n\nSee that planet? You can go there.\n\nAside from landing on PS5... Starfield is planned for release on Nintendo Switch 2 in 2026. https://t.co/DmcgEpbPuN",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/1957886310896796027.png"
+    },
+    {
+      "author": "@NateTheHate2",
+      "post_url": "https://x.com/NateTheHate2/status/2120651969249399160",
+      "posted_at": "2026-11-11",
+      "claim": "The Legend of Zelda: Ocarina of Time on Nintendo Switch 2 will sell 8–8.5 million copies by year-end 2026.",
+      "quote": "The sales for Zelda: Ocarina of Time on Nintendo Switch 2 have been nothing short of exceptional.\n\nThis proves that Nintendo never had concern or fear about releasing a game (or games) around Grand Theft Auto 6.\n\nBy year end, I expect Ocarina of Time to sell 8-8.5m copies. https://t.co/vB6jPkdCWb",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2120651969249399160.png"
+    },
+    {
+      "author": "@garyblack00",
+      "post_url": "https://x.com/garyblack00/status/1873035826625380667",
+      "posted_at": "2024-12-28",
+      "claim": "Tesla Q4 2024 deliveries will be 505,000 units.",
+      "quote": "I continue to believe yesterday’s $TSLA weakness was more a function of the market (TSLA beta is = 2.0x NDX) than anything fundamental.  That said, TSLA 4Q deliv ests are all over the place (I’m at 505K, the IR-compiled consensus is 507K, and Bloomberg shows 512K).  Frankly, I’m https://t.co/E0B4jE8Z2b",
+      "deadline": "2025-01-02",
+      "screenshot": "screenshots/1873035826625380667.png"
+    },
+    {
+      "author": "@AIDRIVR",
+      "post_url": "https://x.com/AIDRIVR/status/1975441877693571385",
+      "posted_at": "2025-10-07",
+      "claim": "Tesla FSD v14 will not be released in the week of October 7, 2025.",
+      "quote": "FSD 14 WON’T RELEASE THIS WEEK\n\ntrust me, I have a pretty good track record\n\n(iykyk)",
+      "deadline": "2025-10-12",
+      "screenshot": "screenshots/1975441877693571385.png"
+    },
+    {
+      "author": "@NateTheHate2",
+      "post_url": "https://x.com/NateTheHate2/status/1904275415075606643",
+      "posted_at": "2025-03-24",
+      "claim": "There will be a Nintendo presentation in the week of March 24, 2025, on or around Thursday, March 27 (Nate believes it will be a Direct, but is not certain of the format).",
+      "quote": "To stop the constant questions: \n\nYes, I've heard there is a Nintendo presentation this week -- I believe it is on/around Thursday & it'll be a Direct; but I'm not 100% certain on the format at present.",
+      "deadline": "2025-03-30",
+      "screenshot": "screenshots/1904275415075606643.png"
+    },
+    {
+      "author": "@NateTheHate2",
+      "post_url": "https://x.com/NateTheHate2/status/1907597995287392502",
+      "posted_at": "2025-04-03",
+      "claim": "The Silent Hill 2 remake will come to both Xbox and Nintendo Switch 2 in 2026.",
+      "quote": "@JoshGamnChannel @Kripliss_Gaming Remains a PS-console exclusive until October. IF it is to come to Xbox/Switch 2... an announcement can only be made after that. My guess: SH2 comes to both platforms in 2026.",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/1907597995287392502.png"
+    },
+    {
+      "author": "@NateTheHate2",
+      "post_url": "https://x.com/NateTheHate2/status/1916203256763556283",
+      "posted_at": "2025-04-26",
+      "claim": "Gears of War: E-Day will miss a 2025 release.",
+      "quote": "@emnyc99 Haven't heard anything new. Personally opinion is that Gears EDay misses 2025, unfortunately.",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1916203256763556283.png"
+    },
+    {
+      "author": "@munster_gene",
+      "post_url": "https://x.com/munster_gene/status/2097735723348611369",
+      "posted_at": "2026-09-09",
+      "claim": "Apple will release iPhone 18, iPhone 18e and iPhone Air in spring 2027 (a split cycle after the Pro models).",
+      "quote": "$AAPL revenue for next March is too low.  \n\nThey kicked off keynote with the new iPhone Pro Models and did not lead up with the 18, 18e and Air. That means it's confirmed they're splitting the upgrade cycles. \n\n1. I expect we get 18, 18e and Air in the spring. \n2. That will",
+      "deadline": "2027-06-21",
+      "screenshot": "screenshots/2097735723348611369.png"
+    },
+    {
+      "author": "@SemiAnalysis_",
+      "post_url": "https://x.com/SemiAnalysis_/status/1968047293313245440",
+      "posted_at": "2025-09-16",
+      "claim": "Huawei will ship just above 800,000 Ascend units in 2025, much of that being Ascend 910Cs.",
+      "quote": "We expect Huawei to ship just above 800k Ascend units this year, much of those being Huawei Ascend 910Cs. This is a stark increase to their numbers last year, and SMIC, Huawei's fab partner, is ready to make millions more. https://t.co/QFpmRQUjdo",
+      "deadline": "2025-12-31",
+      "screenshot": "screenshots/1968047293313245440.png"
+    },
+    {
+      "author": "@SemiAnalysis_",
+      "post_url": "https://x.com/SemiAnalysis_/status/1993008241903821125",
+      "posted_at": "2025-11-24",
+      "claim": "Microsoft Azure year-over-year growth will accelerate to over 50% by December 2026.",
+      "quote": "Despite that, Microsoft remains on an exceptional growth trajectory. We expect Azure to accelerate to over 50% YoY growth by December 2026... (3/4) https://t.co/7by2ugScFU",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/1993008241903821125.png"
+    },
+    {
+      "author": "@zacbowden",
+      "post_url": "https://x.com/zacbowden/status/1910683208523411563",
+      "posted_at": "2025-04-11",
+      "claim": "Windows Recall general availability could take place as soon as May 2025 (GA in May 2025 or earlier).",
+      "quote": "Windows Recall is just about ready to ship. After an almost year-long delay, the controversial AI feature is finally at the last hurdle before general availability. I hear GA could take place as soon as May. https://t.co/99aVRTqwSP",
+      "deadline": "2025-05-31",
+      "screenshot": "screenshots/1910683208523411563.png"
+    },
+    {
+      "author": "@zacbowden",
+      "post_url": "https://x.com/zacbowden/status/1882473930532986894",
+      "posted_at": "2025-01-23",
+      "claim": "Microsoft will ship smaller Surface Pro and Surface Laptop models this spring (2025) with 11/12-inch screens, powered by Snapdragon X.",
+      "quote": "Some fun-sized Surface news! I hear Microsoft is gearing up to ship smaller versions of the Surface Pro and Surface Laptop this spring with 11/12-inch screens, powered by Snapdragon X.\n\nHere's what I know: https://t.co/t2rr8khqsD",
+      "deadline": "2025-06-21",
+      "screenshot": "screenshots/1882473930532986894.png"
+    },
+    {
+      "author": "@Erdayastronaut",
+      "post_url": "https://x.com/Erdayastronaut/status/1991942892232040600",
+      "posted_at": "2025-11-21",
+      "claim": "SpaceX will not complete a full Starship Mars-refueling campaign (about 10–15 tanker flights plus a depot, then a Mars-bound ship) in 2026.",
+      "quote": "@JulianGoesPro @Brianyot The refueling part is what's the hardest part. It'll require any where from 10-15 refueling launches and a depot before they can refuel a Starship to send to Mars. Even if everything went perfectly, I didn't see that happening next year.",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/1991942892232040600.png"
+    },
+    {
+      "author": "@zacbowden",
+      "post_url": "https://x.com/zacbowden/status/1899432952527831056",
+      "posted_at": "2025-03-11",
+      "claim": "The next-generation Snapdragon X Elite will arrive in October 2025.",
+      "quote": "@OpenInternetFan X Elite isn't even a year old yet. The next gen X Elite is coming in October.",
+      "deadline": "2025-10-31",
+      "screenshot": "screenshots/1899432952527831056.png"
+    },
+    {
+      "author": "@BenBajarin",
+      "post_url": "https://x.com/BenBajarin/status/2120550892600750365",
+      "posted_at": "2026-11-11",
+      "claim": "AMD will pass Intel on x86 server CPU revenue in mid-2027, with AMD's Mercury revenue share crossing 50%.",
+      "quote": "Looking at Mercury server CPU data and if trends hold, analyzing last 24 months as an average:\n\n$AMD passes $INTC on server revenue in mid-2027 and on units around 2028-29.\n\nRevenue (x86 server, Mercury)\n\nAMD’s share was 33.8% in 3Q24, 39.4% in 3Q25 and 45.6% in 3Q26, gaining about 6 points a year.\nAt that pace it c...",
+      "deadline": "2027-06-30",
+      "screenshot": "screenshots/2120550892600750365.png"
+    },
+    {
+      "author": "@BenBajarin",
+      "post_url": "https://x.com/BenBajarin/status/2097748099708162324",
+      "posted_at": "2026-09-09",
+      "claim": "Apple will easily capture 20–25% of the foldable-phone market in 2026.",
+      "quote": "Apple going to sell all the iPhone Duos they can make. Will be supply chain limited but in 2026 we think they easily get 20-25% of the foldable market in 2026 and increasing to 35-40% in 2027.  Again, only limited by how many they can make.",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2097748099708162324.png"
+    },
+    {
+      "author": "@GerberKawasaki",
+      "post_url": "https://x.com/GerberKawasaki/status/2105684246384042259",
+      "posted_at": "2026-10-01",
+      "claim": "Micron (MU) will reach at least $1,500 within 12 months; Gerber calls that price target conservative.",
+      "quote": "This is still a massive opportunity. Hard to come up with anything less than $1500 for a price target. I feel that’s conservative.  $MU https://t.co/flFnR7RJ8L",
+      "deadline": "2027-10-01",
+      "screenshot": "screenshots/2105684246384042259.png"
+    },
+    {
+      "author": "@GerberKawasaki",
+      "post_url": "https://x.com/GerberKawasaki/status/2110940827744956792",
+      "posted_at": "2026-10-16",
+      "claim": "SpaceX will buy Tesla in 2026.",
+      "quote": "So spaceX buys tesla this year. Thats has become obvious. $tsla $SPCX",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2110940827744956792.png"
+    },
+    {
+      "author": "@GerberKawasaki",
+      "post_url": "https://x.com/GerberKawasaki/status/2092746485284884695",
+      "posted_at": "2026-08-26",
+      "claim": "Nvidia EPS for this year (the fiscal year underway as of August 26, 2026) will be closer to $10.",
+      "quote": "Just in case you're studying business history... Nvidia is redefining it. I've never seen a company make $60 bil net in a qtr. up over 100%. Firing on all cylinders, delivering. Such good management. My god Nvidia is under valued. Looking like closer to $10 in EPS for this year. Historic multiple of 45.... so ya $45...",
+      "deadline": "2027-02-28",
+      "screenshot": "screenshots/2092746485284884695.png"
+    },
+    {
+      "author": "@tomwarren",
+      "post_url": "https://x.com/tomwarren/status/2108260038402064732",
+      "posted_at": "2026-10-08",
+      "claim": "Forza Horizon 6 is delayed on PS5 to January 2027 and will debut then alongside a new expansion.",
+      "quote": "as I reported last month, Forza Horizon 6 is being delayed on PS5 to January 2027. The delay means the PS5 version will now debut alongside a new expansion. Details 👇 https://t.co/zoJ0QgOeOu",
+      "deadline": "2027-01-31",
+      "screenshot": "screenshots/2108260038402064732.png"
+    },
+    {
+      "author": "@Stealth40k",
+      "post_url": "https://x.com/Stealth40k/status/2120696620543271028",
+      "posted_at": "2026-11-12",
+      "claim": "The Legend of Zelda: Ocarina of Time on Nintendo Switch 2 will sell at least 8 million copies worldwide by the end of 2026.",
+      "quote": "I expect The Legend of Zelda: Ocarina of Time to sell at least 8 million copies worldwide by the end of the year. \n\nHopefully, the new Switch 2 owners will try other games like Donkey Kong Bananza, Fire Emblem Fortune's Weave, Splatoon Raiders. etc. https://t.co/sizYJ5eMCn",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2120696620543271028.png"
+    }
+  ]
+}

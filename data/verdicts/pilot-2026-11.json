@@ -1,0 +1,809 @@
+{
+  "checked_at": "2026-11-19",
+  "verdicts": [
+    {
+      "post_url": "https://x.com/GaryMarcus/status/1777730295586001097",
+      "verdict": "right",
+      "evidence_url": "https://www.axios.com/2025/02/20/ai-agi-timeline-promises-openai-anthropic-deepmind",
+      "note": "By 2025-12-31 there was no generally recognized system smarter than any individual human across the general cognitive range the Marcus bet contemplates, and no published formal bet terms under which Musk was judged to have won. Major labs and press still treated AGI / generall..."
+    },
+    {
+      "post_url": "https://x.com/GaryMarcus/status/1777904244932432320",
+      "verdict": "wrong",
+      "evidence_url": "https://www.reuters.com/technology/openai-hits-500-billion-valuation-after-share-sale-source-says-2025-10-02/",
+      "note": "OpenAI's valuation rose, not fell 20% from $86B. SoftBank-led primary round finalized at $300B on 2025-03-31 (Bloomberg/Reuters). Employee share sale completed at $500B on 2025-10-02 (Reuters/Bloomberg). Latest credible figure on or before 2025-12-31 is $500B, far above the $6..."
+    },
+    {
+      "post_url": "https://x.com/GaryMarcus/status/1751403287071563859",
+      "verdict": "wrong",
+      "evidence_url": "https://openai.com/index/introducing-gpt-5/",
+      "note": "2025 saw continued large jumps, not a plateau-and-convergence: OpenAI o3 (2025-04-16), GPT-5 (2025-08-07), GPT-5.2 (2025-12-11); Google Gemini 2.0/2.5 and Gemini 3 (2025-11-18). The late-2025 'code red' race and mixed leaderboards also contradict a settled, roughly equal plateau."
+    },
+    {
+      "post_url": "https://x.com/GaryMarcus/status/1947062993382228072",
+      "verdict": "right",
+      "evidence_url": "https://www.reuters.com/world/asia-pacific/google-clinches-milestone-gold-global-math-competition-while-openai-also-claims-2025-07-22/",
+      "note": "OpenAI said the IMO-gold system was a distinct experimental research model and would not be released for several months (Reuters/Axios/Engadget, July 2025). The author explicitly distinguished it from GPT-5 (released 2025-08-07). No official public release of that experimental..."
+    },
+    {
+      "post_url": "https://x.com/ylecun/status/1769088426882547968",
+      "verdict": "right",
+      "evidence_url": "https://www.axios.com/2025/02/20/ai-agi-timeline-promises-openai-anthropic-deepmind",
+      "note": "No widely accepted demonstration of human-level AI by 2025-12-31. Lab and press coverage through 2025 still framed human-level / AGI as a future target, not an achieved milestone."
+    },
+    {
+      "post_url": "https://x.com/kimmonismus/status/1795448173260857363",
+      "verdict": "wrong",
+      "evidence_url": "https://openai.com/index/introducing-gpt-5/",
+      "note": "OpenAI did not release a model officially named GPT-5 in 2024. Official GPT-5 launch was 2025-08-07 (OpenAI blog; Reuters same day)."
+    },
+    {
+      "post_url": "https://x.com/kimmonismus/status/1810953789722984774",
+      "verdict": "wrong",
+      "evidence_url": "https://openai.com/index/sora-is-here/",
+      "note": "The scored claim was that Sora would not be publicly available in 2024. OpenAI released Sora (Sora Turbo) on 2024-12-09 as a consumer product at Sora.com for ChatGPT Plus and Pro users (OpenAI blog; Reuters; The Verge; The Guardian). That is general consumer-app availability,..."
+    },
+    {
+      "post_url": "https://x.com/kimmonismus/status/1887980154007556474",
+      "verdict": "unclear",
+      "evidence_url": "https://lastexam.ai/",
+      "note": "Partial: frontier models did exceed reported human baselines on widely used knowledge/skill suites such as MMLU-class, GPQA, and major contest-math benchmarks by end-2025, but not on all standard public knowledge/skill benchmarks then in general use. Humanity's Last Exam remai..."
+    },
+    {
+      "post_url": "https://x.com/bindureddy/status/1837338873539809365",
+      "verdict": "right",
+      "evidence_url": "https://www.cnbc.com/2025/04/29/satya-nadella-says-as-much-as-30percent-of-microsoft-code-is-written-by-ai.html",
+      "note": "Microsoft CEO Satya Nadella said in April 2025 that as much as 30% of code in some Microsoft repositories was written by AI (CNBC; The Verge). That is a leading-company engineering report already at the 'almost 30%' threshold well before 2025-12-31. It is company-specific rath..."
+    },
+    {
+      "post_url": "https://x.com/iruletheworldmo/status/1877391558305001747",
+      "verdict": "unclear",
+      "evidence_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024/",
+      "note": "Partial (1 of 3). Gemini 2.0 was officially announced and made available as Gemini 2.0 Flash experimental on 2024-12-11. Grok 3 shipped 2025-02-17, after the January 31 deadline. Full o3 shipped 2025-04-16; o3-mini on 2025-01-31 is a different, smaller model and does not satis..."
+    },
+    {
+      "post_url": "https://x.com/iruletheworldmo/status/1889973960340812014",
+      "verdict": "unclear",
+      "evidence_url": "https://openai.com/index/introducing-gpt-4-5/",
+      "note": "Partial (2 of 3). OpenAI delivered GPT-4.5 as a research preview on 2025-02-27 (the criterion is GPT-4.5 and/or o3). xAI delivered Grok 3 on 2025-02-17. Anthropic's Claude 4 (Opus 4 / Sonnet 4) arrived 2025-05-22, after 2025-04-13 (https://www.anthropic.com/news/claude-4). Ful..."
+    },
+    {
+      "post_url": "https://x.com/iruletheworldmo/status/1925124688847536419",
+      "verdict": "unclear",
+      "evidence_url": "https://www.anthropic.com/news/claude-4",
+      "note": "Partial (1 of 2 required announcements). Claude 4 was officially announced 2025-05-22, inside the week ending 2025-05-25. There was no official xAI announcement or public release of Grok 3.5 by 2025-05-25: Musk had teased an early SuperGrok beta in late April, then slipped it;..."
+    },
+    {
+      "post_url": "https://x.com/DeryaTR_/status/1891544479749824695",
+      "verdict": "wrong",
+      "evidence_url": "https://www.axios.com/2025/02/20/ai-agi-timeline-promises-openai-anthropic-deepmind",
+      "note": "No generally recognized AGI system existed by 2025-12-31, and no leading lab made a claim that was widely treated as a serious declaration that AGI had been achieved. Coverage through 2025 still described AGI as forthcoming (Axios; Bloomberg 2025-10). The 90% probability wordi..."
+    },
+    {
+      "post_url": "https://x.com/DeryaTR_/status/1947297024669335782",
+      "verdict": "wrong",
+      "evidence_url": "https://www.axios.com/2025/02/20/ai-agi-timeline-promises-openai-anthropic-deepmind",
+      "note": "The criterion is not that an undetectable internal system existed, but that a frontier lab's leadership or a serious contemporaneous report described an internal system as AGI by 2025-12-31. No such official claim or serious report was found. Leadership comments stayed at 'we..."
+    },
+    {
+      "post_url": "https://x.com/rowancheung/status/1783544995162525849",
+      "verdict": "right",
+      "evidence_url": "https://openai.com/index/learning-to-reason-with-llms/",
+      "note": "OpenAI publicly released a new major flagship-class model in 2024: o1-preview (and o1-mini) on 2024-09-12 (OpenAI blog; Reuters). GPT-4o (2024-05) is an additional 2024 major release. The claim explicitly did not require the name GPT-5."
+    },
+    {
+      "post_url": "https://x.com/Yuchenj_UW/status/1827371256980877611",
+      "verdict": "wrong",
+      "evidence_url": "https://www.axios.com/2025/02/20/ai-agi-timeline-promises-openai-anthropic-deepmind",
+      "note": "Same resolution as other 2025 AGI claims: no generally recognized AGI system by 2025-12-31."
+    },
+    {
+      "post_url": "https://x.com/haider1/status/1979356757693530362",
+      "verdict": "right",
+      "evidence_url": "https://openai.com/index/gpt-6-astra/",
+      "note": "No official public GPT-6 release on or before 2025-12-31. OpenAI's first GPT-6 model, GPT-6 Astra, began rolling out on 2026-09-03 (OpenAI blog; CNBC 2026-09-03)."
+    },
+    {
+      "post_url": "https://x.com/haider1/status/1984161290391372282",
+      "verdict": "wrong",
+      "evidence_url": "https://www.cnbc.com/2026/09/03/open-ai-astra-gpt-6-cyber.html",
+      "note": "GPT-6 was not launched on 2026-06-07. Official rollout of GPT-6 Astra began 2026-09-03 (OpenAI; CNBC), about three months later — beyond a ≤1-month partial slip. Broader ChatGPT availability followed in the subsequent days/weeks."
+    },
+    {
+      "post_url": "https://x.com/haider1/status/1974878498763489333",
+      "verdict": "unclear",
+      "evidence_url": "https://blog.google/products-and-platforms/products/gemini/gemini-3/",
+      "note": "Partial (1 of 3). Gemini 3.0 was released 2025-11-18, well before 2026-03-31. Grok 5 was not released by Q1 2026 (still unreleased as of 2026-11; only 'in training' as of Jan 2026). DeepSeek R2 was not released; DeepSeek shipped V4 on 2026-04-24 instead, after the Q1 cutoff, a..."
+    },
+    {
+      "post_url": "https://x.com/VraserX/status/1954971683359490155",
+      "verdict": "right",
+      "evidence_url": "https://openai.com/index/introducing-gpt-5/",
+      "note": "OpenAI publicly released GPT-5 on 2025-08-07, before 2025-12-31 (OpenAI blog; Reuters)."
+    },
+    {
+      "post_url": "https://x.com/teortaxesTex/status/1954411969324122397",
+      "verdict": "right",
+      "evidence_url": "https://www.deepseek.com/en/news/deepseek-v3-1/",
+      "note": "DeepSeek officially released DeepSeek-V3.1 on 2025-08-21, eight days before the author's ~2025-08-29 'V3-final' target. V3.1 is the closing V3-generation release (continued pretraining on V3; V4 came only on 2026-04-24). The either-or criterion is satisfied by this V3-final-eq..."
+    },
+    {
+      "post_url": "https://x.com/apples_jimmy/status/1856845846010368099",
+      "verdict": "right",
+      "evidence_url": "https://openai.com/index/learning-to-reason-with-llms/",
+      "note": "No frontier lab publicly shipped a generally available 2024 model with actual continuous/online learning as a core advertised capability. 2024 flagships (GPT-4o, o1, Claude 3.5, Gemini 1.5/2.0, etc.) were statically trained and updated in discrete releases, not advertised as c..."
+    },
+    {
+      "post_url": "https://x.com/apples_jimmy/status/1848839494382063636",
+      "verdict": "wrong",
+      "evidence_url": "https://www.wired.com/story/anthropic-world-first-hybrid-reasoning-ai-model/",
+      "note": "Anthropic did not release a dedicated reasoning / o1-class model in 2024. Claude 3.5 Sonnet (2024-06, upgraded 2024-10 with computer use) was a general model, not an o1-style reasoner. Anthropic's first hybrid reasoning model, Claude 3.7 Sonnet, arrived 2025-02-24 (WIRED; Anth..."
+    },
+    {
+      "post_url": "https://x.com/Uttupaaji/status/1795449518017704379",
+      "verdict": "wrong",
+      "evidence_url": "https://openai.com/index/introducing-gpt-5/",
+      "note": "Same as ai-012: no official GPT-5 release in 2024; GPT-5 launched 2025-08-07."
+    },
+    {
+      "post_url": "https://x.com/kimmonismus/status/1989715561287208990",
+      "verdict": "right",
+      "evidence_url": "https://blog.google/products-and-platforms/products/gemini/gemini-3/",
+      "note": "Google/DeepMind publicly released Gemini 3 on 2025-11-18, on or before 2025-11-23 (Google blog; Reuters 2025-11-18)."
+    },
+    {
+      "post_url": "https://x.com/bindureddy/status/1998179045650108799",
+      "verdict": "unclear",
+      "evidence_url": "https://openai.com/index/introducing-gpt-5-2/",
+      "note": "Partial. GPT-5.2 launched on 2025-12-11, inside the week ending 2025-12-14 (OpenAI; TechCrunch). Gemini 3 Flash launched 2025-12-17 (Google blog), three days after 2025-12-14 — a slight slip, ≤1 month. Contemporaneous public benchmarks did not clearly show GPT-5.2 ahead of Gem..."
+    },
+    {
+      "post_url": "https://x.com/ai_for_success/status/1839295732337226008",
+      "verdict": "unclear",
+      "evidence_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024/",
+      "note": "Partial (1 of 3). Google released Gemini 2.0 on 2024-12-11. OpenAI released neither GPT-5 nor GPT-4.5 in 2024 (GPT-4.5 arrived 2025-02-27). Anthropic did not release Claude Opus 3.5 in 2024 (announced as forthcoming, then delayed; October 2024 drop was 3.5 Sonnet/Haiku only)."
+    },
+    {
+      "post_url": "https://x.com/ai_for_success/status/1795463366514983393",
+      "verdict": "wrong",
+      "evidence_url": "https://openai.com/index/introducing-gpt-5/",
+      "note": "Same as ai-012/ai-041: no official GPT-5 in 2024; launch was 2025-08-07."
+    },
+    {
+      "post_url": "https://x.com/ai_for_success/status/1954756377731330447",
+      "verdict": "wrong",
+      "evidence_url": "https://techcrunch.com/2025/10/06/sam-altman-says-chatgpt-has-hit-800m-weekly-active-users/",
+      "note": "ChatGPT was not reported at ≥1 billion active users by 2025-12-31. Altman said 800 million weekly actives in October 2025 (TechCrunch/DevDay). Year-end press put the figure near 900 million; TechCrunch on 2026-02-27 still reported ChatGPT reaching 900 million WAU, i.e. still b..."
+    },
+    {
+      "post_url": "https://x.com/bindureddy/status/1894772096754241700",
+      "verdict": "wrong",
+      "evidence_url": "https://openai.com/index/gpt-6-astra/",
+      "note": "OpenAI did not publicly release a model officially named GPT-6 by 2025-12-31. First official GPT-6 (Astra) rollout was 2026-09-03."
+    },
+    {
+      "post_url": "https://x.com/bindureddy/status/1773686430075965748",
+      "verdict": "wrong",
+      "evidence_url": "https://openai.com/index/learning-to-reason-with-llms/",
+      "note": "The conjunct requiring at least three models reasonably described as GPT-5-class by 2024-12-31 was not met: GPT-5 itself did not exist, and only o1 (and perhaps borderline cases) could be stretched as a next-class system. GPT-4-class models, including open-source (e.g. Llama 3..."
+    },
+    {
+      "post_url": "https://x.com/IntuitMachine/status/1976614846398407000",
+      "verdict": "wrong",
+      "evidence_url": "https://www.forbes.com/sites/bernardmarr/2026/06/17/the-humanoid-robots-you-can-actually-buy-right-now/",
+      "note": "By 2026-10-10 some humanoids could be purchased (e.g. Unitree G1 as a research/developer platform; 1X NEO early-access/preorder), but Figure 03 and Tesla Optimus were not generally for sale, and none was widely described as an actually useful/robust general-purpose humanoid ra..."
+    },
+    {
+      "post_url": "https://x.com/zephyr_z9/status/1974510221172097218",
+      "verdict": "wrong",
+      "evidence_url": "https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be/",
+      "note": "None of Wan 3, Kling 3, or Hailuo 3 was publicly released by 2025-12-31, so they could not have been widely judged comparable to Sora 2 by then. Kling 3.0 launched 2026-02-05 (Kuaishou official IR). Wan 3 / Hailuo 3 also appeared in 2026; 2025 public versions were earlier (e.g..."
+    },
+    {
+      "post_url": "https://x.com/ChrisGPT/status/1929247647107322085",
+      "verdict": "wrong",
+      "evidence_url": "https://openai.com/index/introducing-gpt-5/",
+      "note": "OpenAI did not announce a GPT-5 event in mid-to-late June 2025 and did not hold that event in July. The actual launch livestream was 2025-08-07, teased around 2025-08-06 (OpenAI blog; The Verge). Late-July reporting already pointed to August, not a June-announced July event."
+    },
+    {
+      "post_url": "https://x.com/nextbigfuture/status/1894555227069845961",
+      "verdict": "right",
+      "evidence_url": "https://x.ai/news/grok-4",
+      "note": "xAI publicly released Grok 4 on 2025-07-09/14 (xAI news: 'Grok 4 is the most intelligent model in the world... available now to SuperGrok and Premium+ subscribers, as well as through the xAI API'), well before 2025-12-31."
+    },
+    {
+      "post_url": "https://x.com/nextbigfuture/status/1953170254877896860",
+      "verdict": "unclear",
+      "evidence_url": "https://electrek.co/2025/10/07/tesla-fsd-v14-release-notes/",
+      "note": "Partial under the ≤1-month slip rule. The 10x-parameter FSD build was FSD v14, publicly described as having ~10× the parameters of v13. Musk targeted late September 2025, but a last-minute bug pushed early wide rollout into early October; Electrek covered the imminent launch o..."
+    },
+    {
+      "post_url": "https://x.com/daltonbrewer/status/1889479615938265148",
+      "verdict": "right",
+      "evidence_url": "https://www.reuters.com/business/autos-transportation/tesla-tiptoes-into-long-promised-robotaxi-service-2025-06-22/",
+      "note": "Tesla launched a Robotaxi service in Austin on 2025-06-22 (Reuters; TechCrunch). It was geofenced and used a safety monitor in the front passenger seat. The criterion explicitly accepts a public or supervised service by 2025-06-30."
+    },
+    {
+      "post_url": "https://x.com/adcock_brett/status/1826845516019507673",
+      "verdict": "unclear",
+      "evidence_url": "https://bdtechtalks.com/2024/08/27/figure-ai-roadmap/",
+      "note": "Figure CEO Brett Adcock said in August 2024 the company was making about 1 robot/week and planned to reach 2/week in ~60 days (i.e. around 2024-10-22). Contemporaneous September 2024 coverage still described a 1/week rate. No reliable later confirmation (Figure update or major..."
+    },
+    {
+      "post_url": "https://x.com/ChrisGPT/status/1925599583653990894",
+      "verdict": "unclear",
+      "evidence_url": "https://openai.com/index/introducing-gpt-5-2/",
+      "note": "Partial. No model named o5 was released in 2025. Taking GPT-5 / GPT-5.2 as a possible 'public successor', SWE-bench Verified SOTA reached about 80–80.9% by year-end (Claude Opus 4.5 80.9% in late November; GPT-5.2 Thinking 80.0% on 2025-12-11, OpenAI blog). That is a soft psyc..."
+    },
+    {
+      "post_url": "https://x.com/ChrisGPT/status/1902842138049778055",
+      "verdict": "unclear",
+      "evidence_url": "https://techcrunch.com/2025/02/27/figure-will-start-alpha-testing-its-humanoid-robot-in-the-home-in-2025/",
+      "note": "Unresolvable. Figure (TechCrunch 2025-02-27) and 1X (TechCrunch 2025-03-21) announced plans to start home tests in 2025, but I did not find a major-press or official confirmation that private-home beta testers were actually running by 2025-12-31. Figure's official Figure 03 po..."
+    },
+    {
+      "post_url": "https://x.com/zephyr_z9/status/1965778446417813992",
+      "verdict": "right",
+      "evidence_url": "https://epoch.ai/data-insights/ai-capabilities-progress-has-sped-up",
+      "note": "By end-2025 Alibaba/Qwen was treated as a frontier-tier lab in at least two independent credible sources. Epoch AI's capabilities/ECI tables list Qwen3-Max (2025-09-24) and Qwen3-235B among the top tracked frontier-level models, just behind Grok 4 / o3-class systems. Artificia..."
+    },
+    {
+      "post_url": "https://x.com/aravind/status/1956741320216887551",
+      "verdict": "right",
+      "evidence_url": "https://blog.google/products-and-platforms/products/gemini/gemini-3/",
+      "note": "A public Google model was ahead of the then-current public OpenAI and Grok flagships on a major aggregate leaderboard by 2025-12-31. Gemini 3 (released 2025-11-18) held #1 on LMArena into late December: 1490 Elo on 2025-12-08 (ahead of Grok 4.1 Thinking ~1479 and GPT-5.1 High..."
+    },
+    {
+      "post_url": "https://x.com/100trillionUSD/status/1745123159165092200",
+      "verdict": "right",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/100trillionUSD/status/1817892693869011411",
+      "verdict": "wrong",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/PeterLBrandt/status/1843994335748263991",
+      "verdict": "wrong",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/PeterLBrandt/status/1762303814156308957",
+      "verdict": "wrong",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/PeterLBrandt/status/1879903897579344186",
+      "verdict": "unclear",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/APompliano/status/1916886878499807413",
+      "verdict": "right",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/vaneck_us/status/1887560252117426452",
+      "verdict": "wrong",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=SOLUSDT&interval=1d&startTime=1763683200000&endTime=1767830400000&limit=1000",
+      "note": "CoinGecko SOL/USD /market_chart?days=365 covers this date. Daily point at 2025-12-31 00:00 UTC: $124.83; taking the next midnight (2026-01-01 00:00, $124.52) as the 2025-12-31 close. Binance SOLUSDT 2025-12-31 close $124.65 (used as a full-history cross-check; CoinGecko /range..."
+    },
+    {
+      "post_url": "https://x.com/Bitwise/status/1805976924239360337",
+      "verdict": "wrong",
+      "evidence_url": "https://farside.co.uk/ethereum-etf-flow-all-data/",
+      "note": "Farside Investors US spot Ethereum ETF daily flow table (US$m): cumulative net inflows from the 2024-07-23 US launch through 2026-01-23 sum to $12,331.7 million (~$12.33B). Through 2025-12-31 the same table sums to $12,347.2 million. Both are below the $15B threshold. Seed/leg..."
+    },
+    {
+      "post_url": "https://x.com/NateGeraci/status/1867613481446367387",
+      "verdict": "right",
+      "evidence_url": "https://www.reuters.com/sustainability/boards-policy-regulation/sec-paves-way-for-crypto-spot-etfs-with-new-listing-rules-2025-09-18/",
+      "note": "More than one new US spot crypto ETF beyond the already-listed BTC and ETH products was approved/listed in 2025, including Solana-type funds. Reuters (2025-09-17/18): the SEC approved generic exchange listing standards for spot crypto ETPs, clearing the path for Solana, Dogeco..."
+    },
+    {
+      "post_url": "https://x.com/NateGeraci/status/1962681694181290304",
+      "verdict": "right",
+      "evidence_url": "https://www.rexshares.com/rex-osprey-launches-first-u-s-listed-etfs-to-offer-exposure-to-spot-dogecoin-and-spot-xrp/",
+      "note": "At least one US spot XRP ETF was approved and launched in 2025. REX-Osprey official PR (2025-09-18): launch of the REX-Osprey XRP ETF (Cboe: XRPR), described as a US-listed ETF providing spot XRP exposure. Later in 2025, additional spot XRP ETFs listed, including Grayscale GXR..."
+    },
+    {
+      "post_url": "https://x.com/JSeyff/status/1770553249021792374",
+      "verdict": "right",
+      "evidence_url": "https://www.federalregister.gov/documents/2024/11/21/2024-27221/self-regulatory-organizations-nyse-arca-inc-notice-of-filing-of-amendment-no-4-and-order-granting",
+      "note": "Federal Register (2024-11-21) publishes the SEC notice of Amendment No. 4 and the order granting accelerated approval of NYSE Arca's filing to list and trade the 7RCC Spot Bitcoin and Carbon Credit Futures ETF (80% spot bitcoin / 20% carbon-credit futures). That is on or about..."
+    },
+    {
+      "post_url": "https://x.com/JSeyff/status/1939795594148540610",
+      "verdict": "right",
+      "evidence_url": "https://www.reuters.com/sustainability/boards-policy-regulation/sec-paves-way-for-crypto-spot-etfs-with-new-listing-rules-2025-09-18/",
+      "note": "More than one new US spot crypto ETF (beyond products already trading as of 2025-06-30) was approved/listed between 2025-07-01 and 2025-12-31. Examples: REX-Osprey SSK (SOL + staking) launched 2025-07-02; REX-Osprey XRPR and DOJE launched 2025-09-18 (issuer PR); SEC generic li..."
+    },
+    {
+      "post_url": "https://x.com/saylor/status/1918034658878513408",
+      "verdict": "wrong",
+      "evidence_url": "https://www.strategy.com/press/strategy-announces-fourth-quarter-2025-financial-results_02-05-2026",
+      "note": "Strategy official Q4/FY2025 press release (2026-02-05): 'Achieved full year 2025 BTC $ Gain of $8.9 billion (based on bitcoin price of approximately $87,515 as of December 31, 2025), compared to the full year 2025 target range of $8.4 billion to $12.8 billion (as updated on De..."
+    },
+    {
+      "post_url": "https://x.com/vaneck_us/status/1957516082216071276",
+      "verdict": "wrong",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1763683200000&endTime=1767830400000&limit=1000",
+      "note": "CoinGecko BTC/USD /market_chart?days=365: price at 2025-12-31 00:00 UTC $88,363.72; treating the next midnight (2026-01-01 00:00, $87,575.05) as the 2025-12-31 daily close. Binance BTCUSDT close $87,648.22; Kraken XBTUSD close $87,500.10. All are far below the $180,000 year-en..."
+    },
+    {
+      "post_url": "https://x.com/Matt_Hougan/status/1805941971413815606",
+      "verdict": "right",
+      "evidence_url": "https://www.thecoinrepublic.com/2026/01/02/bitcoin-etfs-post-net-outflows-on-new-years-eve-shed-over-1b-in-december/",
+      "note": "Combined AUM of US spot Bitcoin ETFs was at least $100B at year-end 2025. The Coin Republic (2026-01-02), citing SoSoValue: net assets stood at $113.29 billion as of 2025-12-31 (down from an intra-year high of $169.54 billion on 2025-10-06). IBIT alone was reported at $67.29B..."
+    },
+    {
+      "post_url": "https://x.com/theRealKiyosaki/status/1913968666800214109",
+      "verdict": "wrong",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/CryptoHayes/status/1884023244455600571",
+      "verdict": "wrong",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/IOHK_Charles/status/1909066531713241426",
+      "verdict": "wrong",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/DaanCrypto/status/1877269426594042098",
+      "verdict": "wrong",
+      "evidence_url": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
+      "note": "Criterion treats the $60–80B figure as cumulative net inflows since the Jan 2024 US spot BTC ETF launch (the post compared it with $35.3B+ of 2024 net inflows), not year-end AUM. Farside daily totals from 2024-01-11 through 2025-12-31 sum to $56,594.2 million (~$56.59B), short..."
+    },
+    {
+      "post_url": "https://x.com/CryptoKaleo/status/1944627050893152289",
+      "verdict": "right",
+      "evidence_url": "https://www.rexshares.com/rex-osprey-launches-first-u-s-listed-etfs-to-offer-exposure-to-spot-dogecoin-and-spot-xrp/",
+      "note": "At least one US Dogecoin ETF was approved and launched in 2025. REX-Osprey official PR (2025-09-18): launch of the REX-Osprey DOGE ETF (Cboe: DOJE), described as the first US-listed ETF with spot Dogecoin exposure. Grayscale later listed GDOG on NYSE Arca in late November 2025..."
+    },
+    {
+      "post_url": "https://x.com/TimDraper/status/1930248228156608559",
+      "verdict": "wrong",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/JSeyff/status/1945890252347810176",
+      "verdict": "right",
+      "evidence_url": "https://cdn.21shares.com/uploads/current-documents/products/notices/TETH_StakingFeature_OneYearFeeWaiver.pdf",
+      "note": "By end-4Q25, staking was live for US ETH ETFs. 21Shares official notice (2025-10-08) added staking to the spot TETH ETF. REX-Osprey ESK, a dedicated ETH + staking ETF, launched 2025-09-25 (issuer PR). The criterion explicitly accepts 'spot ETH ETF staking or a dedicated stakin..."
+    },
+    {
+      "post_url": "https://x.com/ki_young_ju/status/1879811036326564146",
+      "verdict": "wrong",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/CryptoCon_/status/1933580045546651799",
+      "verdict": "right",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/rektcapital/status/1874934805001109833",
+      "verdict": "right",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/rektcapital/status/1991899888708162046",
+      "verdict": "wrong",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1763683200000&endTime=1767830400000&limit=1000",
+      "note": "CoinGecko last-365d series: 2025-12-31 close ≈ $87,575.05 (price at 2026-01-01 00:00 UTC); midnight-of-date $88,363.72. Binance 2025-12-31 close $87,648.22; Kraken $87,500.10. All are below $93,000. Yearly candle is also red: Binance 2025-01-01 open $93,576.00 vs year-end clos..."
+    },
+    {
+      "post_url": "https://x.com/Olking07/status/1940881592848961576",
+      "verdict": "wrong",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/NateGeraci/status/1874680554442133959",
+      "verdict": "right",
+      "evidence_url": "https://www.coindesk.com/policy/2025/04/09/sec-approves-trading-of-ether-etf-options",
+      "note": "SEC approved options on BlackRock's iShares Ethereum Trust (ETHA) on 2025-04-09 (CoinDesk same day; Nasdaq ISE approval order). BeInCrypto (2025-04-18) reports that ETHA options began trading on Nasdaq ISE earlier that week, with ETHE, ETH and ETHW options following on Cboe BZ..."
+    },
+    {
+      "post_url": "https://x.com/King0ftheCharts/status/1983725178552274984",
+      "verdict": "wrong",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/100trillionUSD/status/1800095085838979573",
+      "verdict": "wrong",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/DreadBong0/status/1985475656751226923",
+      "verdict": "wrong",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/UCopy417/status/1936831348544520675",
+      "verdict": "wrong",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/quan_eth/status/1890472682409414892",
+      "verdict": "wrong",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/MultiTpark/status/1989342330315526608",
+      "verdict": "wrong",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/King0ftheCharts/status/1984671164158132321",
+      "verdict": "wrong",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/King0ftheCharts/status/1984285741682504043",
+      "verdict": "right",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/CryptoKaleo/status/1940503450485510459",
+      "verdict": "wrong",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/nottellingyou73/status/1990275813862674938",
+      "verdict": "wrong",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/virtualbacon/status/1909980990736396781",
+      "verdict": "wrong",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/bitcoin/market_chart/range for 2024–2026 returned HTTP 401 (error 10012: free users limited to the past 365 days). CryptoCompare histoday also 401. Used Binance 1d klines (BTCUSDT) as the full-history alternative; Kraken daily OHLC (XBTUSD) confirms ove..."
+    },
+    {
+      "post_url": "https://x.com/virtualbacon/status/1947786371738861974",
+      "verdict": "wrong",
+      "evidence_url": "https://api.binance.com/api/v3/klines?symbol=ETHUSDT&interval=1d&startTime=1704067200000&endTime=1795046400000&limit=1000",
+      "note": "CoinGecko public /coins/ethereum/market_chart/range for 2024–2026 returned HTTP 401 (365-day free limit). Used Binance 1d klines (ETHUSDT) as the full-history alternative. ETHUSDT high on or before 2026-06-30: $4,956.78 on 2025-08-24 (O=$4,778.40, C=$4,780.15). CoinGecko last-..."
+    },
+    {
+      "post_url": "https://x.com/markgurman/status/1832055411136184788",
+      "verdict": "right",
+      "evidence_url": "https://www.apple.com/newsroom/2025/02/apple-debuts-iphone-16e-a-powerful-new-member-of-the-iphone-16-family/",
+      "note": "Apple launched iPhone 16e on 2025-02-19 as the successor to iPhone SE: 6.1-inch Super Retina XDR OLED, edge-to-edge display, Face ID, no Home button (Apple Newsroom; The Guardian; The Verge; Ars Technica). The criterion allows an equivalently named SE successor."
+    },
+    {
+      "post_url": "https://x.com/markgurman/status/1859705125528535235",
+      "verdict": "wrong",
+      "evidence_url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+      "note": "Apple did not ship the upgraded LLM-based Siri to the public by spring 2026 (deadline 2026-06-21). It was introduced at WWDC on 2026-06-08 (developer testing only). Public opt-in beta ('Siri AI') arrived with iOS 27 on 2026-09-14 (Apple Newsroom; CNBC). Slip of almost three mo..."
+    },
+    {
+      "post_url": "https://x.com/markgurman/status/1922079746847895913",
+      "verdict": "right",
+      "evidence_url": "https://www.apple.com/newsroom/2025/09/introducing-iphone-air-a-powerful-new-iphone-with-a-breakthrough-design/",
+      "note": "Apple announced iPhone Air (the same-generation ultra-thin 2025 iPhone, 5.6 mm) on 2025-09-09 and released it 2025-09-19 (Apple Newsroom; The Verge). Official name is 'iPhone Air' rather than 'iPhone 17 Air', which the criterion allows as a same-generation equivalent."
+    },
+    {
+      "post_url": "https://x.com/mingchikuo/status/1828959136421425493",
+      "verdict": "wrong",
+      "evidence_url": "https://www.macrumors.com/2025/09/09/iphone-17-pro-iphone-air-ram-amounts/",
+      "note": "The predicted RAM split is wrong, and the criterion says false if Pro Max is not uniquely 12GB. Xcode 26 data reported by MacRumors: iPhone 17 Pro Max 12GB, but iPhone Air 12GB and iPhone 17 Pro 12GB (not 8GB). Base iPhone 17 is 8GB; iPhone 16e is also 8GB (MacRumors 2025-02-1..."
+    },
+    {
+      "post_url": "https://x.com/mingchikuo/status/1833474083201421528",
+      "verdict": "right",
+      "evidence_url": "https://www.apple.com/newsroom/2025/10/apple-unveils-new-14-inch-macbook-pro-powered-by-the-m5-chip/",
+      "note": "Apple's 2025 MacBook Pro refresh (14-inch M5, announced 2025-10-15) kept the Liquid Retina XDR mini-LED display, not OLED (Apple Newsroom; Apple Tech Specs). Later PROLED/OLED models are a subsequent generation, not the 2025 refresh."
+    },
+    {
+      "post_url": "https://x.com/mingchikuo/status/1853045198416490806",
+      "verdict": "right",
+      "evidence_url": "https://www.apple.com/newsroom/2025/10/apple-vision-pro-upgraded-with-the-m5-chip-and-dual-knit-band/",
+      "note": "In calendar 2025 Apple's only new head-mounted display was a refreshed Vision Pro with an M5 processor, announced 2025-10-15 and available 2025-10-22 (Apple Newsroom). No cheaper Vision or other new Apple HMD shipped in 2025; Reuters/Bloomberg (2025-10-01) reported Apple halte..."
+    },
+    {
+      "post_url": "https://x.com/mingchikuo/status/1897706262240149915",
+      "verdict": "wrong",
+      "evidence_url": "https://www.androidauthority.com/xiaomi-17-series-3597546/",
+      "note": "A phone named Xiaomi 16 Pro did not go on sale in Q4 2025: Xiaomi skipped the 16 generation and launched Xiaomi 17 Pro on 2025-09-25 (Q3, not Q4). Available teardowns/reviews of 17 Pro describe a conventional anodized aluminum frame, not a confirmed BLT 3D-printed metal mid-fr..."
+    },
+    {
+      "post_url": "https://x.com/elonmusk/status/1900858831237767246",
+      "verdict": "unclear",
+      "evidence_url": "https://www.flightatlas.org/history/2025/statistics",
+      "note": "Partial per the written rule (majority but under 90%). Flight Atlas 2025 tally: SpaceX delivered 2,330 t of 2,877 t orbital payload mass, about 81%, not over 90%. China was about 11% of payload mass (328 t by country), not ~5%. Jonathan McDowell's 2025 compilation uses a highe..."
+    },
+    {
+      "post_url": "https://x.com/elonmusk/status/1866806393606639973",
+      "verdict": "wrong",
+      "evidence_url": "https://www.reuters.com/business/autos-transportation/tesla-tiptoes-into-long-promised-robotaxi-service-2025-06-22/",
+      "note": "Tesla did not start true unsupervised / driverless FSD on public roads as a product in 2025. Customer FSD remained branded and documented as Supervised. The Austin Robotaxi launch (2025-06-22) used a Tesla safety monitor in the passenger seat, which is not unsupervised. A publ..."
+    },
+    {
+      "post_url": "https://x.com/MKBHD/status/1879902219459600795",
+      "verdict": "right",
+      "evidence_url": "https://www.nintendo.com/us/whatsnew/nintendo-switch-2-launches-june-5-bringing-new-forms-of-game-communication-to-life/",
+      "note": "Nintendo presented Switch 2 hardware details in a Nintendo Direct on 2025-04-02 (official news dated 04/02/25). The shown/launched hardware matches the listed features: 7.9-inch display (larger than Switch's 6.2-inch, narrower bezels), Joy-Con 2 that snap on with magnets, a wi..."
+    },
+    {
+      "post_url": "https://x.com/garyblack00/status/1873745632684327073",
+      "verdict": "wrong",
+      "evidence_url": "https://www.reuters.com/business/autos-transportation/tesla-delay-us-launch-affordable-ev-lower-cost-model-y-sources-say-2025-04-18/",
+      "note": "Tesla did not start selling a new compact with a $25–30k starting price in H1 2025. Reuters reported in April 2025 that the affordable EV was delayed. Later 'Standard' Model 3/Y trims were priced about $38k/$41k and reached customers only in December 2025–January 2026 — wrong..."
+    },
+    {
+      "post_url": "https://x.com/garyblack00/status/1935114681405841489",
+      "verdict": "wrong",
+      "evidence_url": "https://www.theverge.com/transportation/793302/tesla-model-y-moidel-3-standard-affordable-price-specs-photo",
+      "note": "Tesla did not launch a more affordable, different-form-factor vehicle (hatchback or smaller Model Y) in Q3 2025. The later Standard Model 3/Y are stripped existing models, not a new form factor, and customer availability was late Q4 2025 / early 2026, after 2025-09-30."
+    },
+    {
+      "post_url": "https://x.com/Teslaconomics/status/1873921911157383558",
+      "verdict": "unclear",
+      "evidence_url": "https://www.spacex.com/launches/starship-flight-7",
+      "note": "Partial: Flight 7 lifted off on 2025-01-16 (SpaceX webcast/page; Reuters), six days after 2025-01-10 and still in mid-January. The criterion scores a few days' slip as partial, and a delay well beyond mid-January as false."
+    },
+    {
+      "post_url": "https://x.com/Teslarati/status/1928243548513620175",
+      "verdict": "wrong",
+      "evidence_url": "https://techcrunch.com/2025/10/14/spacex-wraps-action-packed-starship-v2-era-as-program-moves-to-v3/",
+      "note": "The May 2025 claim was that a next-generation Starship build would be ready in late 2025 for future flights. Block 2/V2 flew through Flight 11 in October 2025 and was then retired. The following generation (Block 3/V3) was still in assembly and test at year-end (Ship 39 stacke..."
+    },
+    {
+      "post_url": "https://x.com/NASASpaceflight/status/1874098582338650617",
+      "verdict": "right",
+      "evidence_url": "https://www.nasaspaceflight.com/2025/12/flight-12-vehicles-2026/",
+      "note": "Criterion is satisfied if flying or late-2025 test/stack hardware uses Raptor 3 as the primary engine. 2025 operational flights through Flight 11 still used Raptor 2, but the late-2025 Block 3 / V3 stack and McGregor test campaign used Raptor 3 as the primary engine (33 on the..."
+    },
+    {
+      "post_url": "https://x.com/UniverseIce/status/1949820077425250595",
+      "verdict": "unclear",
+      "evidence_url": "https://www.samsung.com/uk/support/mobile-devices/what-are-the-differences-between-the-galaxy-s26-and-s25-series/",
+      "note": "Partial: official launch specs match the dimensional headline but not the named display stack. Samsung UK comparison (updated 2026-11-06): S26 Ultra 78.1 × 163.6 × 7.9 mm, 214 g vs S25 Ultra 77.6 × 162.8 × 8.2 mm, 218 g, and a 6.9-inch Dynamic AMOLED 2X display — thinner ~7.x..."
+    },
+    {
+      "post_url": "https://x.com/UniverseIce/status/1965368429134971265",
+      "verdict": "right",
+      "evidence_url": "https://www.phonearena.com/reviews/samsung-galaxy-s26-ultra-vs-s25_id7717",
+      "note": "Post-launch PhoneArena comparison lists S26 Ultra at 7.9 mm body thickness and ~12.33 mm including the camera bump, i.e. a bump of about 4.43 mm, matching the predicted 4.5 mm. Official body thickness is 7.9 mm (Samsung). 'About 4.5 mm' is satisfied; a millimetre-precise facto..."
+    },
+    {
+      "post_url": "https://x.com/jon_prosser/status/1892316263440896346",
+      "verdict": "right",
+      "evidence_url": "https://www.apple.com/newsroom/2025/09/introducing-iphone-air-a-powerful-new-iphone-with-a-breakthrough-design/",
+      "note": "Apple announced iPhone Air with the rest of the 2025 iPhone 17 lineup on 2025-09-09 and released it 2025-09-19. It is the ultra-thin Air model forecast as 'iPhone 17 Air'."
+    },
+    {
+      "post_url": "https://x.com/OnLeaks/status/1941092359166640332",
+      "verdict": "right",
+      "evidence_url": "https://news.samsung.com/global/samsung-launches-galaxy-z-fold7-galaxy-z-flip7-and-galaxy-watch8-series-globally-starting-today",
+      "note": "Galaxy Z Fold7, Z Flip7, Z Flip7 FE, Watch8, Watch8 Ultra and Watch8 Classic were offered for pre-order from 2025-07-09 and went on general sale 2025-07-25 (Samsung Unpacked / Newsroom; Samsung Mobile Press launch-day article; T-Mobile and Engadget contemporaneous coverage). D..."
+    },
+    {
+      "post_url": "https://x.com/TroyTeslike/status/1870610763494445190",
+      "verdict": "right",
+      "evidence_url": "https://www.cnbc.com/2025/01/02/tesla-tsla-q4-2024-vehicle-delivery-and-production-numbers.html",
+      "note": "Tesla published Q4/FY 2024 production and delivery numbers on 2025-01-02 (CNBC article timestamped that morning; Reuters same day; Tesla IR press release 'Tesla Fourth Quarter 2024 Production, Deliveries & Deployments' and SEC exhibit dated 2025-01-02). Deliveries were 495,570..."
+    },
+    {
+      "post_url": "https://x.com/TroyTeslike/status/1869924485299601843",
+      "verdict": "wrong",
+      "evidence_url": "https://www.theverge.com/transportation/793302/tesla-model-y-moidel-3-standard-affordable-price-specs-photo",
+      "note": "Tesla had no new compact/affordable model on sale that contributed to Q3 and Q4 2025 deliveries. No compact launched in H2 2025. The later Standard Model 3/Y are cheaper trims of existing models, arrived only at the very end of 2025 / early 2026, and did not contribute in Q3 (..."
+    },
+    {
+      "post_url": "https://x.com/markgurman/status/1827356247408165025",
+      "verdict": "right",
+      "evidence_url": "https://www.apple.com/newsroom/2025/03/apple-introduces-the-new-macbook-air-with-the-m4-chip-and-a-sky-blue-color/",
+      "note": "Apple announced the updated M4 MacBook Air on 2025-03-05 and began sales on 2025-03-12 (Apple Newsroom; Reuters). That is spring 2025, on or before 2025-06-21, and there was no official Apple announcement or release of a new Air before spring 2025. An inadvertent IPSW leak in..."
+    },
+    {
+      "post_url": "https://x.com/markgurman/status/1868280900267434355",
+      "verdict": "wrong",
+      "evidence_url": "https://www.apple.com/newsroom/2026/01/apple-introduces-new-airtag-with-expanded-range-and-improved-findability/",
+      "note": "AirTag (2nd generation) was introduced on 2026-01-26, missing calendar 2025. Official Precision Finding range is up to 50% farther than the original AirTag, not about 3x. The 2025-launch conjunct fails, so the claim is false (range would only have produced a partial if it had..."
+    },
+    {
+      "post_url": "https://x.com/mingchikuo/status/1832075299460399578",
+      "verdict": "unclear",
+      "evidence_url": "https://www.lightreading.com/smartphones-devices/apple-abandons-qualcomm-chip-in-new-iphone-16e",
+      "note": "Partial: the in-house C1 5G modem did ship in volume in 2025, but only in iPhone 16e, not at 35–40 million units. Pre-launch and supply-chain recaps put 2025 16e volume around 22 million (TrendForce/Kuo-style estimates; Citi ~10% of ~238M iPhones ≈ 24M). No evidence C1 entered..."
+    },
+    {
+      "post_url": "https://x.com/mingchikuo/status/1981051589000671742",
+      "verdict": "right",
+      "evidence_url": "https://www.macrumors.com/2025/10/22/iphone-air-supply-chain-cuts/",
+      "note": "Ming-Chi Kuo reported in October 2025 that most iPhone Air suppliers would cut production capacity by more than 80% by Q1 2026 (MacRumors 2025-10-22; AppleInsider; GSMArena). Later reporting indicates those cuts landed: by April 2026 MacRumors described Foxconn dismantling Air..."
+    },
+    {
+      "post_url": "https://x.com/munster_gene/status/2006400808565215746",
+      "verdict": "right",
+      "evidence_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026000016/exhibit9914.htm",
+      "note": "Tesla published Q4 2025 deliveries of 418,227 vehicles on 2026-01-02 (8-K Exhibit 99.1 / IR press release: 406,585 Model 3/Y and 11,642 other models). That is 0.8% above the 415k call and clearly below the 449k Street figure cited, i.e. 'around 415k (within a few percent)'."
+    },
+    {
+      "post_url": "https://x.com/munster_gene/status/1986129863120691273",
+      "verdict": "right",
+      "evidence_url": "https://www.reuters.com/legal/transactional/tesla-shareholders-approve-878-billion-pay-plan-elon-musk-2025-11-06/",
+      "note": "Tesla shareholders approved Elon Musk's 2025 CEO Performance Award at the November 6, 2025 meeting (Reuters same day). Official 8-K filed 2025-11-07 reports 1,892,235,822 votes for vs 564,940,908 against: https://www.sec.gov/Archives/edgar/data/1318605/000110465925108507/tm253..."
+    },
+    {
+      "post_url": "https://x.com/munster_gene/status/1991281463006744947",
+      "verdict": "wrong",
+      "evidence_url": "https://www.marketwatch.com/investing/stock/nvda",
+      "note": "NVDA was not up 5–10% over the week after the 2025-11-19 earnings call. Daily history (MarketWatch OHLCV; Yahoo/Stooq were blocked from this host): 2025-11-19 close $186.52; next-day open $195.95 / high $196.00 (~+5.1%, consistent with a ~4–5% immediate post-call pop); 2025-11..."
+    },
+    {
+      "post_url": "https://x.com/munster_gene/status/1984016560248209695",
+      "verdict": "right",
+      "evidence_url": "https://www.apple.com/newsroom/pdfs/fy2025-q4/FY25_Q4_Consolidated_Financial_Statements.pdf",
+      "note": "Apple's FY2025 cash-flow capex (payments for acquisition of property, plant and equipment) was $12,715 million for the year ended 2025-09-27 (Q4 FY2025 consolidated financial statements; same figure in the FY2025 10-K). That is about $12.7B, 6% above $12B and inside the criter..."
+    },
+    {
+      "post_url": "https://x.com/munster_gene/status/1995629098195190168",
+      "verdict": "wrong",
+      "evidence_url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+      "note": "The new LLM Siri did not ship in spring 2026 and missed the first half of 2026. Apple introduced Siri AI at WWDC on 2026-06-08 (developer testing only) and began the public opt-in beta with iOS 27 on 2026-09-14 (Apple Newsroom; CNBC). September is after H1 / early summer, so n..."
+    },
+    {
+      "post_url": "https://x.com/DivesTech/status/1900492554031833265",
+      "verdict": "unclear",
+      "evidence_url": "https://www.appleworld.today/2025/07/but-apple-is-still-places-second-in-the-worldwide-smartphone-market-with-16-market-share/",
+      "note": "Partial: Apple no longer reports iPhone units, but Canalys quarterly shipment tallies aligned to FY2025 (year ended 2025-09-27) sum to about 235.5 million: Q4 2024 77.1M, Q1 2025 55.0M, Q2 2025 44.8M (Canalys; Apple World Today / ITHome), Q3 2025 58.6M (Canalys via PhoneArena)..."
+    },
+    {
+      "post_url": "https://x.com/DivesTech/status/1971513792975806676",
+      "verdict": "wrong",
+      "evidence_url": "https://www.marketwatch.com/investing/stock/tsla",
+      "note": "TSLA did not reach $600 by 2026-09-26 and was not within ~10% of it. Daily history (MarketWatch OHLCV, 2025-09-02 through 2026-11-18; Yahoo/Stooq blocked here): from the 2025-09-26 close of $440.40 through 2026-09-25 (last session on or before the deadline), the high was $498...."
+    },
+    {
+      "post_url": "https://x.com/DivesTech/status/1989414253976252894",
+      "verdict": "unclear",
+      "evidence_url": "https://www.marketwatch.com/investing/index/ndx",
+      "note": "Partial: Nasdaq-100 posted a small net gain into year-end, well under the ~5% 'major rally' bar. MarketWatch daily history: NDX 2025-11-14 close 25,008.24 vs 2025-12-31 close 25,249.85, +0.97%. QQQ +0.90% (608.86 to 614.31). XLK was essentially flat/slightly down, -0.08% (144...."
+    },
+    {
+      "post_url": "https://x.com/DivesTech/status/1985297025877860447",
+      "verdict": "wrong",
+      "evidence_url": "https://www.marketwatch.com/investing/stock/crwd",
+      "note": "CRWD did not reach about $600 by 2026-11-03 and was not close. Daily history (MarketWatch OHLCV): 2025-11-03 close $137.98; high through 2026-11-03 was $286.99 on 2026-10-06; 2026-11-03 close $244.68. The 12-month high was less than half the $600 target."
+    },
+    {
+      "post_url": "https://x.com/SemiAnalysis_/status/1998132061501059541",
+      "verdict": "right",
+      "evidence_url": "https://pr.tsmc.com/english/news/3278",
+      "note": "TSMC's official FY2025 USD revenue was US$122.42 billion, up 35.9% y/y from US$90.08 billion (4Q25 management report / annual figures, also reported in contemporaneous earnings coverage such as Manufacturing Dive). That is greater than 35%. Note the currency caveat: TSMC's Jan..."
+    },
+    {
+      "post_url": "https://x.com/TroyTeslike/status/1906829878592524446",
+      "verdict": "unclear",
+      "evidence_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025016070/exhibit9911.htm",
+      "note": "Tesla IR / 8-K Exhibit 99.1 (2025-04-02): Q1 2025 vehicle deliveries were 336,681 (323,800 Model 3/Y and 12,881 other models; production 362,615). Troy's final pre-print point estimate was 355,000. The miss is 18,319 units, or about 5.2% below the estimate — outside a tight 'f..."
+    },
+    {
+      "post_url": "https://x.com/TroyTeslike/status/1939811745943396729",
+      "verdict": "unclear",
+      "evidence_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025033842/exhibit99111.htm",
+      "note": "Tesla IR / 8-K Exhibit 99.1 (2025-07-02): Q2 2025 vehicle deliveries were 384,122 (373,728 Model 3/Y and 10,394 other models; production 410,244). Troy's final pre-print point estimate was 356,000. The print is 28,122 units, or about 7.9% above the estimate — clearly outside a..."
+    },
+    {
+      "post_url": "https://x.com/TroyTeslike/status/1973150745613500728",
+      "verdict": "right",
+      "evidence_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025043530/exhibit991111.htm",
+      "note": "Tesla IR / 8-K Exhibit 99.1 (2025-10-02): Q3 2025 vehicle deliveries were 497,099 (481,166 Model 3/Y and 15,933 other models; production 447,450). Troy's final pre-print point estimate was 481,000. The print is 16,099 units, or about 3.3% above the estimate, which fits 'around..."
+    },
+    {
+      "post_url": "https://x.com/TroyTeslike/status/1980735448298205643",
+      "verdict": "wrong",
+      "evidence_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/exhibit991.htm",
+      "note": "Tesla Q3 2025 shareholder update / 8-K Exhibit 99.1 (2025-10-22): diluted non-GAAP EPS was $0.50 (non-GAAP net income $1.770B; 3.526B diluted shares). GAAP diluted EPS was $0.39. Troy's pre-earnings point estimate was $0.66. The print is 16 cents / about 24% below $0.66 — clea..."
+    },
+    {
+      "post_url": "https://x.com/garyblack00/status/1938016714479817071",
+      "verdict": "right",
+      "evidence_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025033842/exhibit99111.htm",
+      "note": "Tesla IR / 8-K Exhibit 99.1 (2025-07-02): Q2 2025 deliveries were 384,122. Gary's forecast was 375,000 (about −16% YoY) vs a 397,000 Wall Street figure he cited. 384,122 is 9,122 units / about 2.4% above 375,000, i.e. 'around 375,000 (within a few percent),' and it is also bel..."
+    },
+    {
+      "post_url": "https://x.com/garyblack00/status/1980989486012989561",
+      "verdict": "wrong",
+      "evidence_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/exhibit991.htm",
+      "note": "Tesla Q3 2025 shareholder update / 8-K Exhibit 99.1 (2025-10-22): diluted non-GAAP EPS was $0.50. Gary called for a beat of the $0.59 Wall Street non-GAAP consensus (his point estimate $0.64). $0.50 is below $0.59, so it was a miss, not a beat. The partial rule (beat consensus..."
+    },
+    {
+      "post_url": "https://x.com/garyblack00/status/1980573135931048148",
+      "verdict": "unclear",
+      "evidence_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465925108507/tm2530590d1_8k.htm",
+      "note": "Tesla 8-K (filed 2025-11-07), Item 5.07: at the 2025-11-06 annual meeting, Proposal 4 (2025 CEO Performance Award) was approved with 1,892,235,822 votes for, 564,940,908 against, and 12,227,846 abstentions (302,456,274 broker non-votes). That is 77.0% of votes cast for or agai..."
+    },
+    {
+      "post_url": "https://x.com/NateTheHate2/status/1962214416339833244",
+      "verdict": "right",
+      "evidence_url": "https://www.nintendo.com/us/whatsnew/new-nintendo-direct-kicks-off-the-super-mario-bros-40th-anniversary-and-brings-slate-of-new-announcements/",
+      "note": "Nintendo held a Nintendo Direct on Friday, 2025-09-12, in the second week of September and on the September 11–12 window he named. Official write-up: Nintendo Today’s News / what's-new post dated 09/12/25; presentation page https://www.nintendo.com/us/nintendo-direct/9-12-2025..."
+    },
+    {
+      "post_url": "https://x.com/NateTheHate2/status/1950618051998523879",
+      "verdict": "wrong",
+      "evidence_url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Red-Dead-Redemption-Nintendo-Switch-2-Edition-2977386.html",
+      "note": "Red Dead Redemption 2 was not released on Nintendo Switch 2 in calendar 2025. What did ship on Switch 2 in December 2025 is the original Red Dead Redemption (plus Undead Nightmare), listed as 'Red Dead Redemption: Nintendo Switch 2 Edition' on Nintendo's store; contemporary co..."
+    },
+    {
+      "post_url": "https://x.com/garyblack00/status/1873035826625380667",
+      "verdict": "right",
+      "evidence_url": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2024-production-deliveries-and-deployments",
+      "note": "Tesla IR press release (2025-01-02): Q4 2024 vehicle deliveries were 495,570 (471,930 Model 3/Y and 23,640 other models; production 459,445). Gary's pre-print estimate was 505,000. The print is 9,430 units, or about 1.9% below 505,000, which is 'around 505,000 (within a few pe..."
+    },
+    {
+      "post_url": "https://x.com/AIDRIVR/status/1975441877693571385",
+      "verdict": "wrong",
+      "evidence_url": "https://electrek.co/2025/10/07/tesla-fsd-v14-release-notes/",
+      "note": "The claim is that FSD v14 would not be released in the week of 2025-10-07 to 2025-10-12. Electrek (2025-10-07, 2:30 a.m. PT) reported that Tesla had started releasing Supervised FSD v14 to customers, with HW4 owners beginning to download the update; Musk had delayed the releas..."
+    },
+    {
+      "post_url": "https://x.com/NateTheHate2/status/1904275415075606643",
+      "verdict": "right",
+      "evidence_url": "https://www.nintendo.com/us/whatsnew/latest-nintendo-direct-reveals-nintendo-switch-games-virtual-game-cards-and-a-new-smart-device-app-nintendo-today/",
+      "note": "Nintendo held an official Nintendo Direct on Thursday, 2025-03-27, exactly the day in the week of March 24–30 that Nate flagged. Official what's-new post dated 03/27/25; presentation page https://www.nintendo.com/us/nintendo-direct/3-27-2025/. Format was a Direct, which he tho..."
+    },
+    {
+      "post_url": "https://x.com/NateTheHate2/status/1916203256763556283",
+      "verdict": "right",
+      "evidence_url": "https://www.theverge.com/news/682283/gears-of-war-e-day-release-date-2026",
+      "note": "Gears of War: E-Day did not release in calendar 2025. The Verge (June 2025) reported Xbox's official 2026 release window. Xbox Wire later covered the launch in 2026 (early-access/launch trailer 2026-10-01: https://news.xbox.com/en-us/2026/10/01/gears-of-war-e-day-early-access-..."
+    },
+    {
+      "post_url": "https://x.com/SemiAnalysis_/status/1968047293313245440",
+      "verdict": "right",
+      "evidence_url": "https://the-decoder.com/chinese-chipmakers-now-control-41-percent-of-chinas-ai-accelerator-market/",
+      "note": "Credible 2025 industry figures sit just above 800,000. IDC's China AI accelerator-card study, reported by Reuters (2026-04-01) and summarized by The Decoder (2026-04-02) and Business Korea (2026-04-03): Huawei shipped about 812,000 AI accelerator cards/chips in China in 2025,..."
+    },
+    {
+      "post_url": "https://x.com/zacbowden/status/1910683208523411563",
+      "verdict": "right",
+      "evidence_url": "https://blogs.windows.com/windowsexperience/2025/04/25/copilot-pcs-are-the-most-performant-windows-pcs-ever-built-now-with-more-ai-features-that-empower-you-every-day/",
+      "note": "Microsoft's Windows Experience Blog (2025-04-25) announced the 'general availability (GA)' of Recall (still labeled preview) and related Copilot+ PC experiences, delivered via the April 2025 Windows non-security preview update, with a gradual controlled feature rollout to cons..."
+    },
+    {
+      "post_url": "https://x.com/zacbowden/status/1882473930532986894",
+      "verdict": "right",
+      "evidence_url": "https://blogs.windows.com/devices/2025/05/06/introducing-all-new-surface-copilot-pcs-the-surface-pro-12-inch-and-surface-laptop-13-inch/",
+      "note": "Microsoft Devices Blog (2025-05-06): Microsoft announced smaller Snapdragon X Plus Surface Copilot+ PCs — Surface Pro, 12-inch and Surface Laptop, 13-inch — available starting 2025-05-20 (consumer; business from July 22). Both form factors therefore shipped in spring 2025, by..."
+    },
+    {
+      "post_url": "https://x.com/zacbowden/status/1899432952527831056",
+      "verdict": "unclear",
+      "evidence_url": "https://www.theverge.com/news/785068/qualcomm-announces-snapdragon-x2-elite-and-extreme-for-windows-pcs",
+      "note": "Qualcomm unveiled the Snapdragon X2 Elite and X2 Elite Extreme, the next-gen X Elite successors, on 2025-09-24 at Snapdragon Summit (The Verge same day; Reuters 2025-09-25; Windows Central / Zac Bowden 2025-09-24). First PCs were expected in 1H 2026, not October 2025, so it di..."
+    }
+  ]
+}

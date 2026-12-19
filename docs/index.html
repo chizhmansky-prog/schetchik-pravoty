@@ -175,6 +175,7 @@
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const safeUrl = (u) => (/^https:\/\/[^\s"'<>]+$/i.test(u || "") ? u : null);
+  const safeShot = (s) => (/^screenshots\/[a-zA-Z0-9._-]+\.(?:png|jpe?g|webp)$/i.test(s || "") ? s : null);
   const link = (u, text) => { const s = safeUrl(u); return s ? `<a href="${esc(s)}" target="_blank" rel="noopener noreferrer">${esc(text)}</a>` : esc(text); };
   const xProfile = (h) => `https://x.com/${encodeURIComponent(String(h).replace(/^@/, ""))}`;
   const pct = (x) => (x == null ? "–" : Math.round(x * 100) + "%");
@@ -258,7 +259,7 @@
         <span class="pill s-${esc(p.status)}">${esc(label)}</span></div>
       <p class="claim">${esc(p.claim)}</p>
       ${p.quote ? `<p class="quote">“${esc(p.quote)}”</p>` : ""}
-      <div class="meta"><span>deadline ${esc(p.deadline)}</span><span>${link(p.post_url, "original post")}</span></div>
+      <div class="meta"><span>deadline ${esc(p.deadline)}</span><span>${link(p.post_url, "original post")}${safeShot(p.screenshot) ? ` · <a href="${esc(safeShot(p.screenshot))}" target="_blank" rel="noopener noreferrer">screenshot</a>` : ""}</span></div>
       ${v && (v.note || v.evidence_url) ? `<div class="note">${esc(v.note || "")} ${v.evidence_url ? link(v.evidence_url, "source") : ""}<span style="color:var(--muted)"> · checked ${esc(v.checked_at)}</span></div>` : ""}
     </article>`;
   }

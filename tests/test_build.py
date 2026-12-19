@@ -161,3 +161,22 @@ def test_late_counts_as_miss_but_is_reported_separately(tmp_path):
     assert row["resolved"] == 4
     assert row["accuracy"] == 0.25
     assert out["stats"]["late"] == 2
+
+
+def test_screenshot_preserved_and_autodiscovered(tmp_path):
+    p1 = pred("@a", 111)
+    p1["screenshot"] = "screenshots/custom.png"
+    p2 = pred("@b", 222)
+    p3 = pred("@c", 333)
+    data_dir = tmp_path / "data"
+    day(data_dir, "2026-12-07", [p1, p2, p3])
+    shot_file = tmp_path / "docs" / "screenshots" / "222.png"
+    shot_file.parent.mkdir(parents=True, exist_ok=True)
+    shot_file.write_bytes(b"PNG")
+    out = build(data_dir)
+    by_id = {p["id"]: p["screenshot"] for p in out["predictions"]}
+    assert by_id == {
+        "x:111": "screenshots/custom.png",
+        "x:222": "screenshots/222.png",
+        "x:333": None,
+    }
