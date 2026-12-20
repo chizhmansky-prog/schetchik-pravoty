@@ -1,0 +1,11 @@
+{
+  "checked_at": "2026-12-20",
+  "verdicts": [
+    {
+      "post_url": "https://x.com/PeterSchiff/status/2104592071948435486",
+      "verdict": "wrong",
+      "evidence_url": "https://www.bloomberg.com/news/articles/2026-11-05/us-mortgage-rates-decline-for-third-consecutive-week-to-7-18",
+      "note": "By November 5, 2026, the 10-year Treasury yield stood around 4.84% (well below 6%) and the average 30-year fixed mortgage rate fell to 7.18% (below 8%), per Freddie Mac / Bloomberg."
+    }
+  ]
+}

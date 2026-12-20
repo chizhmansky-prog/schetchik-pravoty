@@ -1,0 +1,15 @@
+{
+  "collected_at": "2026-12-20",
+  "niche": "tech",
+  "predictions": [
+    {
+      "author": "@UniverseIce",
+      "post_url": "https://x.com/UniverseIce/status/2134273578032054358",
+      "posted_at": "2026-12-19",
+      "claim": "Samsung will unveil its next-generation 500+-layer 3D TLC NAND flash at ISSCC 2027 in February 2027.",
+      "quote": "According to the ISSCC 2027 Advance Program, Samsung will unveil its next-generation 3D TLC NAND flash in February 2027",
+      "deadline": "2027-02-28",
+      "screenshot": "screenshots/2134273578032054358.png"
+    }
+  ]
+}

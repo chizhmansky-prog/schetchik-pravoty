@@ -1,0 +1,24 @@
+{
+  "collected_at": "2026-12-20",
+  "niche": "crypto",
+  "predictions": [
+    {
+      "author": "@Mattertrades",
+      "post_url": "https://x.com/Mattertrades/status/2134615764598432213",
+      "posted_at": "2026-12-20",
+      "claim": "Bitcoin (BTC) will reach $54,000 by the end of 2026.",
+      "quote": "It's time BTC starts trending upwards on the weekly. 54K by end of year",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2134615764598432213.png"
+    },
+    {
+      "author": "@3orovik",
+      "post_url": "https://x.com/3orovik/status/2134702184524579197",
+      "posted_at": "2026-12-20",
+      "claim": "Ethereum 3.0 (ETH 3.0) will launch in 2027.",
+      "quote": "ETH 3.0 is coming in 2027",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2134702184524579197.png"
+    }
+  ]
+}
