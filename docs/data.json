@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T03:25:06Z",
+ "generated_at": "2026-12-20T09:39:08Z",
  "min_resolved": 3,
  "niches": [
   "crypto",
@@ -7,12 +7,12 @@
   "tech"
  ],
  "stats": {
-  "predictions": 354,
+  "predictions": 358,
   "right": 80,
   "wrong": 67,
   "late": 12,
   "unclear": 31,
-  "pending": 164,
+  "pending": 168,
   "overdue": 0,
   "authors": 123,
   "last_collected": "2026-12-20"
@@ -265,12 +265,12 @@
    "niches": [
     "tech"
    ],
-   "total": 7,
+   "total": 8,
    "right": 1,
    "wrong": 2,
    "late": 0,
    "unclear": 1,
-   "pending": 3,
+   "pending": 4,
    "resolved": 3,
    "accuracy": 0.333,
    "score": 0.0615,
@@ -633,12 +633,12 @@
    "niches": [
     "tech"
    ],
-   "total": 4,
+   "total": 5,
    "right": 1,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 3,
+   "pending": 4,
    "resolved": 1,
    "accuracy": 1.0,
    "score": 0.2065,
@@ -1850,12 +1850,12 @@
    "niches": [
     "tech"
    ],
-   "total": 2,
+   "total": 4,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 2,
+   "pending": 4,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2006,6 +2006,48 @@
    "verdict": null
   },
   {
+   "id": "x:2134307828110328021",
+   "niche": "tech",
+   "author": "@teortaxesTex",
+   "post_url": "https://x.com/teortaxesTex/status/2134307828110328021",
+   "posted_at": "2026-12-19",
+   "claim": "DeepSeek will reach 100% on the ARC-AGI-3 benchmark by the end of May 2027.",
+   "quote": "if DeepSeek doesn't get 70% on ARC-AGI-3 by mid-2027, something has gone terribly wrong. By default, I expect 100% by May.",
+   "deadline": "2027-05-31",
+   "screenshot": "screenshots/2134307828110328021.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2134366035306516896",
+   "niche": "tech",
+   "author": "@bindureddy",
+   "post_url": "https://x.com/bindureddy/status/2134366035306516896",
+   "posted_at": "2026-12-19",
+   "claim": "AI model token costs will decrease by 10x by the end of 2027.",
+   "quote": "Pre-training is going to get 10-100x more efficient in months... Expect token costs to go down by 10x neat year",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2134366035306516896.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2134322338376409451",
+   "niche": "tech",
+   "author": "@Stealth40k",
+   "post_url": "https://x.com/Stealth40k/status/2134322338376409451",
+   "posted_at": "2026-12-19",
+   "claim": "Nintendo will announce at least five additional games for release in 2027.",
+   "quote": "Based on the current schedule, I think Nintendo has at least 5 more games to announce for 2027.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2134322338376409451.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
    "id": "x:2133970672460181547",
    "niche": "releases",
    "author": "@PlayStation",
@@ -2015,6 +2057,20 @@
    "quote": "Spyro: A Realm Beyond. Out April 2 on PS5.",
    "deadline": "2027-04-02",
    "screenshot": "screenshots/2133970672460181547.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2133916059220783115",
+   "niche": "tech",
+   "author": "@Stealth40k",
+   "post_url": "https://x.com/Stealth40k/status/2133916059220783115",
+   "posted_at": "2026-12-18",
+   "claim": "Kingdom Hearts IV will be released in 2027 and will not be delayed past 2027.",
+   "quote": "I don't think KH IV is getting delayed out of 2027",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2133916059220783115.png",
    "collected_at": "2026-12-20",
    "status": "pending",
    "verdict": null
