@@ -1,0 +1,105 @@
+{
+  "collected_at": "2026-12-20",
+  "niche": "releases",
+  "predictions": [
+    {
+      "author": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/2130100684318290370",
+      "posted_at": "2026-12-08",
+      "claim": "SpaceX Starship will launch from Cape Canaveral for the first time in January 2027.",
+      "quote": "Starship launches from Cape Canaveral for the first time next month",
+      "deadline": "2027-01-31",
+      "screenshot": "screenshots/2130100684318290370.png"
+    },
+    {
+      "author": "@Rivian",
+      "post_url": "https://x.com/Rivian/status/2130725893479833806",
+      "posted_at": "2026-12-09",
+      "claim": "Rivian will deploy its Point to Point supervised navigation feature to all Autonomy+ customers by mid-2027.",
+      "quote": "It starts rolling out to our early access program participants next week and deploys to all Autonomy+ customers mid-2027.",
+      "deadline": "2027-06-30",
+      "screenshot": "screenshots/2130725893479833806.png"
+    },
+    {
+      "author": "@awscloud",
+      "post_url": "https://x.com/awscloud/status/2130757977292353795",
+      "posted_at": "2026-12-09",
+      "claim": "AWS will launch Hybrid AI on HP AI PCs in 2027.",
+      "quote": "Hybrid AI on HP AI PCs, coming in 2027",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2130757977292353795.png"
+    },
+    {
+      "author": "@Xbox",
+      "post_url": "https://x.com/Xbox/status/2131215723615940787",
+      "posted_at": "2026-12-11",
+      "claim": "The Simpsons: Hit & Run will release on Xbox in Summer 2027.",
+      "quote": "The Simpsons: Hit & Run is coming Summer 2027",
+      "deadline": "2027-08-31",
+      "screenshot": "screenshots/2131215723615940787.png"
+    },
+    {
+      "author": "@Xbox",
+      "post_url": "https://x.com/Xbox/status/2131222124740456812",
+      "posted_at": "2026-12-11",
+      "claim": "Spyro: A Realm Beyond will release on Xbox on April 2, 2027.",
+      "quote": "Spyro: A Realm Beyond is coming April 2, 2027!",
+      "deadline": "2027-04-02",
+      "screenshot": "screenshots/2131222124740456812.png"
+    },
+    {
+      "author": "@NintendoAmerica",
+      "post_url": "https://x.com/NintendoAmerica/status/2131216281361637767",
+      "posted_at": "2026-12-11",
+      "claim": "The Simpsons: Hit & Run will release on Nintendo Switch 2 in Summer 2027.",
+      "quote": "The Simpsons: Hit & Run is coming to Nintendo Switch 2 in summer 2027.",
+      "deadline": "2027-08-31",
+      "screenshot": "screenshots/2131216281361637767.png"
+    },
+    {
+      "author": "@PlayStation",
+      "post_url": "https://x.com/PlayStation/status/2130390791717830964",
+      "posted_at": "2026-12-08",
+      "claim": "Payday: Aces High will release on PlayStation VR2 in 2027.",
+      "quote": "Payday: Aces High brings action-filled heists to #PSVR2 next year",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2130390791717830964.png"
+    },
+    {
+      "author": "@PlayStation",
+      "post_url": "https://x.com/PlayStation/status/2130754672613048739",
+      "posted_at": "2026-12-09",
+      "claim": "Salt and Sacrilege will release on PlayStation 5 in 2027.",
+      "quote": "Salt and Sacrilege comes to PS5 next year",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2130754672613048739.png"
+    },
+    {
+      "author": "@NintendoAmerica",
+      "post_url": "https://x.com/NintendoAmerica/status/2131260691306668508",
+      "posted_at": "2026-12-11",
+      "claim": "Nintendo will release the Pteromus amiibo for The Duskbloods on Nintendo Switch 2 in 2027.",
+      "quote": "A new amiibo for The Duskbloods is coming in 2027! Pteromus, Keeper of the House of Night",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2131260691306668508.png"
+    },
+    {
+      "author": "@NintendoAmerica",
+      "post_url": "https://x.com/NintendoAmerica/status/2131267990314168676",
+      "posted_at": "2026-12-11",
+      "claim": "Nintendo will release the Nintendo Switch 2 – The Duskbloods – Limited Edition hardware on March 18, 2027.",
+      "quote": "Nintendo Switch 2 – The Duskbloods – Limited Edition, releasing March 18.",
+      "deadline": "2027-03-18",
+      "screenshot": "screenshots/2131267990314168676.png"
+    },
+    {
+      "author": "@PlayStation",
+      "post_url": "https://x.com/PlayStation/status/2133970672460181547",
+      "posted_at": "2026-12-18",
+      "claim": "Spyro: A Realm Beyond will release on PlayStation 5 on April 2, 2027.",
+      "quote": "Spyro: A Realm Beyond. Out April 2 on PS5.",
+      "deadline": "2027-04-02",
+      "screenshot": "screenshots/2133970672460181547.png"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "collected_at": "2026-12-20",
+  "niche": "crypto",
+  "predictions": [
+    {
+      "author": "@CryptoHayes",
+      "post_url": "https://x.com/CryptoHayes/status/2133365340491198881",
+      "posted_at": "2026-12-17",
+      "claim": "Hyperliquid (HYPE) will outperform Solana (SOL) by December 31, 2026.",
+      "quote": "Fam, HYPE is going to dust @KyleSamani SOL by 31 Dec 26.",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2133365340491198881.png"
+    },
+    {
+      "author": "@Bitwise",
+      "post_url": "https://x.com/Bitwise/status/2130750581341888630",
+      "posted_at": "2026-12-09",
+      "claim": "Bitcoin's senior developers will publish post-quantum upgrade proposals by the end of January 2027.",
+      "quote": "Bitcoin's senior developers committed to upgrade proposals by January, Solana set a Q1 2027 target, and Ethereum laid out its plan.",
+      "deadline": "2027-01-31",
+      "screenshot": "screenshots/2130750581341888630.png"
+    },
+    {
+      "author": "@glxyresearch",
+      "post_url": "https://x.com/glxyresearch/status/2133587915485724896",
+      "posted_at": "2026-12-17",
+      "claim": "Bitcoin's next protocol upgrade will activate on mainnet in 2027.",
+      "quote": "Bitcoin ($BTC) hasn't upgraded since 2021. After this month's AI cryptography scare, we think its next upgrade is likely to activate in 2027.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2133587915485724896.png"
+    },
+    {
+      "author": "@virtualbacon",
+      "post_url": "https://x.com/virtualbacon/status/2134397117703536759",
+      "posted_at": "2026-12-19",
+      "claim": "Bitcoin (BTC) will return above $100,000 and reach a new all-time high in 2027.",
+      "quote": "Is BTC going back up to 100K? Absolutely. I think a new all-time high is coming next year.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2134397117703536759.png"
+    },
+    {
+      "author": "@virtualbacon",
+      "post_url": "https://x.com/virtualbacon/status/2131436425950224711",
+      "posted_at": "2026-12-11",
+      "claim": "Nasdaq will launch its tokenized stock trading venue operating 23 hours a day starting in Q2 2027.",
+      "quote": "@Nasdaq plans a venue where stocks trade as crypto tokens, 23 hours a day, 365 days a year, starting Q2 2027.",
+      "deadline": "2027-06-30",
+      "screenshot": "screenshots/2131436425950224711.png"
+    },
+    {
+      "author": "@AshCrypto",
+      "post_url": "https://x.com/AshCrypto/status/2132480158007513166",
+      "posted_at": "2026-12-14",
+      "claim": "Ethereum will launch quantum-safe transactions on mainnet in Q1 2027.",
+      "quote": "Ethereum has launched a testnet for quantum-safe transactions, with a mainnet launch in Q1 2027.",
+      "deadline": "2027-03-31",
+      "screenshot": "screenshots/2132480158007513166.png"
+    },
+    {
+      "author": "@cryptorover",
+      "post_url": "https://x.com/cryptorover/status/2133515464072745369",
+      "posted_at": "2026-12-17",
+      "claim": "Solana (SOL) will deploy quantum-resistant protection by the end of Q1 2027.",
+      "quote": "Solana co-founder Anatoly Yakovenko says $SOL should have quantum protection by Q1 2027.",
+      "deadline": "2027-03-31",
+      "screenshot": "screenshots/2133515464072745369.png"
+    },
+    {
+      "author": "@3orovik",
+      "post_url": "https://x.com/3orovik/status/2131896734963949746",
+      "posted_at": "2026-12-12",
+      "claim": "Bitcoin (BTC) will reach $150,000 in 2027.",
+      "quote": "My $250,000 Bitcoin prediction - $150,000 in 2027 - $200,000 in 2028 - $250,000 in 2029",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2131896734963949746.png"
+    },
+    {
+      "author": "@3orovik",
+      "post_url": "https://x.com/3orovik/status/2131061419667812463",
+      "posted_at": "2026-12-10",
+      "claim": "Ethereum (ETH) will become quantum-resistant in 2027 and reach $10,000 by the end of 2028.",
+      "quote": "ETH will be quantum resistant in 2027 ... Send ETH to $10,000 by 2028!!",
+      "deadline": "2028-12-31",
+      "screenshot": "screenshots/2131061419667812463.png"
+    }
+  ]
+}

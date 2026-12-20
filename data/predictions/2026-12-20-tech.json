@@ -1,0 +1,168 @@
+{
+  "collected_at": "2026-12-20",
+  "niche": "tech",
+  "predictions": [
+    {
+      "author": "@GaryMarcus",
+      "post_url": "https://x.com/GaryMarcus/status/2130168333324763594",
+      "posted_at": "2026-12-08",
+      "claim": "Artificial General Intelligence (AGI) will not be achieved by the end of 2027.",
+      "quote": "no the G in general won't be achieved by 2027.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2130168333324763594.png"
+    },
+    {
+      "author": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/2129706654359036267",
+      "posted_at": "2026-12-06",
+      "claim": "Elon Musk will personally distribute an additional SpaceX share to eligible child accounts once his lockup expires in June 2027.",
+      "quote": "Then another SpaceX share from me personally as soon as my lockup expires in June next year.",
+      "deadline": "2027-06-30",
+      "screenshot": "screenshots/2129706654359036267.png"
+    },
+    {
+      "author": "@mustafasuleyman",
+      "post_url": "https://x.com/mustafasuleyman/status/2129423138874401075",
+      "posted_at": "2026-12-06",
+      "claim": "Self-sustaining AI agents will be able to generate their own revenues, own assets, and pay for their own compute in 2027.",
+      "quote": "Next year they'll be able to generate their own revenues, own assets (probably crypto), use their profits to buy their own compute",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2129423138874401075.png"
+    },
+    {
+      "author": "@mustafasuleyman",
+      "post_url": "https://x.com/mustafasuleyman/status/2130418019352392024",
+      "posted_at": "2026-12-08",
+      "claim": "Agent-generated tokens on OpenRouter will grow by another 100x on top of their 10x lead over human-generated tokens in 2027.",
+      "quote": "Agent generated tokens 10x greater than human generated on Open Router. 2027 will probably be a further 100x on top.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2130418019352392024.png"
+    },
+    {
+      "author": "@markgurman",
+      "post_url": "https://x.com/markgurman/status/2132129507226145201",
+      "posted_at": "2026-12-13",
+      "claim": "Apple will unveil its first smart glasses at WWDC in June 2027.",
+      "quote": "Apple is planning new AI device categories for next year: its first smart glasses... I expect at least the glasses to be unveiled at WWDC in June.",
+      "deadline": "2027-06-30",
+      "screenshot": "screenshots/2132129507226145201.png"
+    },
+    {
+      "author": "@markgurman",
+      "post_url": "https://x.com/markgurman/status/2132129433632813381",
+      "posted_at": "2026-12-13",
+      "claim": "Apple will introduce six new iPhone models in 2027: iPhone 18, 18e, Air 2, 20 Pro, 20 Pro Max, and Duo 2.",
+      "quote": "Apple is set to introduce more new iPhones in 2027 than ever in one year: the 18, 18e and Air 2, then the iPhone 20 Pro, 20 Pro Max and Duo 2 in the fall.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2132129433632813381.png"
+    },
+    {
+      "author": "@markgurman",
+      "post_url": "https://x.com/markgurman/status/2132129493733015598",
+      "posted_at": "2026-12-13",
+      "claim": "Apple will launch M7 Pro and M7 Max PROLED XDR MacBook Pro models by the end of 2027, while holding the M7 Ultra chip until 2028.",
+      "quote": "The M7 line is planned in base, Pro, Max and Ultra versions, though I don't expect the Ultra until 2028.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2132129493733015598.png"
+    },
+    {
+      "author": "@markgurman",
+      "post_url": "https://x.com/markgurman/status/2132129500670353420",
+      "posted_at": "2026-12-13",
+      "claim": "Apple will release all of its 2027 iPad launches, including an iPad Pro refresh and an OLED iPad Air, in the first half of 2027.",
+      "quote": "Apple plans to pack all of its 2027 iPad launches into the first half, including an iPad Pro refresh and an OLED iPad Air.",
+      "deadline": "2027-06-30",
+      "screenshot": "screenshots/2132129500670353420.png"
+    },
+    {
+      "author": "@markgurman",
+      "post_url": "https://x.com/markgurman/status/2130401660526563716",
+      "posted_at": "2026-12-08",
+      "claim": "Apple will release a robotic version of its HomeView smart display with a movable arm before the end of 2027.",
+      "quote": "Apple is pushing to release a robotic version of its HomeView smart display before the end of 2027.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2130401660526563716.png"
+    },
+    {
+      "author": "@mingchikuo",
+      "post_url": "https://x.com/mingchikuo/status/2132788871859786028",
+      "posted_at": "2026-12-15",
+      "claim": "OpenAI's first consumer AI hardware device will enter mass production in Q2 2027 and ship 6–7 million units in 2027.",
+      "quote": "Mass production is now expected to start in 2Q27 (vs. 1Q27 previously), with 2027 shipments of 6–7 million units.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2132788871859786028.png"
+    },
+    {
+      "author": "@UniverseIce",
+      "post_url": "https://x.com/UniverseIce/status/2129837377917251877",
+      "posted_at": "2026-12-07",
+      "claim": "Samsung's humanoid robot will be equipped with Samsung SDI's all-solid-state battery in 2027.",
+      "quote": "Samsung's humanoid robot will be equipped with Samsung SDI's all-solid-state battery in 2027.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2129837377917251877.png"
+    },
+    {
+      "author": "@SciGuySpace",
+      "post_url": "https://x.com/SciGuySpace/status/2130442168548622556",
+      "posted_at": "2026-12-08",
+      "claim": "Blue Origin will complete more than 20 New Glenn orbital launches in 2027.",
+      "quote": "Blue Origin said today they're targeting 'more than' 20 New Glenn launches in 2027.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2130442168548622556.png"
+    },
+    {
+      "author": "@bindureddy",
+      "post_url": "https://x.com/bindureddy/status/2130210858882228292",
+      "posted_at": "2026-12-08",
+      "claim": "Big tech AI capital spending will be cut drastically and AI data center buildout will slow down in 2027.",
+      "quote": "AI spending is going to be cut drastically in 2027 - big tech stocks are getting punished for over spending - data center build out is slowing down",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2130210858882228292.png"
+    },
+    {
+      "author": "@nextbigfuture",
+      "post_url": "https://x.com/nextbigfuture/status/2131938620940615738",
+      "posted_at": "2026-12-13",
+      "claim": "Tesla will release FSD 15.X to all AI4/HW4 vehicles within 12 days of December 13, 2026 (by December 25, 2026).",
+      "quote": "Tesla FDS 15.X is releasing in the next 12 days to all AI4/HW4 vehicles.",
+      "deadline": "2026-12-25",
+      "screenshot": "screenshots/2131938620940615738.png"
+    },
+    {
+      "author": "@nextbigfuture",
+      "post_url": "https://x.com/nextbigfuture/status/2131168706629951492",
+      "posted_at": "2026-12-10",
+      "claim": "Frontier AI models will reach at least 230 on the AECI benchmark by the end of 2027.",
+      "quote": "AI will definitely be at least AECI 230 by the end of 2027 and 265 at the end of 2028.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2131168706629951492.png"
+    },
+    {
+      "author": "@bindureddy",
+      "post_url": "https://x.com/bindureddy/status/2130840381764018280",
+      "posted_at": "2026-12-10",
+      "claim": "In 2027, AI token usage will grow 10x and price per token will drop by 70%, with Grok and Meta catching up to frontier models.",
+      "quote": "AI in 2027 - 95% of tasks are done by cheap models - 10x more token usage - price per token drops by 70%",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2130840381764018280.png"
+    },
+    {
+      "author": "@VraserX",
+      "post_url": "https://x.com/VraserX/status/2132009016004165725",
+      "posted_at": "2026-12-13",
+      "claim": "OpenAI will release GPT-8 in 2027 capable of creating video games indistinguishable from reality.",
+      "quote": "GPT-8 in 2027 will create games indistinguishable from reality. Mark my words",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2132009016004165725.png"
+    },
+    {
+      "author": "@Stealth40k",
+      "post_url": "https://x.com/Stealth40k/status/2130382003329773889",
+      "posted_at": "2026-12-08",
+      "claim": "All new PlayStation games will be digital-only by the end of 2029 after Sony stops accepting publisher disc orders on December 1, 2027.",
+      "quote": "PlayStation is giving publishers until December 1st, 2027 to order discs for new games... By 2029, I'd expect all games to be digital only.",
+      "deadline": "2029-12-31",
+      "screenshot": "screenshots/2130382003329773889.png"
+    }
+  ]
+}
