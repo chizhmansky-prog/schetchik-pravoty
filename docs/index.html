@@ -588,6 +588,8 @@
     table.lb thead th, table.lb tbody td { padding: 8px 6px; font-size: 12px; }
     table.lb tbody td.col-author { max-width: 125px; }
   }
+#visit-counter{position:fixed;right:14px;bottom:14px;z-index:50;display:none;background:#111111;color:#fff;font:500 11px/1 "IBM Plex Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums;letter-spacing:.06em;padding:6px 9px;border-radius:2px;opacity:.9;pointer-events:none}
+@media(max-width:480px){#visit-counter{right:8px;bottom:8px;padding:5px 7px;font-size:10px}}
 </style>
 </head>
 <body>
@@ -950,6 +952,12 @@
       $("feed").innerHTML = `<div class="empty">Couldn't load data.json.</div>`;
     });
 })();
+</script>
+<div id="visit-counter" aria-label="Site visits"></div>
+<script>
+(function(){var el=document.getElementById('visit-counter');if(!el)return;var base='https://abacus.jasoncameron.dev/',key='chizhmansky-prog.github.io-schetchik-pravoty/visits',counted=false;
+try{counted=sessionStorage.getItem('wci_counted')==='1'}catch(e){}
+fetch(base+(counted?'get/':'hit/')+key).then(function(r){return r.ok?r.json():null}).then(function(d){var n=d&&Number(d.value);if(!isFinite(n)||n<1)return;try{sessionStorage.setItem('wci_counted','1')}catch(e){}el.textContent='VISITS \u00b7 '+n.toLocaleString();el.style.display='block'}).catch(function(){});})();
 </script>
 </body>
 </html>
