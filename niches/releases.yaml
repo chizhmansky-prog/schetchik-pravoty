@@ -29,7 +29,6 @@ accounts:
   - perplexity_ai
   - MistralAI
   - deepseek_ai
-  - cursor_ai
   - Figure_robot
   - Waymo
   - blueorigin
@@ -37,10 +36,6 @@ accounts:
   - AMD
   - intel
   - awscloud
-  - PlayStation
-  - NintendoAmerica
-  - Xbox
-  - Steam
 
 topics:
   - a product, model, feature or device announced with a date or a quarter

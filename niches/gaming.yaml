@@ -1,0 +1,58 @@
+# Niche: gaming (game announcements, release dates, delays, showcases, hardware).
+# Grok Bot reads every file in niches/ with enabled: true.
+
+name: gaming
+enabled: true
+
+# Verified active public accounts (insiders, journalists, outlets, platforms & major studios).
+accounts:
+  - jasonschreier
+  - _Tom_Henderson_
+  - JeffGrubb
+  - JezCorden
+  - shinobi602
+  - billbil_kun
+  - NateTheHate2
+  - geoffkeighley
+  - ZhugeEX
+  - Wario64
+  - Genki_JPN
+  - InsiderGamingIG
+  - Shpeshal_Nick
+  - VGC_News
+  - IGN
+  - eurogamer
+  - RockstarGames
+  - NintendoAmerica
+  - PlayStation
+  - Xbox
+  - Steam
+  - CDPROJEKTRED
+  - BethesdaStudios
+  - CapcomUSA_
+  - SquareEnix
+  - Konami
+  - valvesoftware
+  - larianstudios
+  - fromsoftware_pr
+
+topics:
+  - game announcements and reveal windows (Nintendo Direct, State of Play, Xbox Showcase, TGA)
+  - game release dates, launch windows, and delays
+  - console and gaming hardware announcements or release windows
+  - major studio or publisher roadmap claims with a date
+
+allow_official_sources: true
+
+discovery_phrases:
+  - "coming in 2027"
+  - "launches in 2027"
+  - "releases in 2027"
+  - "delayed to 2027"
+  - "delayed to 2028"
+  - "coming to Switch 2"
+  - "Nintendo Direct"
+  - "State of Play"
+discovery_min_followers: 25000
+
+max_new_predictions_per_day: 20
