@@ -4,7 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Who called it · Счётчик правоты</title>
-<meta name="description" content="A public scoreboard of predictions made on X, collected daily by Grok Bot and checked when their deadline passes.">
+<meta name="description" content="A public scoreboard of dated tech, AI and crypto predictions from X: every call gets a deadline, a verdict (right, wrong, late) and an archived tweet screenshot so nothing can be quietly deleted.">
+<link rel="canonical" href="https://chizhmansky-prog.github.io/schetchik-pravoty/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Who called it">
+<meta property="og:url" content="https://chizhmansky-prog.github.io/schetchik-pravoty/">
+<meta property="og:title" content="Who called it — Public prediction scoreboard">
+<meta property="og:description" content="A public scoreboard of dated tech, AI and crypto predictions from X: every call gets a deadline, a verdict (right, wrong, late) and an archived tweet screenshot so nothing can be quietly deleted.">
+<meta property="og:image" content="https://chizhmansky-prog.github.io/schetchik-pravoty/og-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Who called it — public prediction scoreboard with right, wrong, late and open verdicts">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Who called it — Public prediction scoreboard">
+<meta name="twitter:description" content="A public scoreboard of dated tech, AI and crypto predictions from X: every call gets a deadline, a verdict (right, wrong, late) and an archived tweet screenshot so nothing can be quietly deleted.">
+<meta name="twitter:image" content="https://chizhmansky-prog.github.io/schetchik-pravoty/og-preview.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -110,6 +124,13 @@
     border: 1px solid var(--line); padding: 5px 10px; cursor: pointer; text-decoration: none;
     text-transform: uppercase; letter-spacing: .06em; transition: all .2s ease;
   }
+  .btn-sm.share { border-color: var(--amber); color: var(--amber); }
+  .btn-sm.copied { background: var(--right); border-color: var(--right); color: var(--board); }
+  .share-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+  .share-row .btn-sm { min-height: 38px; display: inline-flex; align-items: center; }
+  .linkbtn { background: none; border: 0; padding: 0; font: inherit; color: inherit; text-decoration: underline; cursor: pointer; }
+  .linkbtn.copied { color: var(--right); text-decoration: none; }
+  @media (max-width: 480px) { .share-row .btn-sm { flex: 1 1 auto; justify-content: center; } }
   .btn-sm:hover { border-color: var(--amber); color: var(--amber); }
   .author-grid {
     display: grid; grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
@@ -370,8 +391,44 @@
           <div class="astat"><div class="n" style="color:#f28c38">${stats.late}</div><div class="l">late</div></div>
           <div class="astat"><div class="n" style="color:var(--amber)">${stats.pending + stats.overdue}</div><div class="l">open</div></div>
         </div>
+        <div class="share-row">
+          <button type="button" class="btn-sm" data-copy="${esc(authorUrl(stats.author))}">Copy link</button>
+          <a class="btn-sm share" href="${esc(shareX(stats))}" target="_blank" rel="noopener noreferrer">Share on X</a>
+        </div>
       </div>`;
   }
+
+  const SITE = "https://chizhmansky-prog.github.io/schetchik-pravoty/";
+  function authorUrl(a) { return SITE + "#author=" + encodeURIComponent(String(a).replace(/^@/, "")); }
+  function shareX(st) {
+    const h = "@" + String(st.author).replace(/^@/, "");
+    const open = st.pending + st.overdue;
+    const text = st.resolved > 0
+      ? `${h} prediction record on Who called it: ${st.right} right, ${st.wrong} wrong${st.late ? `, ${st.late} late` : ""}, ${open} open (${Math.round(st.accuracy * 100)}% accuracy)`
+      : `Tracking ${st.total} dated prediction${st.total === 1 ? "" : "s"} by ${h} on Who called it`;
+    return "https://x.com/intent/tweet?text=" + encodeURIComponent(text) + "&url=" + encodeURIComponent(authorUrl(st.author));
+  }
+  function fallbackCopy(t) {
+    const ta = document.createElement("textarea");
+    ta.value = t; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); } catch (e) {}
+    ta.remove();
+  }
+  function copyText(t) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(t).catch(() => fallbackCopy(t));
+    return Promise.resolve(fallbackCopy(t));
+  }
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest && e.target.closest("[data-copy]");
+    if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    copyText(b.getAttribute("data-copy")).then(() => {
+      const orig = b.dataset.label || b.textContent;
+      b.dataset.label = orig; b.textContent = "Copied ✓"; b.classList.add("copied");
+      clearTimeout(b._t); b._t = setTimeout(() => { b.textContent = orig; b.classList.remove("copied"); }, 2000);
+    });
+  }, true);
 
   function card(p) {
     const v = p.verdict;
@@ -381,7 +438,7 @@
         <span class="pill s-${esc(p.status)}">${esc(label)}</span></div>
       <p class="claim">${esc(p.claim)}</p>
       ${p.quote ? `<p class="quote">“${esc(p.quote)}”</p>` : ""}
-      <div class="meta"><span>deadline ${esc(p.deadline)}</span><span>${link(p.post_url, "original post")}${safeShot(p.screenshot) ? ` · <a href="${esc(safeShot(p.screenshot))}" target="_blank" rel="noopener noreferrer">screenshot</a>` : ""}</span></div>
+      <div class="meta"><span>deadline ${esc(p.deadline)}</span><span>${link(p.post_url, "original post")}${safeShot(p.screenshot) ? ` · <a href="${esc(safeShot(p.screenshot))}" target="_blank" rel="noopener noreferrer">screenshot</a>` : ""} · <button type="button" class="linkbtn" data-copy="${esc(authorUrl(p.author))}" title="Copy link to this account">copy link</button></span></div>
       ${v && (v.note || v.evidence_url) ? `<div class="note">${esc(v.note || "")} ${v.evidence_url ? link(v.evidence_url, "source") : ""}<span style="color:var(--muted)"> · checked ${esc(v.checked_at)}</span></div>` : ""}
     </article>`;
   }
