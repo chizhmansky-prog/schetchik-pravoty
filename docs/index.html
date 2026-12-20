@@ -590,6 +590,10 @@
   }
 #visit-counter{position:fixed;right:14px;bottom:14px;z-index:50;display:none;background:#111111;color:#fff;font:500 11px/1 "IBM Plex Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums;letter-spacing:.06em;padding:6px 9px;border-radius:2px;opacity:.9;pointer-events:none}
 @media(max-width:480px){#visit-counter{right:8px;bottom:8px;padding:5px 7px;font-size:10px}}
+  .minfilter { display: inline-flex; border: 1px solid #111; margin-right: 6px; vertical-align: middle; }
+  .minbtn { font: inherit; font-size: 11px; background: #fff; color: #111; border: 0; border-left: 1px solid #111; padding: 2px 8px; cursor: pointer; }
+  .minbtn:first-child { border-left: 0; }
+  .minbtn[aria-pressed="true"] { background: #111; color: #fff; }
 </style>
 </head>
 <body>
@@ -652,7 +656,7 @@
   const xProfile = (h) => `https://x.com/${encodeURIComponent(String(h).replace(/^@/, ""))}`;
   const pct = (x) => (x == null ? "–" : Math.round(x * 100) + "%");
 
-  let data = null, niche = "all", feed = "latest", selectedAuthor = null;
+  let data = null, minPick = null, niche = "all", feed = "latest", selectedAuthor = null;
 
   function normAuthor(h) {
     const s = String(h || "").trim();
@@ -702,7 +706,7 @@
     const wilson = (k, n) => { if (!n) return 0; const ph = k / n, d = 1 + z * z / n; return (ph + z * z / (2 * n) - z * Math.sqrt(ph * (1 - ph) / n + z * z / (4 * n * n))) / d; };
     const out = [...rows.values()].map((r) => {
       const n = r.right + r.wrong + r.late;
-      return { ...r, niches: [...r.niches].sort(), resolved: n, accuracy: n ? r.right / n : null, score: wilson(r.right, n), ranked: n >= data.min_resolved };
+      return { ...r, niches: [...r.niches].sort(), resolved: n, accuracy: n ? r.right / n : null, score: wilson(r.right, n), ranked: n >= threshold() };
     });
     out.sort((a, b) => (b.ranked - a.ranked) || (b.score - a.score) || (b.resolved - a.resolved) || a.author.localeCompare(b.author));
     return out;
@@ -726,10 +730,14 @@
     $("niches").onclick = (e) => { const b = e.target.closest(".tab"); if (!b) return; niche = b.dataset.n; renderAll(false); };
   }
 
+  function threshold() { return minPick !== null ? minPick : (niche === "markets" ? 3 : data.min_resolved); }
+
   function renderBoard() {
+    const t = threshold();
     const rows = boardFor(filtered());
     const ranked = rows.filter((r) => r.ranked), rest = rows.filter((r) => !r.ranked);
-    $("minnote").textContent = `min ${data.min_resolved} checked · click row to inspect`;
+    $("minnote").innerHTML = `<span class="minfilter" role="group" aria-label="Minimum checked calls">${[[0, "All"], [3, "3+"], [5, "5+"]].map(([v, l]) => `<button type="button" class="minbtn" data-min="${v}" aria-pressed="${t === v}">${l}</button>`).join("")}</span> checked calls · click row to inspect`;
+    $("minnote").onclick = (e) => { const b = e.target.closest(".minbtn"); if (!b) return; minPick = Number(b.dataset.min); renderBoard(); };
 
     if (ranked.length) {
       $("board").innerHTML = `
@@ -767,12 +775,12 @@
           </table>
         </div>`;
     } else {
-      $("board").innerHTML = `<div class="empty">Nobody has ${data.min_resolved}+ checked calls in this filter yet.</div>`;
+      $("board").innerHTML = `<div class="empty"><strong>0 authors have ${t}+ checked calls${niche !== "all" ? ` in ${esc(niche)}` : ""} yet.</strong><br>${rows.length} tracked authors are still waiting on deadlines. Press <em>All</em> above to see every one of them.</div>`;
     }
 
     const hasSelectedInRest = rest.some((r) => selectedAuthor === r.author.toLowerCase());
     $("unranked").innerHTML = rest.length ? `
-      <details class="unranked"${hasSelectedInRest ? " open" : ""}><summary>${rest.length} more tracked authors (&lt;${data.min_resolved} checked calls)</summary>
+      <details class="unranked"${hasSelectedInRest ? " open" : ""}><summary>${rest.length} more tracked authors (&lt;${t} checked calls)</summary>
         <div class="chips">${rest.map((r) => {
           const isSel = selectedAuthor === r.author.toLowerCase();
           return `<button type="button" class="chip${isSel ? " selected" : ""}" data-author="${esc(r.author)}">${esc(r.author)} · ${r.right}/${r.resolved}${r.pending ? ` · ${r.pending} open` : ""}</button>`;
@@ -802,7 +810,7 @@
     const stats = boardFor(items)[0];
     const rankAll = boardFor(filtered()).filter((r) => r.ranked);
     const rankIdx = rankAll.findIndex((r) => r.author.toLowerCase() === selectedAuthor);
-    const rankText = rankIdx >= 0 ? `Rank #${rankIdx + 1} · Wilson ${stats.score.toFixed(2)}` : `Unranked (${stats.resolved}/${data.min_resolved} checked)`;
+    const rankText = rankIdx >= 0 ? `Rank #${rankIdx + 1} · Wilson ${stats.score.toFixed(2)}` : `Unranked (${stats.resolved}/${threshold()} checked)`;
     const nicheNote = (!scoped.length && niche !== "all") ? ` · showing all niches (0 in ${niche})` : "";
     panel.innerHTML = `
       <div class="author-panel">
