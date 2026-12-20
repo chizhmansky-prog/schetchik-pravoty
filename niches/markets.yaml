@@ -1,0 +1,38 @@
+# Niche: markets (FinTwit, stocks, macro, Fed rates, commodities, recession calls).
+# Grok Bot reads every file in niches/ with enabled: true.
+
+name: markets
+enabled: true
+
+# Verified active public accounts (fund managers, macro strategists, economists, Fed/market reporters).
+accounts:
+  - CathieDWood
+  - fundstrat
+  - PeterSchiff
+  - jimcramer
+  - NickTimiraos
+  - elerianm
+  - LynAldenContact
+  - LukeGromen
+  - biancoresearch
+  - KobeissiLetter
+  - zerohedge
+  - charliebilello
+  - LizAnnSonders
+  - MacroAlf
+  - chamath
+  - BillAckman
+  - RayDalio
+  - michaeljburry
+  - profplum99
+  - gurgavin
+  - unusual_whales
+  - DeItaone
+  - Barchart
+  - SawyerMerritt
+  - Nouriel
+  - RaoulGMI
+  - jasongoepfert
+  - Callum_Thomas
+  - TaviCosta
+  - BobEUnlimited

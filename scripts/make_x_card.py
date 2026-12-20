@@ -478,7 +478,7 @@ tbody td {{ padding: 9px 14px; font-size: 15px; }}
   <div>
     <div class="kicker">Public prediction scoreboard · Updated daily</div>
     <h1>Who called it <span class="accent">— Scoreboard</span></h1>
-    <p class="sub">Dated tech, AI, crypto &amp; gaming predictions from X — verified on deadline with archived screenshots.</p>
+    <p class="sub">Dated tech, AI, crypto, markets &amp; gaming predictions from X — verified on deadline with archived screenshots.</p>
   </div>
 
   <div class="kpis">

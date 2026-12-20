@@ -1,21 +1,22 @@
 {
- "generated_at": "2026-12-20T14:40:49Z",
+ "generated_at": "2026-12-20T16:11:21Z",
  "min_resolved": 3,
  "niches": [
   "crypto",
   "gaming",
+  "markets",
   "releases",
   "tech"
  ],
  "stats": {
-  "predictions": 385,
+  "predictions": 406,
   "right": 80,
-  "wrong": 67,
+  "wrong": 68,
   "late": 12,
   "unclear": 31,
-  "pending": 195,
-  "overdue": 0,
-  "authors": 132,
+  "pending": 214,
+  "overdue": 1,
+  "authors": 140,
   "last_collected": "2026-12-20"
  },
  "leaderboard": [
@@ -1014,6 +1015,22 @@
    "ranked": false
   },
   {
+   "author": "@elerianm",
+   "niches": [
+    "markets"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 1,
+   "late": 0,
+   "unclear": 0,
+   "pending": 0,
+   "resolved": 1,
+   "accuracy": 0.0,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@IntuitMachine",
    "niches": [
     "tech"
@@ -1382,6 +1399,54 @@
    "ranked": false
   },
   {
+   "author": "@Callum_Thomas",
+   "niches": [
+    "markets"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@CathieDWood",
+   "niches": [
+    "markets"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@chamath",
+   "niches": [
+    "markets"
+   ],
+   "total": 2,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 2,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@ChartingGuy",
    "niches": [
     "crypto"
@@ -1520,6 +1585,22 @@
    "late": 0,
    "unclear": 0,
    "pending": 2,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@fundstrat",
+   "niches": [
+    "markets"
+   ],
+   "total": 3,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 3,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1799,6 +1880,38 @@
    "ranked": false
   },
   {
+   "author": "@Nouriel",
+   "niches": [
+    "markets"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@PeterSchiff",
+   "niches": [
+    "markets"
+   ],
+   "total": 10,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 10,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@peterwildeford",
    "niches": [
     "tech"
@@ -1826,6 +1939,22 @@
    "late": 0,
    "unclear": 0,
    "pending": 6,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@RaoulGMI",
+   "niches": [
+    "markets"
+   ],
+   "total": 2,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 2,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2308,6 +2437,20 @@
    "verdict": null
   },
   {
+   "id": "x:2133440284482535879",
+   "niche": "markets",
+   "author": "@fundstrat",
+   "post_url": "https://x.com/fundstrat/status/2133440284482535879",
+   "posted_at": "2026-12-17",
+   "claim": "Tech will be the leading S&P 500 sector in 2027.",
+   "quote": "Tech leads in 2027",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2133440284482535879.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
    "id": "x:2133245775648072191",
    "niche": "gaming",
    "author": "@Xbox",
@@ -2434,6 +2577,34 @@
    "verdict": null
   },
   {
+   "id": "x:2132969721830195259",
+   "niche": "markets",
+   "author": "@PeterSchiff",
+   "post_url": "https://x.com/PeterSchiff/status/2132969721830195259",
+   "posted_at": "2026-12-15",
+   "claim": "Bitcoin could hit $25,000 by the end of 2026.",
+   "quote": "Bitcoin HODLers are in denial. Bitcoin looks like it's about to crash again. I would say there's a real risk that Bitcoin could hit $25,000 by year-end. How will ETF investors react to such catastrophic losses? What happens when lenders liquidate Bitcoin that collateralizes debt?",
+   "deadline": "2026-12-31",
+   "screenshot": "screenshots/2132969721830195259.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2132882986622476537",
+   "niche": "markets",
+   "author": "@PeterSchiff",
+   "post_url": "https://x.com/PeterSchiff/status/2132882986622476537",
+   "posted_at": "2026-12-15",
+   "claim": "The S&P 500 will not hold its small 2026 gain by year-end (finishes 2026 down).",
+   "quote": "The Dow Jones has lost all of its 2026 gains and is down almost 1% on the year. At its peak in August, the index was up over 13%. The S&P 500 is still holding a small gain, but with another two weeks left in the year, it's unlikely that gain will hold up. The bigger risk is 2027.",
+   "deadline": "2026-12-31",
+   "screenshot": "screenshots/2132882986622476537.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
    "id": "x:2132788871859786028",
    "niche": "tech",
    "author": "@mingchikuo",
@@ -2457,6 +2628,20 @@
    "quote": "Ethereum has launched a testnet for quantum-safe transactions, with a mainnet launch in Q1 2027.",
    "deadline": "2027-03-31",
    "screenshot": "screenshots/2132480158007513166.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2132152274487013707",
+   "niche": "markets",
+   "author": "@CathieDWood",
+   "post_url": "https://x.com/CathieDWood/status/2132152274487013707",
+   "posted_at": "2026-12-13",
+   "claim": "Use of personal and persistent AI agents will begin to inflect in 2027.",
+   "quote": "Ramp’s data will be important to monitor. In baseball terms, we believe the AI revolution is tailgating in the parking lot, not yet in the stadium for the national anthem. The use of personal and persistent agents is in its infancy and should begin to inflect in 2027. Think 1996!",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2132152274487013707.png",
    "collected_at": "2026-12-20",
    "status": "pending",
    "verdict": null
@@ -3064,6 +3249,20 @@
    "verdict": null
   },
   {
+   "id": "x:2128897851791163477",
+   "niche": "markets",
+   "author": "@PeterSchiff",
+   "post_url": "https://x.com/PeterSchiff/status/2128897851791163477",
+   "posted_at": "2026-12-04",
+   "claim": "At some point in 2027 Bitcoin will trade below its 2017 high (~$19.7K).",
+   "quote": "There is a good chance that at some point in 2027 Bitcoin will trade below its high from 2017. That will be a lost decade for Bitcoin HODLers. But even worse, those who bought the highs in 2025 will be down 84%. Those losses don't even count the opportunity cost of lost gains.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2128897851791163477.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
    "id": "x:2128521082957410341",
    "niche": "gaming",
    "author": "@Wario64",
@@ -3101,6 +3300,235 @@
    "quote": "It's also claimed that Blade, which was previously described by a union as being near the end of production, has been delayed to 2028",
    "deadline": "2028-12-31",
    "screenshot": "screenshots/2128067840997826873.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2121481731219784015",
+   "niche": "markets",
+   "author": "@PeterSchiff",
+   "post_url": "https://x.com/PeterSchiff/status/2121481731219784015",
+   "posted_at": "2026-11-14",
+   "claim": "Once Bitcoin breaks $50K it could retest the 2022 low below $16.5K before the end of 2026.",
+   "quote": "The Bitcoin collapse is gathering steam. I expect the momentum to pick up once Bitcoin breaks $50K. In fact, once it does, it could be a quick trip to the 2022 low below $16.5K. I wouldn't be surprised to see a retest of that level before year-end. If so, it's curtains for $MSTR.",
+   "deadline": "2026-12-31",
+   "screenshot": "screenshots/2121481731219784015.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2120158771452203406",
+   "niche": "markets",
+   "author": "@PeterSchiff",
+   "post_url": "https://x.com/PeterSchiff/status/2120158771452203406",
+   "posted_at": "2026-11-10",
+   "claim": "US CPI will rise ~5% in 2026 and by more than 7% in 2027.",
+   "quote": "The CPI will likely rise 5% in 2026 and by more than 7% in 2027, higher than any calendar year under Biden. The Fed's planned rate hikes are too little, too late to prevent this. The federal funds rate must be raised by at least 200 basis points now to possibly stop this train.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2120158771452203406.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2113398247469555993",
+   "niche": "markets",
+   "author": "@chamath",
+   "post_url": "https://x.com/chamath/status/2113398247469555993",
+   "posted_at": "2026-10-22",
+   "claim": "In 2027 all borrowers except investment-grade hyperscalers will price debt at 10-12%.",
+   "quote": "This SpaceX paper is money good and better than most sovereign debt. Also means that everyone else except IG-grade hypers will price at 10-12% in 2027.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2113398247469555993.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2111159493207666939",
+   "niche": "markets",
+   "author": "@PeterSchiff",
+   "post_url": "https://x.com/PeterSchiff/status/2111159493207666939",
+   "posted_at": "2026-10-16",
+   "claim": "By the end of 2027, annual US interest payments on the national debt will exceed the cost of Social Security benefits.",
+   "quote": "Annual interest on the national debt now costs $1.4 trillion, the second-largest federal expenditure, exceeded only by the $1.7 trillion spent on Social Security. By the end of 2027, annual interest payments on the national debt will exceed the cost of Social Security benefits.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2111159493207666939.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2109414237949079882",
+   "niche": "markets",
+   "author": "@Callum_Thomas",
+   "post_url": "https://x.com/Callum_Thomas/status/2109414237949079882",
+   "posted_at": "2026-10-11",
+   "claim": "Election-cycle seasonality is very bullish for stocks in Q4 2026 and 2027.",
+   "quote": "Tips and Takeaways from this week’s charts:\n\n1. The *equal-weighted* S&P500 is following the seasonal script.\n\n2. Election cycle seasonality is very bullish for Q4 and 2027.\n\n3. (but a key question: have we already brought some of this forward?)\n\n4. Semis are slipping, and continue to trade at a significant premium.\n\n5. Macro headwinds loom in 2027, effective borrowing costs set to rise.\n\nSee below for the full set of charts and details behind these points + the [new] market outlook section at the end for my latest assessment.\n\n$SPY $RSP $SMH",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2109414237949079882.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2107834440621953250",
+   "niche": "markets",
+   "author": "@PeterSchiff",
+   "post_url": "https://x.com/PeterSchiff/status/2107834440621953250",
+   "posted_at": "2026-10-07",
+   "claim": "US mortgage rates will rise to 9% in 2027.",
+   "quote": "When mortgage rates were 3%, the monthly payment on a $500K house with 10% down was about $1,900. When rates rise to 9% next year, the same mortgage will cost over $3,600. At that rate, to reduce the payment to $1,900, the price of the house would have to fall by nearly 50%.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2107834440621953250.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2104592071948435486",
+   "niche": "markets",
+   "author": "@PeterSchiff",
+   "post_url": "https://x.com/PeterSchiff/status/2104592071948435486",
+   "posted_at": "2026-09-28",
+   "claim": "The 10-year Treasury yield will hit 6% by Nov 5, 2026, and the 30-year mortgage rate will be over 8%.",
+   "quote": "The yield on the 10-year Treasury just hit 5.27%. It first hit 5% exactly two weeks ago. At this rate, the yield will hit 6% by Nov. 5, just two days after the midterm elections. By then the interest rate on a 30-year mortgage will be over 8%. That'll be a major issue for voters.",
+   "deadline": "2026-11-05",
+   "screenshot": "screenshots/2104592071948435486.png",
+   "collected_at": "2026-12-20",
+   "status": "overdue",
+   "verdict": null
+  },
+  {
+   "id": "x:2102833393180229892",
+   "niche": "markets",
+   "author": "@PeterSchiff",
+   "post_url": "https://x.com/PeterSchiff/status/2102833393180229892",
+   "posted_at": "2026-09-23",
+   "claim": "In 2027 the entire US Treasury yield curve will have a 5% handle or higher.",
+   "quote": "The 5-year Treasury yield is over 5%. The 2-year will soon follow. Next year the entire yield curve will have a 5% handle or higher. At 5% the annual interest cost of our $40 trillion national debt will be $2 trillion, 35% of tax revenue and a larger expense than Social Security.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2102833393180229892.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2094524505926283428",
+   "niche": "markets",
+   "author": "@fundstrat",
+   "post_url": "https://x.com/fundstrat/status/2094524505926283428",
+   "posted_at": "2026-08-31",
+   "claim": "Crypto, particularly ETH, will be the asset with the most FOMO from September into year-end 2026.",
+   "quote": "We think the asset with the most FOMO in Sept and into year-end will be crypto, particularly $ETH",
+   "deadline": "2026-12-31",
+   "screenshot": "screenshots/2094524505926283428.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2093414530747642178",
+   "niche": "markets",
+   "author": "@elerianm",
+   "post_url": "https://x.com/elerianm/status/2093414530747642178",
+   "posted_at": "2026-08-28",
+   "claim": "Odds of a September 2026 Fed rate hike (~50-60%) are too high: the Fed should not hike in September 2026.",
+   "quote": "The market-implied probability of a September Fed rate hike has jumped to nearly 60%, while Kalshi currently prices it at 49%.\nBoth seem too high for three reasons:\nMarket-based measures of inflation expectations remain well anchored.\nAI-driven productivity gains give reasons to be more optimistic about the future evolution of the supply side, while AI demand-side worries are likely to abate.\nFed rate hikes will hit most already struggling, interest-rate-sensitive sectors such as housing.\n#economy #markets #federalreserve #inflation",
+   "deadline": "2026-09-16",
+   "screenshot": "screenshots/2093414530747642178.png",
+   "collected_at": "2026-12-20",
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2026-12-20",
+    "evidence_url": "https://x.com/KobeissiLetter/status/2107894513662661110",
+    "note": "The Fed did hike in September 2026 (all 19 officials backed the hike, per the September minutes)."
+   }
+  },
+  {
+   "id": "x:2087985812692676858",
+   "niche": "markets",
+   "author": "@RaoulGMI",
+   "post_url": "https://x.com/RaoulGMI/status/2087985812692676858",
+   "posted_at": "2026-08-13",
+   "claim": "GDP as we know it will be obsolete by 2030.",
+   "quote": "GDP as we know it will be obsolete by 2030.\n\nI don't make calls like this lightly, but the way we've measured economies is about to stop working because the equation itself is changing.\n\nYou've heard me talk about the magic formula. It comes down to how many people are working, what they're producing, and what they can borrow on top of that. That's the whole story of the economy right there.\n\nBut look at what's coming into the equation. Humans are still a big chunk of it but now you've got robots, AI, energy density, and compute efficiency all piled on top. Each one is heading straight up the",
+   "deadline": "2030-12-31",
+   "screenshot": "screenshots/2087985812692676858.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2080672874675703958",
+   "niche": "markets",
+   "author": "@fundstrat",
+   "post_url": "https://x.com/fundstrat/status/2080672874675703958",
+   "posted_at": "2026-07-24",
+   "claim": "Crypto (ETH) is one of the best risk/rewards into year-end 2026.",
+   "quote": "Crypto is one of the best risk/rewards into year-end given:\n\n- Wall Street focused on tokenization \n- Clarity Act\n- crypto is a downstream story of AI\n\n$ETH",
+   "deadline": "2026-12-31",
+   "screenshot": "screenshots/2080672874675703958.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2079279927099355575",
+   "niche": "markets",
+   "author": "@RaoulGMI",
+   "post_url": "https://x.com/RaoulGMI/status/2079279927099355575",
+   "posted_at": "2026-07-20",
+   "claim": "Most workers won't be human by 2030.",
+   "quote": "Most workers won't be human by 2030.\n\nThe economy we've been living in was built at biological speed. The same world is now being overrun by AI agents that operate a million times faster than we do.\n\nThat's what I call the economic singularity… the point where what we've built stops being able to absorb what's happening, because the speed differential is too large to translate.\n\nEconomics, politics, all of it was designed for a species that's about to lose its cognitive edge.\n\nWe're already seeing the signs. AI now produces more words in a year than every human on Earth combined, and by 2028,",
+   "deadline": "2030-12-31",
+   "screenshot": "screenshots/2079279927099355575.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2039718300578357750",
+   "niche": "markets",
+   "author": "@PeterSchiff",
+   "post_url": "https://x.com/PeterSchiff/status/2039718300578357750",
+   "posted_at": "2026-04-02",
+   "claim": "Over the next year (to April 2027) gold will keep outperforming the S&P 500, with the S&P potentially falling as gold rises.",
+   "quote": "It's now been a year since Liberation Day. Over the ensuing year, the S&P 500 rose about 16%, while the price of gold gained about 50%. Over the course of the next year, I expect the gap in relative performance to widen, with the S&P potentially falling as gold keeps going up.",
+   "deadline": "2027-04-02",
+   "screenshot": "screenshots/2039718300578357750.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2024263261781385376",
+   "niche": "markets",
+   "author": "@Nouriel",
+   "post_url": "https://x.com/Nouriel/status/2024263261781385376",
+   "posted_at": "2026-02-18",
+   "claim": "US potential GDP growth will reach 4% by 2030.",
+   "quote": "Tech Trumps Trump’s Temper Tantrums Too! \n\nI was on Bloomberg TV this morning.  \nLink below to my interview. \nMain highlights are:\n- US potential growth at 4% by 2030 given a dozen technologies of the future where US and China lead and all other are behind \n- Warsh in wrong in claiming that lower inflation from AI justifies a lower Fed Funds rate as higher growth leads to higher real short and long rates\n- Tech Trumps Tariffs \n- Tech Trumps Trump’s Temper Tantrums Too as tech is first order and Stagflationary policies are second order and constrained by tight market discipline and bond/markets",
+   "deadline": "2030-12-31",
+   "screenshot": "screenshots/2024263261781385376.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2004283181013545333",
+   "niche": "markets",
+   "author": "@chamath",
+   "post_url": "https://x.com/chamath/status/2004283181013545333",
+   "posted_at": "2025-12-25",
+   "claim": "California will be bankrupt by 2030.",
+   "quote": "California will be bankrupt by 2030. \n\nIf you’re expecting a state pension, it is at risk. \n\nIf you don’t believe it, check Grok or Gemini and explore how California politicians changed the reporting rules on your pension so they could hide how underwater it is. \n\nThe middle class citizens of California will soon be asked to pay a huge price to bail out the state. \n\nWhy them? \n\nBecause that is where most of the wealth of California resides. It’s easy to single out “billionaires” but there aren’t many of them and they can and will all leave before the bottom falls out. They are leaving in drove",
+   "deadline": "2030-12-31",
+   "screenshot": "screenshots/2004283181013545333.png",
    "collected_at": "2026-12-20",
    "status": "pending",
    "verdict": null
