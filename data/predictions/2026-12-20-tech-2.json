@@ -1,0 +1,42 @@
+{
+  "collected_at": "2026-12-20",
+  "niche": "tech",
+  "predictions": [
+    {
+      "author": "@teortaxesTex",
+      "post_url": "https://x.com/teortaxesTex/status/2134307828110328021",
+      "posted_at": "2026-12-19",
+      "claim": "DeepSeek will reach 100% on the ARC-AGI-3 benchmark by the end of May 2027.",
+      "quote": "if DeepSeek doesn't get 70% on ARC-AGI-3 by mid-2027, something has gone terribly wrong. By default, I expect 100% by May.",
+      "deadline": "2027-05-31",
+      "screenshot": "screenshots/2134307828110328021.png"
+    },
+    {
+      "author": "@bindureddy",
+      "post_url": "https://x.com/bindureddy/status/2134366035306516896",
+      "posted_at": "2026-12-19",
+      "claim": "AI model token costs will decrease by 10x by the end of 2027.",
+      "quote": "Pre-training is going to get 10-100x more efficient in months... Expect token costs to go down by 10x neat year",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2134366035306516896.png"
+    },
+    {
+      "author": "@Stealth40k",
+      "post_url": "https://x.com/Stealth40k/status/2134322338376409451",
+      "posted_at": "2026-12-19",
+      "claim": "Nintendo will announce at least five additional games for release in 2027.",
+      "quote": "Based on the current schedule, I think Nintendo has at least 5 more games to announce for 2027.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2134322338376409451.png"
+    },
+    {
+      "author": "@Stealth40k",
+      "post_url": "https://x.com/Stealth40k/status/2133916059220783115",
+      "posted_at": "2026-12-18",
+      "claim": "Kingdom Hearts IV will be released in 2027 and will not be delayed past 2027.",
+      "quote": "I don't think KH IV is getting delayed out of 2027",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2133916059220783115.png"
+    }
+  ]
+}
