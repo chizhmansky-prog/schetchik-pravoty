@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T17:20:14Z",
+ "generated_at": "2026-12-20T19:40:37Z",
  "min_resolved": 3,
  "niches": [
   "crypto",
@@ -9,14 +9,14 @@
   "tech"
  ],
  "stats": {
-  "predictions": 406,
+  "predictions": 409,
   "right": 80,
-  "wrong": 68,
+  "wrong": 69,
   "late": 12,
   "unclear": 31,
-  "pending": 214,
-  "overdue": 1,
-  "authors": 140,
+  "pending": 217,
+  "overdue": 0,
+  "authors": 141,
   "last_collected": "2026-12-20"
  },
  "leaderboard": [
@@ -651,12 +651,12 @@
    "niches": [
     "tech"
    ],
-   "total": 6,
+   "total": 7,
    "right": 1,
    "wrong": 0,
    "late": 0,
    "unclear": 1,
-   "pending": 4,
+   "pending": 5,
    "resolved": 1,
    "accuracy": 1.0,
    "score": 0.2065,
@@ -1143,6 +1143,22 @@
    "ranked": false
   },
   {
+   "author": "@PeterSchiff",
+   "niches": [
+    "markets"
+   ],
+   "total": 10,
+   "right": 0,
+   "wrong": 1,
+   "late": 0,
+   "unclear": 0,
+   "pending": 9,
+   "resolved": 1,
+   "accuracy": 0.0,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@quan_eth",
    "niches": [
     "crypto"
@@ -1291,12 +1307,12 @@
    "niches": [
     "crypto"
    ],
-   "total": 5,
+   "total": 6,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 5,
+   "pending": 6,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1799,6 +1815,22 @@
    "ranked": false
   },
   {
+   "author": "@Mattertrades",
+   "niches": [
+    "crypto"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@michaelnicollsx",
    "niches": [
     "releases"
@@ -1890,22 +1922,6 @@
    "late": 0,
    "unclear": 0,
    "pending": 1,
-   "resolved": 0,
-   "accuracy": null,
-   "score": 0.0,
-   "ranked": false
-  },
-  {
-   "author": "@PeterSchiff",
-   "niches": [
-    "markets"
-   ],
-   "total": 10,
-   "right": 0,
-   "wrong": 0,
-   "late": 0,
-   "unclear": 0,
-   "pending": 10,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2269,6 +2285,34 @@
  ],
  "predictions": [
   {
+   "id": "x:2134615764598432213",
+   "niche": "crypto",
+   "author": "@Mattertrades",
+   "post_url": "https://x.com/Mattertrades/status/2134615764598432213",
+   "posted_at": "2026-12-20",
+   "claim": "Bitcoin (BTC) will reach $54,000 by the end of 2026.",
+   "quote": "It's time BTC starts trending upwards on the weekly. 54K by end of year",
+   "deadline": "2026-12-31",
+   "screenshot": "screenshots/2134615764598432213.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2134702184524579197",
+   "niche": "crypto",
+   "author": "@3orovik",
+   "post_url": "https://x.com/3orovik/status/2134702184524579197",
+   "posted_at": "2026-12-20",
+   "claim": "Ethereum 3.0 (ETH 3.0) will launch in 2027.",
+   "quote": "ETH 3.0 is coming in 2027",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2134702184524579197.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
    "id": "x:2134397117703536759",
    "niche": "crypto",
    "author": "@virtualbacon",
@@ -2320,6 +2364,20 @@
    "quote": "Based on the current schedule, I think Nintendo has at least 5 more games to announce for 2027.",
    "deadline": "2027-12-31",
    "screenshot": "screenshots/2134322338376409451.png",
+   "collected_at": "2026-12-20",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2134273578032054358",
+   "niche": "tech",
+   "author": "@UniverseIce",
+   "post_url": "https://x.com/UniverseIce/status/2134273578032054358",
+   "posted_at": "2026-12-19",
+   "claim": "Samsung will unveil its next-generation 500+-layer 3D TLC NAND flash at ISSCC 2027 in February 2027.",
+   "quote": "According to the ISSCC 2027 Advance Program, Samsung will unveil its next-generation 3D TLC NAND flash in February 2027",
+   "deadline": "2027-02-28",
+   "screenshot": "screenshots/2134273578032054358.png",
    "collected_at": "2026-12-20",
    "status": "pending",
    "verdict": null
@@ -3399,8 +3457,13 @@
    "deadline": "2026-11-05",
    "screenshot": "screenshots/2104592071948435486.png",
    "collected_at": "2026-12-20",
-   "status": "overdue",
-   "verdict": null
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2026-12-20",
+    "evidence_url": "https://www.bloomberg.com/news/articles/2026-11-05/us-mortgage-rates-decline-for-third-consecutive-week-to-7-18",
+    "note": "By November 5, 2026, the 10-year Treasury yield stood around 4.84% (well below 6%) and the average 30-year fixed mortgage rate fell to 7.18% (below 8%), per Freddie Mac / Bloomberg."
+   }
   },
   {
    "id": "x:2102833393180229892",
