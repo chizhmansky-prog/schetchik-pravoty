@@ -24,11 +24,28 @@ accounts:
   - Apple
   - Meta
   - Neuralink
+  - michaelnicollsx
+  - OfficialLoganK
+  - perplexity_ai
+  - MistralAI
+  - deepseek_ai
+  - cursor_ai
+  - Figure_robot
+  - Waymo
+  - blueorigin
+  - Rivian
+  - AMD
+  - intel
+  - awscloud
+  - PlayStation
+  - NintendoAmerica
+  - Xbox
+  - Steam
 
 topics:
   - a product, model, feature or device announced with a date or a quarter
   - a launch, rollout, release or shipping date for something already announced
-  - "coming next month", "available in Q2", "ships this year"
+  - '"coming next month", "available in Q2", "ships this year"'
 
 # For this niche an official announcement page or keynote recap is also a valid
 # post_url, not only an X post, when the promise was made there.
@@ -40,6 +57,8 @@ discovery_phrases:
   - "rolling out in"
   - "ships in Q"
   - "launching by"
-discovery_min_followers: 100000
+  - "releasing in"
+  - "shipping in"
+discovery_min_followers: 50000
 
-max_new_predictions_per_day: 10
+max_new_predictions_per_day: 20

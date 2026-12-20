@@ -1,10 +1,40 @@
-# Niche: crypto. Switched off for now.
-# To turn on: set enabled: true and fill in accounts. Nothing else changes.
+# Niche: crypto.
+# Grok Bot reads every file in niches/ with enabled: true.
 
 name: crypto
-enabled: false
+enabled: true
 
-accounts: []
+accounts:
+  - JSeyff
+  - NateGeraci
+  - Bitwise
+  - Matt_Hougan
+  - vaneck_us
+  - glxyresearch
+  - saylor
+  - CryptoHayes
+  - TimDraper
+  - PeterLBrandt
+  - 100trillionUSD
+  - rektcapital
+  - ki_young_ju
+  - IOHK_Charles
+  - APompliano
+  - theRealKiyosaki
+  - CryptoKaleo
+  - virtualbacon
+  - DaanCrypto
+  - CredibleCrypto
+  - IncomeSharks
+  - CryptoCon_
+  - TheRealPlanC
+  - AshCrypto
+  - King0ftheCharts
+  - ChartingGuy
+  - CryptoWizardd
+  - cryptorover
+  - 3orovik
+  - DrWhaleReal
 
 topics:
   - BTC and ETH price calls with a date
@@ -13,7 +43,10 @@ topics:
 
 discovery_phrases:
   - "by end of year"
+  - "by 2027"
   - "price target"
-discovery_min_followers: 50000
+  - "will hit"
+  - "before the end of"
+discovery_min_followers: 25000
 
-max_new_predictions_per_day: 10
+max_new_predictions_per_day: 15
