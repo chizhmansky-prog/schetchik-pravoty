@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T12:55:18Z",
+ "generated_at": "2026-12-21T19:41:55Z",
  "min_resolved": 3,
  "niches": [
   "crypto",
@@ -9,14 +9,14 @@
   "tech"
  ],
  "stats": {
-  "predictions": 413,
+  "predictions": 419,
   "right": 80,
   "wrong": 69,
   "late": 12,
   "unclear": 31,
-  "pending": 221,
+  "pending": 227,
   "overdue": 0,
-  "authors": 144,
+  "authors": 145,
   "last_collected": "2026-12-21"
  },
  "leaderboard": [
@@ -1355,12 +1355,12 @@
    "niches": [
     "crypto"
    ],
-   "total": 2,
+   "total": 3,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 2,
+   "pending": 3,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1499,12 +1499,12 @@
    "niches": [
     "crypto"
    ],
-   "total": 2,
+   "total": 3,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 2,
+   "pending": 3,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1639,6 +1639,22 @@
    "ranked": false
   },
   {
+   "author": "@gematsu",
+   "niches": [
+    "gaming"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@Genki_JPN",
    "niches": [
     "gaming"
@@ -1739,12 +1755,12 @@
    "niches": [
     "gaming"
    ],
-   "total": 3,
+   "total": 4,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 3,
+   "pending": 4,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1932,12 +1948,12 @@
    "niches": [
     "tech"
    ],
-   "total": 1,
+   "total": 2,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 1,
+   "pending": 2,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2076,14 +2092,15 @@
   {
    "author": "@SawyerMerritt",
    "niches": [
+    "releases",
     "tech"
    ],
-   "total": 1,
+   "total": 2,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 1,
+   "pending": 2,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2333,6 +2350,34 @@
  ],
  "predictions": [
   {
+   "id": "x:2134899166551912503",
+   "niche": "crypto",
+   "author": "@cryptorover",
+   "post_url": "https://x.com/cryptorover/status/2134899166551912503",
+   "posted_at": "2026-12-21",
+   "claim": "BNB Chain will launch its post-quantum transaction protection upgrade on mainnet by the end of January 2027.",
+   "quote": "BNB Chain activates new testnet upgrade to help protect transactions against quantum attacks. Mainnet launch targeted for January 2027.",
+   "deadline": "2027-01-31",
+   "screenshot": "screenshots/2134899166551912503.png",
+   "collected_at": "2026-12-21",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2135029555740160059",
+   "niche": "crypto",
+   "author": "@AshCrypto",
+   "post_url": "https://x.com/AshCrypto/status/2135029555740160059",
+   "posted_at": "2026-12-21",
+   "claim": "Coinbase will make 100% of the Bitcoin it custodies quantum-safe by January 19, 2027.",
+   "quote": "92% of Bitcoin on Coinbase is now quantum-safe, with 100% targeted by Jan 19, 2027.",
+   "deadline": "2027-01-19",
+   "screenshot": "screenshots/2135029555740160059.png",
+   "collected_at": "2026-12-21",
+   "status": "pending",
+   "verdict": null
+  },
+  {
    "id": "x:2134877642382045295",
    "niche": "crypto",
    "author": "@King0ftheCharts",
@@ -2342,6 +2387,62 @@
    "quote": "Then it will crash in January below 40k and likely below $25k level to possibly as low as $17k or $18k.",
    "deadline": "2027-01-31",
    "screenshot": "screenshots/2134877642382045295.png",
+   "collected_at": "2026-12-21",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2135096174122029290",
+   "niche": "gaming",
+   "author": "@gematsu",
+   "post_url": "https://x.com/gematsu/status/2135096174122029290",
+   "posted_at": "2026-12-21",
+   "claim": "Saturday AM: Battle Manga will launch on PS5 in 2027.",
+   "quote": "Saturday AM: Battle Manga adds PS5 version, launches in 2027",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2135096174122029290.png",
+   "collected_at": "2026-12-21",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2135091174906155257",
+   "niche": "tech",
+   "author": "@NotATeslaApp",
+   "post_url": "https://x.com/NotATeslaApp/status/2135091174906155257",
+   "posted_at": "2026-12-21",
+   "claim": "Tesla will deliver its first Cybercab to a personal buyer within 48 hours of December 21, 2026.",
+   "quote": "Tesla Expected to Deliver First Cybercab in Next 48 Hours",
+   "deadline": "2026-12-23",
+   "screenshot": "screenshots/2135091174906155257.png",
+   "collected_at": "2026-12-21",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2134650028123705449",
+   "niche": "gaming",
+   "author": "@InsiderGamingIG",
+   "post_url": "https://x.com/InsiderGamingIG/status/2134650028123705449",
+   "posted_at": "2026-12-20",
+   "claim": "Bungie will launch the Marathon Free Starter Edition in March 2027.",
+   "quote": "(ICYMI) Marathon Free Starter Edition Launches March 2027",
+   "deadline": "2027-03-31",
+   "screenshot": "screenshots/2134650028123705449.png",
+   "collected_at": "2026-12-21",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2134679364352512475",
+   "niche": "releases",
+   "author": "@SawyerMerritt",
+   "post_url": "https://x.com/SawyerMerritt/status/2134679364352512475",
+   "posted_at": "2026-12-20",
+   "claim": "Tesla will expand its Giga Berlin factory production to include the Cybercab in 2029.",
+   "quote": "Tesla plans to hire thousands of additional workers at its Giga Berlin factory as it expands production to include Cybercab in 2029, plant manager André Thierig said.",
+   "deadline": "2029-12-31",
+   "screenshot": "screenshots/2134679364352512475.png",
    "collected_at": "2026-12-21",
    "status": "pending",
    "verdict": null
