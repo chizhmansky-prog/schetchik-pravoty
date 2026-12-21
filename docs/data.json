@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:40:37Z",
+ "generated_at": "2026-12-21T09:41:43Z",
  "min_resolved": 3,
  "niches": [
   "crypto",
@@ -9,15 +9,15 @@
   "tech"
  ],
  "stats": {
-  "predictions": 409,
+  "predictions": 413,
   "right": 80,
   "wrong": 69,
   "late": 12,
   "unclear": 31,
-  "pending": 217,
+  "pending": 221,
   "overdue": 0,
-  "authors": 141,
-  "last_collected": "2026-12-20"
+  "authors": 144,
+  "last_collected": "2026-12-21"
  },
  "leaderboard": [
   {
@@ -299,12 +299,12 @@
    "niches": [
     "crypto"
    ],
-   "total": 5,
+   "total": 6,
    "right": 1,
    "wrong": 2,
    "late": 0,
    "unclear": 0,
-   "pending": 2,
+   "pending": 3,
    "resolved": 3,
    "accuracy": 0.333,
    "score": 0.0615,
@@ -1559,6 +1559,22 @@
    "ranked": false
   },
   {
+   "author": "@digimon_games",
+   "niches": [
+    "gaming"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@DrWhaleReal",
    "niches": [
     "crypto"
@@ -1896,6 +1912,22 @@
    "ranked": false
   },
   {
+   "author": "@NISAmerica",
+   "niches": [
+    "gaming"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@NotATeslaApp",
    "niches": [
     "tech"
@@ -1915,6 +1947,22 @@
    "author": "@Nouriel",
    "niches": [
     "markets"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@perfectgarbo",
+   "niches": [
+    "gaming"
    ],
    "total": 1,
    "right": 0,
@@ -2284,6 +2332,62 @@
   }
  ],
  "predictions": [
+  {
+   "id": "x:2134877642382045295",
+   "niche": "crypto",
+   "author": "@King0ftheCharts",
+   "post_url": "https://x.com/King0ftheCharts/status/2134877642382045295",
+   "posted_at": "2026-12-21",
+   "claim": "Bitcoin will drop below $40,000 in January 2027.",
+   "quote": "Then it will crash in January below 40k and likely below $25k level to possibly as low as $17k or $18k.",
+   "deadline": "2027-01-31",
+   "screenshot": "screenshots/2134877642382045295.png",
+   "collected_at": "2026-12-21",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2134361939094684002",
+   "niche": "gaming",
+   "author": "@perfectgarbo",
+   "post_url": "https://x.com/perfectgarbo/status/2134361939094684002",
+   "posted_at": "2026-12-19",
+   "claim": "Grave Seasons will launch on PC, Xbox Series X|S, PS5, and Nintendo Switch on March 9, 2027.",
+   "quote": "Grave Seasons launches March 9, 2027 On PC, Xbox Series X|S, PS5, & Nintendo Switch (1)",
+   "deadline": "2027-03-09",
+   "screenshot": "screenshots/2134361939094684002.png",
+   "collected_at": "2026-12-21",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2134287635979870270",
+   "niche": "gaming",
+   "author": "@digimon_games",
+   "post_url": "https://x.com/digimon_games/status/2134287635979870270",
+   "posted_at": "2026-12-19",
+   "claim": "Digimon Story Time Stranger Expansion DLC: A Hero's Eternal Legacy will release in 2027.",
+   "quote": "Digimon Story #TimeStranger Expansion DLC: A Hero's Eternal Legacy is coming in 2027!",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2134287635979870270.png",
+   "collected_at": "2026-12-21",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2134379268029169905",
+   "niche": "gaming",
+   "author": "@NISAmerica",
+   "post_url": "https://x.com/NISAmerica/status/2134379268029169905",
+   "posted_at": "2026-12-19",
+   "claim": "NIS America will release the Invasive Species paid DLC for Village in the Shade in 2027.",
+   "quote": "New paid DLC is coming in 2027! Meet a new character from Invasive Species ... #VillageInTheShade",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2134379268029169905.png",
+   "collected_at": "2026-12-21",
+   "status": "pending",
+   "verdict": null
+  },
   {
    "id": "x:2134615764598432213",
    "niche": "crypto",
