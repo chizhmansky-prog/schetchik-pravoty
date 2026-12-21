@@ -1,0 +1,24 @@
+{
+  "collected_at": "2026-12-21",
+  "niche": "gaming",
+  "predictions": [
+    {
+      "author": "@InsiderGamingIG",
+      "post_url": "https://x.com/InsiderGamingIG/status/2134650028123705449",
+      "posted_at": "2026-12-20",
+      "claim": "Bungie will launch the Marathon Free Starter Edition in March 2027.",
+      "quote": "(ICYMI) Marathon Free Starter Edition Launches March 2027",
+      "deadline": "2027-03-31",
+      "screenshot": "screenshots/2134650028123705449.png"
+    },
+    {
+      "author": "@gematsu",
+      "post_url": "https://x.com/gematsu/status/2135096174122029290",
+      "posted_at": "2026-12-21",
+      "claim": "Saturday AM: Battle Manga will launch on PS5 in 2027.",
+      "quote": "Saturday AM: Battle Manga adds PS5 version, launches in 2027",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2135096174122029290.png"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "collected_at": "2026-12-21",
+  "niche": "crypto",
+  "predictions": [
+    {
+      "author": "@cryptorover",
+      "post_url": "https://x.com/cryptorover/status/2134899166551912503",
+      "posted_at": "2026-12-21",
+      "claim": "BNB Chain will launch its post-quantum transaction protection upgrade on mainnet by the end of January 2027.",
+      "quote": "BNB Chain activates new testnet upgrade to help protect transactions against quantum attacks. Mainnet launch targeted for January 2027.",
+      "deadline": "2027-01-31",
+      "screenshot": "screenshots/2134899166551912503.png"
+    },
+    {
+      "author": "@AshCrypto",
+      "post_url": "https://x.com/AshCrypto/status/2135029555740160059",
+      "posted_at": "2026-12-21",
+      "claim": "Coinbase will make 100% of the Bitcoin it custodies quantum-safe by January 19, 2027.",
+      "quote": "92% of Bitcoin on Coinbase is now quantum-safe, with 100% targeted by Jan 19, 2027.",
+      "deadline": "2027-01-19",
+      "screenshot": "screenshots/2135029555740160059.png"
+    }
+  ]
+}
