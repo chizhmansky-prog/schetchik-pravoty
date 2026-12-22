@@ -1,0 +1,24 @@
+{
+  "collected_at": "2026-12-22",
+  "niche": "crypto",
+  "predictions": [
+    {
+      "author": "@virtualbacon",
+      "post_url": "https://x.com/virtualbacon/status/2134990486121095504",
+      "posted_at": "2026-12-21",
+      "claim": "Bitcoin will reach a new all-time high before the end of 2027.",
+      "quote": "I don't think so. I think next year is when we get a new all-time high",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2134990486121095504.png"
+    },
+    {
+      "author": "@AshCrypto",
+      "post_url": "https://x.com/AshCrypto/status/2134912243901059462",
+      "posted_at": "2026-12-21",
+      "claim": "BNB Chain will launch quantum-safe transactions on mainnet by the end of January 2027.",
+      "quote": "BNB Chain just added quantum-safe transactions to its testnet, with mainnet launch NEXT MONTH.",
+      "deadline": "2027-01-31",
+      "screenshot": "screenshots/2134912243901059462.png"
+    }
+  ]
+}
