@@ -1,0 +1,15 @@
+{
+  "collected_at": "2026-12-22",
+  "niche": "releases",
+  "predictions": [
+    {
+      "author": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/2135210947665125883",
+      "posted_at": "2026-12-22",
+      "claim": "Starship payload capacity and Starlink satellite bandwidth increases will reach roughly 100 Tb of added Starlink capacity per flight in 2028.",
+      "quote": "Increases in both Starship payload capacity and Starlink satellite bandwidth will take this to ~100Tb/flight in 2028",
+      "deadline": "2028-12-31",
+      "screenshot": "screenshots/2135210947665125883.png"
+    }
+  ]
+}

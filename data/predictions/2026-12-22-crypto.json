@@ -1,0 +1,24 @@
+{
+  "collected_at": "2026-12-22",
+  "niche": "crypto",
+  "predictions": [
+    {
+      "author": "@virtualbacon",
+      "post_url": "https://x.com/virtualbacon/status/2135131638992416971",
+      "posted_at": "2026-12-21",
+      "claim": "Bitcoin will peak in the $165,000 to $170,000 range (above $125,000 and not above $220,000) by late 2028.",
+      "quote": "I have a neutral Bitcoin prediction, which is 170K by the end of this bull run... The midpoint is 165K to 170K. Probably not in 2027. Late 2028.",
+      "deadline": "2028-12-31",
+      "screenshot": "screenshots/2135131638992416971.png"
+    },
+    {
+      "author": "@King0ftheCharts",
+      "post_url": "https://x.com/King0ftheCharts/status/2134879263094620638",
+      "posted_at": "2026-12-21",
+      "claim": "Bitcoin will crash below $40,000 in January 2027.",
+      "quote": "Bitcoin will likely Rally 28% to 50%, to the $52k to the 61,400 range. Then it will crash in January below 40k",
+      "deadline": "2027-01-31",
+      "screenshot": "screenshots/2134879263094620638.png"
+    }
+  ]
+}
