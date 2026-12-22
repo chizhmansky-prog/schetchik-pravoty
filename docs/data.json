@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T12:38:48Z",
+ "generated_at": "2026-12-22T19:40:54Z",
  "min_resolved": 3,
  "niches": [
   "crypto",
@@ -9,14 +9,14 @@
   "tech"
  ],
  "stats": {
-  "predictions": 425,
+  "predictions": 430,
   "right": 80,
   "wrong": 69,
   "late": 12,
   "unclear": 31,
-  "pending": 233,
+  "pending": 238,
   "overdue": 0,
-  "authors": 146,
+  "authors": 148,
   "last_collected": "2026-12-22"
  },
  "leaderboard": [
@@ -891,12 +891,12 @@
    "niches": [
     "crypto"
    ],
-   "total": 5,
+   "total": 6,
    "right": 0,
    "wrong": 2,
    "late": 0,
    "unclear": 0,
-   "pending": 3,
+   "pending": 4,
    "resolved": 2,
    "accuracy": 0.0,
    "score": 0.0,
@@ -1335,6 +1335,22 @@
    "ranked": false
   },
   {
+   "author": "@aaronburnett",
+   "niches": [
+    "tech"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@adcock_brett",
    "niches": [
     "tech"
@@ -1355,12 +1371,12 @@
    "niches": [
     "crypto"
    ],
-   "total": 3,
+   "total": 4,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 3,
+   "pending": 4,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1594,6 +1610,22 @@
    "author": "@Erdayastronaut",
    "niches": [
     "tech"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@eurogamer",
+   "niches": [
+    "gaming"
    ],
    "total": 1,
    "right": 0,
@@ -2095,12 +2127,12 @@
     "releases",
     "tech"
    ],
-   "total": 2,
+   "total": 3,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 2,
+   "pending": 3,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2366,6 +2398,20 @@
  ],
  "predictions": [
   {
+   "id": "x:2135382387076800516",
+   "niche": "gaming",
+   "author": "@eurogamer",
+   "post_url": "https://x.com/eurogamer/status/2135382387076800516",
+   "posted_at": "2026-12-22",
+   "claim": "Xbox will release both Fable and Forza Horizon 6 on PlayStation 5 by the end of 2027.",
+   "quote": "Xbox is bringing two of its biggest releases to PlayStation 5 in 2027... Xbox's Fable, and Forza Horizon 6",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2135382387076800516.png",
+   "collected_at": "2026-12-22",
+   "status": "pending",
+   "verdict": null
+  },
+  {
    "id": "x:2135201411914735931",
    "niche": "gaming",
    "author": "@IGN",
@@ -2394,6 +2440,20 @@
    "verdict": null
   },
   {
+   "id": "x:2135398981803126985",
+   "niche": "releases",
+   "author": "@SawyerMerritt",
+   "post_url": "https://x.com/SawyerMerritt/status/2135398981803126985",
+   "posted_at": "2026-12-22",
+   "claim": "Tesla will begin delivering new U.S. orders of the Model Y L Launch Series by June 30, 2027.",
+   "quote": "Estimated delivery dates for new Model Y L Launch Series orders in the U.S. have changed to April-June 2027",
+   "deadline": "2027-06-30",
+   "screenshot": "screenshots/2135398981803126985.png",
+   "collected_at": "2026-12-22",
+   "status": "pending",
+   "verdict": null
+  },
+  {
    "id": "x:2135210947665125883",
    "niche": "releases",
    "author": "@elonmusk",
@@ -2403,6 +2463,34 @@
    "quote": "Increases in both Starship payload capacity and Starlink satellite bandwidth will take this to ~100Tb/flight in 2028",
    "deadline": "2028-12-31",
    "screenshot": "screenshots/2135210947665125883.png",
+   "collected_at": "2026-12-22",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2134990486121095504",
+   "niche": "crypto",
+   "author": "@virtualbacon",
+   "post_url": "https://x.com/virtualbacon/status/2134990486121095504",
+   "posted_at": "2026-12-21",
+   "claim": "Bitcoin will reach a new all-time high before the end of 2027.",
+   "quote": "I don't think so. I think next year is when we get a new all-time high",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2134990486121095504.png",
+   "collected_at": "2026-12-22",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2134912243901059462",
+   "niche": "crypto",
+   "author": "@AshCrypto",
+   "post_url": "https://x.com/AshCrypto/status/2134912243901059462",
+   "posted_at": "2026-12-21",
+   "claim": "BNB Chain will launch quantum-safe transactions on mainnet by the end of January 2027.",
+   "quote": "BNB Chain just added quantum-safe transactions to its testnet, with mainnet launch NEXT MONTH.",
+   "deadline": "2027-01-31",
+   "screenshot": "screenshots/2134912243901059462.png",
    "collected_at": "2026-12-22",
    "status": "pending",
    "verdict": null
@@ -2431,6 +2519,20 @@
    "quote": "Bitcoin will likely Rally 28% to 50%, to the $52k to the 61,400 range. Then it will crash in January below 40k",
    "deadline": "2027-01-31",
    "screenshot": "screenshots/2134879263094620638.png",
+   "collected_at": "2026-12-22",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2135090731039760599",
+   "niche": "tech",
+   "author": "@aaronburnett",
+   "post_url": "https://x.com/aaronburnett/status/2135090731039760599",
+   "posted_at": "2026-12-21",
+   "claim": "SpaceX will conduct around 40 Starship launches in 2027.",
+   "quote": "expecting anything over 30 launches in 2027 is considered optimistic hopium. And I ... believe ~40 is exceedingly reasonable if not conservative.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2135090731039760599.png",
    "collected_at": "2026-12-22",
    "status": "pending",
    "verdict": null
