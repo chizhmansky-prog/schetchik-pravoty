@@ -1,0 +1,24 @@
+{
+  "collected_at": "2026-12-23",
+  "niche": "gaming",
+  "predictions": [
+    {
+      "author": "@sonic_hedgehog",
+      "post_url": "https://x.com/sonic_hedgehog/status/2135544262041174060",
+      "posted_at": "2026-12-23",
+      "claim": "The EVANGELION Pack DLC for Sonic Racing: CrossWorlds will release on January 12, 2027.",
+      "quote": "The EVANGELION Pack hits the racetracks as the second paid Year Two DLC on January 12, 2027.",
+      "deadline": "2027-01-12",
+      "screenshot": "screenshots/2135544262041174060.png"
+    },
+    {
+      "author": "@TeamCherryGames",
+      "post_url": "https://x.com/TeamCherryGames/status/2135604829997457854",
+      "posted_at": "2026-12-23",
+      "claim": "Team Cherry will release the free Hollow Knight: Silksong expansion Steelslayer by the end of 2027.",
+      "quote": "Team Cherry holiday sign-off! Revealing Hollow Knight: Silksong - Steelslayer",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2135604829997457854.png"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "collected_at": "2026-12-23",
+  "niche": "tech",
+  "predictions": [
+    {
+      "author": "@nextbigfuture",
+      "post_url": "https://x.com/nextbigfuture/status/2135466557094711459",
+      "posted_at": "2026-12-22",
+      "claim": "SpaceX will build a version 4 Starship with over 200 tons of payload capacity by the end of 2027.",
+      "quote": "spaceX will make a new version 4 starship late in 2027 that will have over 200 tons of payload capacity.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2135466557094711459.png"
+    },
+    {
+      "author": "@VraserX",
+      "post_url": "https://x.com/VraserX/status/2135492072497184797",
+      "posted_at": "2026-12-22",
+      "claim": "OpenAI will achieve an automated AI researcher with GPT-7 before March 2028.",
+      "quote": "OpenAI's aiming for an automated AI researcher by March 2028. My bet is GPT-7 gets them there early",
+      "deadline": "2028-02-29",
+      "screenshot": "screenshots/2135492072497184797.png"
+    },
+    {
+      "author": "@NotATeslaApp",
+      "post_url": "https://x.com/NotATeslaApp/status/2135390296439697628",
+      "posted_at": "2026-12-22",
+      "claim": "Tesla will deliver the first personal Cybercab within 48 hours of December 22, 2026.",
+      "quote": "Tesla Expected to Deliver First Cybercab in Next 48 Hours",
+      "deadline": "2026-12-24",
+      "screenshot": "screenshots/2135390296439697628.png"
+    },
+    {
+      "author": "@NotATeslaApp",
+      "post_url": "https://x.com/NotATeslaApp/status/2135062088066416944",
+      "posted_at": "2026-12-21",
+      "claim": "Tesla will launch an EU-wide rollout of FSD (Assisted Driving) by the end of January 2027.",
+      "quote": "making Switzerland the first non-EU country to get the system ahead of January's EU-wide rollout.",
+      "deadline": "2027-01-31",
+      "screenshot": "screenshots/2135062088066416944.png"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "collected_at": "2026-12-23",
+  "niche": "crypto",
+  "predictions": [
+    {
+      "author": "@3orovik",
+      "post_url": "https://x.com/3orovik/status/2135549760098431055",
+      "posted_at": "2026-12-23",
+      "claim": "Bitcoin will reach $150,000 by the end of 2027.",
+      "quote": "I honestly could see $150,000 BTC next year $500,000 BTC by 2030!!",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2135549760098431055.png"
+    },
+    {
+      "author": "@3orovik",
+      "post_url": "https://x.com/3orovik/status/2135376392888226218",
+      "posted_at": "2026-12-22",
+      "claim": "Ethereum 3.0 (ETH 3.0) will launch by the end of 2027.",
+      "quote": "ETH 3.0 is coming in 2027",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2135376392888226218.png"
+    }
+  ]
+}
