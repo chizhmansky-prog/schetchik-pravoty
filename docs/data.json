@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T19:40:54Z",
+ "generated_at": "2026-12-23T09:40:38Z",
  "min_resolved": 3,
  "niches": [
   "crypto",
@@ -9,15 +9,15 @@
   "tech"
  ],
  "stats": {
-  "predictions": 430,
+  "predictions": 438,
   "right": 80,
   "wrong": 69,
   "late": 12,
   "unclear": 31,
-  "pending": 238,
+  "pending": 246,
   "overdue": 0,
-  "authors": 148,
-  "last_collected": "2026-12-22"
+  "authors": 150,
+  "last_collected": "2026-12-23"
  },
  "leaderboard": [
   {
@@ -587,12 +587,12 @@
    "niches": [
     "tech"
    ],
-   "total": 8,
+   "total": 9,
    "right": 1,
    "wrong": 0,
    "late": 0,
    "unclear": 1,
-   "pending": 6,
+   "pending": 7,
    "resolved": 1,
    "accuracy": 1.0,
    "score": 0.2065,
@@ -667,12 +667,12 @@
    "niches": [
     "tech"
    ],
-   "total": 6,
+   "total": 7,
    "right": 1,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 5,
+   "pending": 6,
    "resolved": 1,
    "accuracy": 1.0,
    "score": 0.2065,
@@ -1307,12 +1307,12 @@
    "niches": [
     "crypto"
    ],
-   "total": 6,
+   "total": 8,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 6,
+   "pending": 8,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1980,12 +1980,12 @@
    "niches": [
     "tech"
    ],
-   "total": 2,
+   "total": 4,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 2,
+   "pending": 4,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2203,6 +2203,22 @@
    "ranked": false
   },
   {
+   "author": "@sonic_hedgehog",
+   "niches": [
+    "gaming"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@Stealth40k",
    "niches": [
     "tech"
@@ -2222,6 +2238,22 @@
    "author": "@swyx",
    "niches": [
     "tech"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@TeamCherryGames",
+   "niches": [
+    "gaming"
    ],
    "total": 1,
    "right": 0,
@@ -2397,6 +2429,118 @@
   }
  ],
  "predictions": [
+  {
+   "id": "x:2135549760098431055",
+   "niche": "crypto",
+   "author": "@3orovik",
+   "post_url": "https://x.com/3orovik/status/2135549760098431055",
+   "posted_at": "2026-12-23",
+   "claim": "Bitcoin will reach $150,000 by the end of 2027.",
+   "quote": "I honestly could see $150,000 BTC next year $500,000 BTC by 2030!!",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2135549760098431055.png",
+   "collected_at": "2026-12-23",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2135544262041174060",
+   "niche": "gaming",
+   "author": "@sonic_hedgehog",
+   "post_url": "https://x.com/sonic_hedgehog/status/2135544262041174060",
+   "posted_at": "2026-12-23",
+   "claim": "The EVANGELION Pack DLC for Sonic Racing: CrossWorlds will release on January 12, 2027.",
+   "quote": "The EVANGELION Pack hits the racetracks as the second paid Year Two DLC on January 12, 2027.",
+   "deadline": "2027-01-12",
+   "screenshot": "screenshots/2135544262041174060.png",
+   "collected_at": "2026-12-23",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2135604829997457854",
+   "niche": "gaming",
+   "author": "@TeamCherryGames",
+   "post_url": "https://x.com/TeamCherryGames/status/2135604829997457854",
+   "posted_at": "2026-12-23",
+   "claim": "Team Cherry will release the free Hollow Knight: Silksong expansion Steelslayer by the end of 2027.",
+   "quote": "Team Cherry holiday sign-off! Revealing Hollow Knight: Silksong - Steelslayer",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2135604829997457854.png",
+   "collected_at": "2026-12-23",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2135376392888226218",
+   "niche": "crypto",
+   "author": "@3orovik",
+   "post_url": "https://x.com/3orovik/status/2135376392888226218",
+   "posted_at": "2026-12-22",
+   "claim": "Ethereum 3.0 (ETH 3.0) will launch by the end of 2027.",
+   "quote": "ETH 3.0 is coming in 2027",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2135376392888226218.png",
+   "collected_at": "2026-12-23",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2135466557094711459",
+   "niche": "tech",
+   "author": "@nextbigfuture",
+   "post_url": "https://x.com/nextbigfuture/status/2135466557094711459",
+   "posted_at": "2026-12-22",
+   "claim": "SpaceX will build a version 4 Starship with over 200 tons of payload capacity by the end of 2027.",
+   "quote": "spaceX will make a new version 4 starship late in 2027 that will have over 200 tons of payload capacity.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2135466557094711459.png",
+   "collected_at": "2026-12-23",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2135492072497184797",
+   "niche": "tech",
+   "author": "@VraserX",
+   "post_url": "https://x.com/VraserX/status/2135492072497184797",
+   "posted_at": "2026-12-22",
+   "claim": "OpenAI will achieve an automated AI researcher with GPT-7 before March 2028.",
+   "quote": "OpenAI's aiming for an automated AI researcher by March 2028. My bet is GPT-7 gets them there early",
+   "deadline": "2028-02-29",
+   "screenshot": "screenshots/2135492072497184797.png",
+   "collected_at": "2026-12-23",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2135390296439697628",
+   "niche": "tech",
+   "author": "@NotATeslaApp",
+   "post_url": "https://x.com/NotATeslaApp/status/2135390296439697628",
+   "posted_at": "2026-12-22",
+   "claim": "Tesla will deliver the first personal Cybercab within 48 hours of December 22, 2026.",
+   "quote": "Tesla Expected to Deliver First Cybercab in Next 48 Hours",
+   "deadline": "2026-12-24",
+   "screenshot": "screenshots/2135390296439697628.png",
+   "collected_at": "2026-12-23",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2135062088066416944",
+   "niche": "tech",
+   "author": "@NotATeslaApp",
+   "post_url": "https://x.com/NotATeslaApp/status/2135062088066416944",
+   "posted_at": "2026-12-21",
+   "claim": "Tesla will launch an EU-wide rollout of FSD (Assisted Driving) by the end of January 2027.",
+   "quote": "making Switzerland the first non-EU country to get the system ahead of January's EU-wide rollout.",
+   "deadline": "2027-01-31",
+   "screenshot": "screenshots/2135062088066416944.png",
+   "collected_at": "2026-12-23",
+   "status": "pending",
+   "verdict": null
+  },
   {
    "id": "x:2135382387076800516",
    "niche": "gaming",
