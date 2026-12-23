@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T12:15:22Z",
+ "generated_at": "2026-12-23T19:37:56Z",
  "min_resolved": 3,
  "niches": [
   "crypto",
@@ -9,14 +9,14 @@
   "tech"
  ],
  "stats": {
-  "predictions": 438,
+  "predictions": 445,
   "right": 80,
   "wrong": 69,
   "late": 12,
   "unclear": 31,
-  "pending": 246,
+  "pending": 253,
   "overdue": 0,
-  "authors": 150,
+  "authors": 151,
   "last_collected": "2026-12-23"
  },
  "leaderboard": [
@@ -122,12 +122,12 @@
    "niches": [
     "tech"
    ],
-   "total": 12,
+   "total": 13,
    "right": 3,
    "wrong": 2,
    "late": 0,
    "unclear": 0,
-   "pending": 7,
+   "pending": 8,
    "resolved": 5,
    "accuracy": 0.6,
    "score": 0.2307,
@@ -747,12 +747,12 @@
    "niches": [
     "tech"
    ],
-   "total": 5,
+   "total": 6,
    "right": 1,
    "wrong": 1,
    "late": 0,
    "unclear": 1,
-   "pending": 2,
+   "pending": 3,
    "resolved": 2,
    "accuracy": 0.5,
    "score": 0.0945,
@@ -795,12 +795,12 @@
    "niches": [
     "tech"
    ],
-   "total": 6,
+   "total": 7,
    "right": 1,
    "wrong": 1,
    "late": 0,
    "unclear": 0,
-   "pending": 4,
+   "pending": 5,
    "resolved": 2,
    "accuracy": 0.5,
    "score": 0.0945,
@@ -1307,12 +1307,12 @@
    "niches": [
     "crypto"
    ],
-   "total": 8,
+   "total": 9,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 8,
+   "pending": 9,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1473,6 +1473,22 @@
    "late": 0,
    "unclear": 0,
    "pending": 2,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@charliebilello",
+   "niches": [
+    "markets"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1691,12 +1707,12 @@
    "niches": [
     "gaming"
    ],
-   "total": 1,
+   "total": 2,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 1,
+   "pending": 2,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1948,12 +1964,12 @@
     "gaming",
     "releases"
    ],
-   "total": 5,
+   "total": 6,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 5,
+   "pending": 6,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2472,6 +2488,62 @@
    "verdict": null
   },
   {
+   "id": "x:2135743998417379615",
+   "niche": "markets",
+   "author": "@charliebilello",
+   "post_url": "https://x.com/charliebilello/status/2135743998417379615",
+   "posted_at": "2026-12-23",
+   "claim": "The Federal Reserve will raise the Federal Funds Rate by 25 bps to 4.25%–4.50% in January 2027.",
+   "quote": "Another 25 bps rate hike is likely coming in January, moving the Fed Funds Rate up to 4.25-4.50%.",
+   "deadline": "2027-01-31",
+   "screenshot": "screenshots/2135743998417379615.png",
+   "collected_at": "2026-12-23",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2135801913690271838",
+   "niche": "tech",
+   "author": "@markgurman",
+   "post_url": "https://x.com/markgurman/status/2135801913690271838",
+   "posted_at": "2026-12-23",
+   "claim": "Apple will launch the iPhone 20, iPhone Duo 2, smart glasses, AirPods with cameras, and a tabletop robot in 2027.",
+   "quote": "Apple's packed 2027, including the iPhone 20, iPhone Duo 2, new entry iPhones and Macs, glasses, AirPods with cameras, tabletop robot",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2135801913690271838.png",
+   "collected_at": "2026-12-23",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2135714176236707848",
+   "niche": "tech",
+   "author": "@zephyr_z9",
+   "post_url": "https://x.com/zephyr_z9/status/2135714176236707848",
+   "posted_at": "2026-12-23",
+   "claim": "Some Chinese wafer fab equipment (WFE) subcomponent suppliers will grow revenue by 300% to 500% in 2027.",
+   "quote": "Chinese WFE subcomponent suppliers will experience very explosive revenue growth next year Some will literally grow revenue by 300%-500% next year",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2135714176236707848.png",
+   "collected_at": "2026-12-23",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2135415055827284403",
+   "niche": "crypto",
+   "author": "@3orovik",
+   "post_url": "https://x.com/3orovik/status/2135415055827284403",
+   "posted_at": "2026-12-22",
+   "claim": "Ethereum will reach $10,000 per ETH by the end of 2029 if ETH 3.0 launches in 2027.",
+   "quote": "My prediction if ETH 3.0 comes in 2027 $10,000 per ETH in 2029",
+   "deadline": "2029-12-31",
+   "screenshot": "screenshots/2135415055827284403.png",
+   "collected_at": "2026-12-23",
+   "status": "pending",
+   "verdict": null
+  },
+  {
    "id": "x:2135376392888226218",
    "niche": "crypto",
    "author": "@3orovik",
@@ -2481,6 +2553,34 @@
    "quote": "ETH 3.0 is coming in 2027",
    "deadline": "2027-12-31",
    "screenshot": "screenshots/2135376392888226218.png",
+   "collected_at": "2026-12-23",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2135377437403807814",
+   "niche": "gaming",
+   "author": "@NintendoAmerica",
+   "post_url": "https://x.com/NintendoAmerica/status/2135377437403807814",
+   "posted_at": "2026-12-22",
+   "claim": "The Legend of Zelda movie will release in theaters on April 30, 2027.",
+   "quote": "Check out the official trailer for The Legend of Zelda movie, in theatres April 30.",
+   "deadline": "2027-04-30",
+   "screenshot": "screenshots/2135377437403807814.png",
+   "collected_at": "2026-12-23",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2135354953942380922",
+   "niche": "tech",
+   "author": "@haider1",
+   "post_url": "https://x.com/haider1/status/2135354953942380922",
+   "posted_at": "2026-12-22",
+   "claim": "Full recursive self-improvement (RSI) in AI with humans out of the loop will be achieved by the end of 2027.",
+   "quote": "2027 is looking increasingly likely to be the year of full RSI, with humans out of the loop",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2135354953942380922.png",
    "collected_at": "2026-12-23",
    "status": "pending",
    "verdict": null
@@ -2523,6 +2623,20 @@
    "quote": "Tesla Expected to Deliver First Cybercab in Next 48 Hours",
    "deadline": "2026-12-24",
    "screenshot": "screenshots/2135390296439697628.png",
+   "collected_at": "2026-12-23",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2135151201478140142",
+   "niche": "gaming",
+   "author": "@Genki_JPN",
+   "post_url": "https://x.com/Genki_JPN/status/2135151201478140142",
+   "posted_at": "2026-12-21",
+   "claim": "Nintendo's Metroid Ravenous will release on January 28, 2027.",
+   "quote": "Nintendo posted a Metroid Ravenous teaser trailer! Coming January 28",
+   "deadline": "2027-01-28",
+   "screenshot": "screenshots/2135151201478140142.png",
    "collected_at": "2026-12-23",
    "status": "pending",
    "verdict": null
