@@ -1,0 +1,33 @@
+{
+  "collected_at": "2026-12-23",
+  "niche": "tech",
+  "predictions": [
+    {
+      "author": "@markgurman",
+      "post_url": "https://x.com/markgurman/status/2135801913690271838",
+      "posted_at": "2026-12-23",
+      "claim": "Apple will launch the iPhone 20, iPhone Duo 2, smart glasses, AirPods with cameras, and a tabletop robot in 2027.",
+      "quote": "Apple's packed 2027, including the iPhone 20, iPhone Duo 2, new entry iPhones and Macs, glasses, AirPods with cameras, tabletop robot",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2135801913690271838.png"
+    },
+    {
+      "author": "@zephyr_z9",
+      "post_url": "https://x.com/zephyr_z9/status/2135714176236707848",
+      "posted_at": "2026-12-23",
+      "claim": "Some Chinese wafer fab equipment (WFE) subcomponent suppliers will grow revenue by 300% to 500% in 2027.",
+      "quote": "Chinese WFE subcomponent suppliers will experience very explosive revenue growth next year Some will literally grow revenue by 300%-500% next year",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2135714176236707848.png"
+    },
+    {
+      "author": "@haider1",
+      "post_url": "https://x.com/haider1/status/2135354953942380922",
+      "posted_at": "2026-12-22",
+      "claim": "Full recursive self-improvement (RSI) in AI with humans out of the loop will be achieved by the end of 2027.",
+      "quote": "2027 is looking increasingly likely to be the year of full RSI, with humans out of the loop",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2135354953942380922.png"
+    }
+  ]
+}
