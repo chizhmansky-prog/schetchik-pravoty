@@ -1,0 +1,24 @@
+{
+  "collected_at": "2026-12-24",
+  "niche": "crypto",
+  "predictions": [
+    {
+      "author": "@3orovik",
+      "post_url": "https://x.com/3orovik/status/2135893343393759272",
+      "posted_at": "2026-12-24",
+      "claim": "Solana (SOL) will reach $500 within three years of December 24, 2026.",
+      "quote": "I predict we will see $500 SOL in 2-3 years",
+      "deadline": "2029-12-24",
+      "screenshot": "screenshots/2135893343393759272.png"
+    },
+    {
+      "author": "@cryptorover",
+      "post_url": "https://x.com/cryptorover/status/2135772206093234513",
+      "posted_at": "2026-12-23",
+      "claim": "Ripple's quantum-resistant XRP Ledger upgrade will be ready for a validator vote by March 31, 2027.",
+      "quote": "Ripple aims to make $XRP quantum-resistant by 2027... The upgrade is expected to be ready for a validator vote by the end of March.",
+      "deadline": "2027-03-31",
+      "screenshot": "screenshots/2135772206093234513.png"
+    }
+  ]
+}

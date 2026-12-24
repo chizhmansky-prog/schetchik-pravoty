@@ -1,0 +1,24 @@
+{
+  "collected_at": "2026-12-24",
+  "niche": "markets",
+  "predictions": [
+    {
+      "author": "@SawyerMerritt",
+      "post_url": "https://x.com/SawyerMerritt/status/2135943611309240743",
+      "posted_at": "2026-12-24",
+      "claim": "Construction of Tesla's $10 billion solar factory in Texas will finish in 2028.",
+      "quote": "Construction is expected to finish in 2028, with commercial operations starting in early 2029.",
+      "deadline": "2028-12-31",
+      "screenshot": "screenshots/2135943611309240743.png"
+    },
+    {
+      "author": "@DeItaone",
+      "post_url": "https://x.com/DeItaone/status/2135686379287830668",
+      "posted_at": "2026-12-23",
+      "claim": "SpaceX will purchase approximately $250 billion in Nvidia chips in 2027.",
+      "quote": "SpaceX is reportedly on track to purchase approximately $250 billion in Nvidia chips next year",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2135686379287830668.png"
+    }
+  ]
+}

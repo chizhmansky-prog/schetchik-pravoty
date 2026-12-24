@@ -1,0 +1,24 @@
+{
+  "collected_at": "2026-12-24",
+  "niche": "gaming",
+  "predictions": [
+    {
+      "author": "@geoffkeighley",
+      "post_url": "https://x.com/geoffkeighley/status/2135631806322106526",
+      "posted_at": "2026-12-23",
+      "claim": "The free Hollow Knight: Silksong expansion 'Steelslayer' will release in 2027.",
+      "quote": "Another new Hollow Knight Silksong expansion, Steelslayer, will arrive in 2027. It will be free for players.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2135631806322106526.png"
+    },
+    {
+      "author": "@Wario64",
+      "post_url": "https://x.com/Wario64/status/2135544702111990218",
+      "posted_at": "2026-12-23",
+      "claim": "The Evangelion crossover for Sonic Racing: CrossWorlds will release on January 12, 2027.",
+      "quote": "EVANGELION Crossover Trailer | Sonic Racing: CrossWorlds (releasing Jan 12, 2027)",
+      "deadline": "2027-01-12",
+      "screenshot": "screenshots/2135544702111990218.png"
+    }
+  ]
+}

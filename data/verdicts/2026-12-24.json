@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-24",
+  "verdicts": [
+    {
+      "post_url": "https://x.com/NotATeslaApp/status/2135091174906155257",
+      "verdict": "right",
+      "evidence_url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "note": "Tesla delivered its first Cybercab to private customer Matt Holm in Austin, Texas on December 23, 2026, within 48 hours of December 21."
+    },
+    {
+      "post_url": "https://x.com/zerohedge/status/2135237059845693713",
+      "verdict": "right",
+      "evidence_url": "https://stockanalysis.com/news/pjm-capacity-auction-shortfall-2029-2030/",
+      "note": "PJM Interconnection released its 2029/2030 capacity auction results on December 22, 2026, showing an uncapped total of $32.4 billion—100% higher than the $16.2 billion cleared under the $337.83/MW-day cap ($594.48/MW-day uncapped in most of the region)."
+    }
+  ]
+}

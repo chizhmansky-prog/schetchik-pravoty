@@ -1,0 +1,15 @@
+{
+  "collected_at": "2026-12-24",
+  "niche": "releases",
+  "predictions": [
+    {
+      "author": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/2136002606157955165",
+      "posted_at": "2026-12-24",
+      "claim": "Tesla's solar manufacturing will begin volume production within 12 months of December 24, 2026.",
+      "quote": "I’d be disappointed if solar didn’t begin volume production within 12 months",
+      "deadline": "2027-12-24",
+      "screenshot": "screenshots/2136002606157955165.png"
+    }
+  ]
+}

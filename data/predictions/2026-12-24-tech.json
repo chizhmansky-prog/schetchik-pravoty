@@ -1,0 +1,33 @@
+{
+  "collected_at": "2026-12-24",
+  "niche": "tech",
+  "predictions": [
+    {
+      "author": "@NotATeslaApp",
+      "post_url": "https://x.com/NotATeslaApp/status/2135927022434312516",
+      "posted_at": "2026-12-24",
+      "claim": "Tesla's Outlet Adapter for Vehicle-to-Load in Europe will arrive in January 2027.",
+      "quote": "with Tesla’s Outlet Adapter arriving next month.",
+      "deadline": "2027-01-31",
+      "screenshot": "screenshots/2135927022434312516.png"
+    },
+    {
+      "author": "@nextbigfuture",
+      "post_url": "https://x.com/nextbigfuture/status/2135896533711433816",
+      "posted_at": "2026-12-24",
+      "claim": "Tesla's Robotaxi service will launch in Germany in 2027.",
+      "quote": "Tesla Robotaxi coming to Germany in 2027",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2135896533711433816.png"
+    },
+    {
+      "author": "@wccftech",
+      "post_url": "https://x.com/wccftech/status/2135689372813127868",
+      "posted_at": "2026-12-23",
+      "claim": "Gigabyte will debut an AMD next-gen Ryzen AI-powered AORUS Master laptop at CES 2027.",
+      "quote": "GIGABYTE teases AMD \"next-gen\" Ryzen AI processor-powered AORUS Master laptop ahead of CES 2027 debut.",
+      "deadline": "2027-01-31",
+      "screenshot": "screenshots/2135689372813127868.png"
+    }
+  ]
+}
