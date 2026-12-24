@@ -1,0 +1,33 @@
+{
+  "collected_at": "2026-12-24",
+  "niche": "tech",
+  "predictions": [
+    {
+      "author": "@MacRumors",
+      "post_url": "https://x.com/MacRumors/status/2136114663138132090",
+      "posted_at": "2026-12-24",
+      "claim": "Walmart will complete its Apple Pay rollout across stores by early 2027.",
+      "quote": "Walmart to Complete Apple Pay Rollout by Early 2027",
+      "deadline": "2027-03-31",
+      "screenshot": "screenshots/2136114663138132090.png"
+    },
+    {
+      "author": "@SemiAnalysis_",
+      "post_url": "https://x.com/SemiAnalysis_/status/2136129816239779927",
+      "posted_at": "2026-12-24",
+      "claim": "Comfort Systems will reach approximately 6 million square feet of factory space by the end of 2027.",
+      "quote": "Comfort Systems will reach ~6M sq ft by the end of 2027",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2136129816239779927.png"
+    },
+    {
+      "author": "@zephyr_z9",
+      "post_url": "https://x.com/zephyr_z9/status/2135879098769760620",
+      "posted_at": "2026-12-23",
+      "claim": "Chinese domestic semiconductor equipment makers will ship at least 20 local DUV lithography tools in 2027 regardless of export restrictions.",
+      "quote": "they will ship at least 20 tools next year, regardless of restrictions",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2135879098769760620.png"
+    }
+  ]
+}

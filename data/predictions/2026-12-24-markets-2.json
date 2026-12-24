@@ -1,0 +1,24 @@
+{
+  "collected_at": "2026-12-24",
+  "niche": "markets",
+  "predictions": [
+    {
+      "author": "@unusual_whales",
+      "post_url": "https://x.com/unusual_whales/status/2136083720956424648",
+      "posted_at": "2026-12-24",
+      "claim": "Gold will reach $5,000 per ounce and silver will reach $90 per ounce by the end of 2027 (UBS forecast).",
+      "quote": "UBS sees gold at $5,000 an ounce and silver at $90 by the end of 2027.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2136083720956424648.png"
+    },
+    {
+      "author": "@unusual_whales",
+      "post_url": "https://x.com/unusual_whales/status/2136078687787487430",
+      "posted_at": "2026-12-24",
+      "claim": "US real GDP growth for 2027 will be 2.0% (Goldman Sachs forecast).",
+      "quote": "Goldman Sachs has cut its 2027 US GDP growth forecast to 2.0%, from 2.3%.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2136078687787487430.png"
+    }
+  ]
+}
