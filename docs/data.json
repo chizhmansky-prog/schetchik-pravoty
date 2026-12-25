@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T19:35:45Z",
+ "generated_at": "2026-12-25T09:36:35Z",
  "min_resolved": 3,
  "niches": [
   "crypto",
@@ -9,15 +9,15 @@
   "tech"
  ],
  "stats": {
-  "predictions": 461,
-  "right": 82,
+  "predictions": 475,
+  "right": 83,
   "wrong": 69,
   "late": 12,
   "unclear": 31,
-  "pending": 267,
+  "pending": 280,
   "overdue": 0,
-  "authors": 153,
-  "last_collected": "2026-12-24"
+  "authors": 154,
+  "last_collected": "2026-12-25"
  },
  "leaderboard": [
   {
@@ -219,12 +219,12 @@
     "releases",
     "tech"
    ],
-   "total": 19,
+   "total": 21,
    "right": 2,
    "wrong": 5,
    "late": 1,
    "unclear": 2,
-   "pending": 9,
+   "pending": 11,
    "resolved": 8,
    "accuracy": 0.25,
    "score": 0.0715,
@@ -343,6 +343,22 @@
    "ranked": false
   },
   {
+   "author": "@NotATeslaApp",
+   "niches": [
+    "tech"
+   ],
+   "total": 5,
+   "right": 2,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 3,
+   "resolved": 2,
+   "accuracy": 1.0,
+   "score": 0.3424,
+   "ranked": false
+  },
+  {
    "author": "@OpenAI",
    "niches": [
     "releases"
@@ -363,12 +379,12 @@
    "niches": [
     "tech"
    ],
-   "total": 8,
+   "total": 9,
    "right": 2,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 6,
+   "pending": 7,
    "resolved": 2,
    "accuracy": 1.0,
    "score": 0.3424,
@@ -443,12 +459,12 @@
    "niches": [
     "crypto"
    ],
-   "total": 1,
+   "total": 2,
    "right": 1,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 0,
+   "pending": 1,
    "resolved": 1,
    "accuracy": 1.0,
    "score": 0.2065,
@@ -593,22 +609,6 @@
    "late": 0,
    "unclear": 1,
    "pending": 8,
-   "resolved": 1,
-   "accuracy": 1.0,
-   "score": 0.2065,
-   "ranked": false
-  },
-  {
-   "author": "@NotATeslaApp",
-   "niches": [
-    "tech"
-   ],
-   "total": 5,
-   "right": 1,
-   "wrong": 0,
-   "late": 0,
-   "unclear": 0,
-   "pending": 4,
    "resolved": 1,
    "accuracy": 1.0,
    "score": 0.2065,
@@ -779,12 +779,12 @@
    "niches": [
     "tech"
    ],
-   "total": 6,
+   "total": 8,
    "right": 1,
    "wrong": 1,
    "late": 0,
    "unclear": 1,
-   "pending": 3,
+   "pending": 5,
    "resolved": 2,
    "accuracy": 0.5,
    "score": 0.0945,
@@ -1003,12 +1003,12 @@
    "niches": [
     "crypto"
    ],
-   "total": 3,
+   "total": 4,
    "right": 0,
    "wrong": 1,
    "late": 0,
    "unclear": 0,
-   "pending": 2,
+   "pending": 3,
    "resolved": 1,
    "accuracy": 0.0,
    "score": 0.0,
@@ -1563,12 +1563,12 @@
    "niches": [
     "crypto"
    ],
-   "total": 4,
+   "total": 5,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 4,
+   "pending": 5,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1739,12 +1739,12 @@
    "niches": [
     "gaming"
    ],
-   "total": 1,
+   "total": 3,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 1,
+   "pending": 3,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1755,12 +1755,12 @@
    "niches": [
     "gaming"
    ],
-   "total": 2,
+   "total": 4,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 2,
+   "pending": 4,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1851,12 +1851,12 @@
    "niches": [
     "gaming"
    ],
-   "total": 4,
+   "total": 5,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 4,
+   "pending": 5,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1994,6 +1994,22 @@
    "author": "@nicdunz",
    "niches": [
     "tech"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@NinEverything",
+   "niches": [
+    "gaming"
    ],
    "total": 1,
    "right": 0,
@@ -2479,6 +2495,202 @@
  ],
  "predictions": [
   {
+   "id": "x:2136390240554357225",
+   "niche": "crypto",
+   "author": "@cryptorover",
+   "post_url": "https://x.com/cryptorover/status/2136390240554357225",
+   "posted_at": "2026-12-25",
+   "claim": "Bitcoin will trade back above $100,000 by Christmas 2027.",
+   "quote": "I think Bitcoin will be back above $100,000 by next Christmas.",
+   "deadline": "2027-12-25",
+   "screenshot": "screenshots/2136390240554357225.png",
+   "collected_at": "2026-12-25",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2136255278312239176",
+   "niche": "gaming",
+   "author": "@Genki_JPN",
+   "post_url": "https://x.com/Genki_JPN/status/2136255278312239176",
+   "posted_at": "2026-12-25",
+   "claim": "Pearl Abyss will release a Nintendo Switch 2 version of Crimson Desert in the first half of 2027.",
+   "quote": "Pearl Abyss say a Switch 2 version of Crimson Desert is planned for the first half of 2027!",
+   "deadline": "2027-06-30",
+   "screenshot": "screenshots/2136255278312239176.png",
+   "collected_at": "2026-12-25",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2136393083118047703",
+   "niche": "gaming",
+   "author": "@Genki_JPN",
+   "post_url": "https://x.com/Genki_JPN/status/2136393083118047703",
+   "posted_at": "2026-12-25",
+   "claim": "Kingdom Hearts 4 will complete development and be released in 2027.",
+   "quote": "Finally it will be the year in which Kingdom Hearts 4 development will be completed and the game will be released.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2136393083118047703.png",
+   "collected_at": "2026-12-25",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2136330436267622853",
+   "niche": "tech",
+   "author": "@elonmusk",
+   "post_url": "https://x.com/elonmusk/status/2136330436267622853",
+   "posted_at": "2026-12-25",
+   "claim": "Digital superintelligence will exceed almost all (or all) humans at everything in 2027.",
+   "quote": "Digital super intelligence will exceed almost all (maybe all) humans at everything in 2027",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2136330436267622853.png",
+   "collected_at": "2026-12-25",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2136299644913365228",
+   "niche": "tech",
+   "author": "@haider1",
+   "post_url": "https://x.com/haider1/status/2136299644913365228",
+   "posted_at": "2026-12-25",
+   "claim": "By the end of 2027, almost all commercials, anime, video games, cartoons, and short-form content will be largely AI-generated.",
+   "quote": "PREDICTION: by the end of 2027, almost all commercials, anime, video games, cartoons and short-form content will probably be largely AI-generated",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2136299644913365228.png",
+   "collected_at": "2026-12-25",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2136100206542508052",
+   "niche": "crypto",
+   "author": "@APompliano",
+   "post_url": "https://x.com/APompliano/status/2136100206542508052",
+   "posted_at": "2026-12-24",
+   "claim": "The @cfosilvia mobile app will launch during the first week of January 2027.",
+   "quote": "The @cfosilvia mobile app will launch the first week in January.",
+   "deadline": "2027-01-07",
+   "screenshot": "screenshots/2136100206542508052.png",
+   "collected_at": "2026-12-25",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2136222634945790377",
+   "niche": "releases",
+   "author": "@elonmusk",
+   "post_url": "https://x.com/elonmusk/status/2136222634945790377",
+   "posted_at": "2026-12-24",
+   "claim": "xAI will release at least a beta version of the 1.8T looped Grok 4.8 model shortly after Christmas (and complete training of the 3.6T looped model in about 20 days).",
+   "quote": "Will release at least a beta version of it shortly after Christmas. The 3.6T looped model has started training... About 20 days to completion.",
+   "deadline": "2027-01-15",
+   "screenshot": "screenshots/2136222634945790377.png",
+   "collected_at": "2026-12-25",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2136129812271894799",
+   "niche": "tech",
+   "author": "@SemiAnalysis_",
+   "post_url": "https://x.com/SemiAnalysis_/status/2136129812271894799",
+   "posted_at": "2026-12-24",
+   "claim": "Roughly 52% of new datacenter capacity added in 2027 will use some form of modular design.",
+   "quote": "We estimate that ~52% of the datacenter capacity added in 2027 will use some flavor of modular, up from ~25% in 2025.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2136129812271894799.png",
+   "collected_at": "2026-12-25",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2136089509158936916",
+   "niche": "tech",
+   "author": "@haider1",
+   "post_url": "https://x.com/haider1/status/2136089509158936916",
+   "posted_at": "2026-12-24",
+   "claim": "OpenAI will release gpt-ada (Astra 6.4 or 6.5) by the end of January 2027.",
+   "quote": "gpt-ada is probably astra 6.4 or more likely 6.5... i'd expect a late january release if openai sticks to its usual schedule",
+   "deadline": "2027-01-31",
+   "screenshot": "screenshots/2136089509158936916.png",
+   "collected_at": "2026-12-25",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2135861482416169327",
+   "niche": "crypto",
+   "author": "@CryptoHayes",
+   "post_url": "https://x.com/CryptoHayes/status/2135861482416169327",
+   "posted_at": "2026-12-23",
+   "claim": "Upgrades to reduce high fees on the FLOP network will roll out the week after December 23, 2026.",
+   "quote": "We have identified the root causes and will be rolling out upgrades next week.",
+   "deadline": "2027-01-03",
+   "screenshot": "screenshots/2135861482416169327.png",
+   "collected_at": "2026-12-25",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2135709774696067570",
+   "niche": "gaming",
+   "author": "@InsiderGamingIG",
+   "post_url": "https://x.com/InsiderGamingIG/status/2135709774696067570",
+   "posted_at": "2026-12-23",
+   "claim": "The Hollow Knight: Silksong 'Steelslayer' free DLC will release in 2027.",
+   "quote": "Hollow Knight: Silksong ‘Steelslayer’ DLC Releases in 2027",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2135709774696067570.png",
+   "collected_at": "2026-12-25",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2135748242264510682",
+   "niche": "gaming",
+   "author": "@gematsu",
+   "post_url": "https://x.com/gematsu/status/2135748242264510682",
+   "posted_at": "2026-12-23",
+   "claim": "Serial World will release in 2027 following its delay.",
+   "quote": "Serial World delayed to 2027",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2135748242264510682.png",
+   "collected_at": "2026-12-25",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2135682756558594165",
+   "niche": "gaming",
+   "author": "@NinEverything",
+   "post_url": "https://x.com/NinEverything/status/2135682756558594165",
+   "posted_at": "2026-12-23",
+   "claim": "Inazuma Eleven Re will release in 2027 following its delay.",
+   "quote": "Inazuma Eleven Re delayed to 2027",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2135682756558594165.png",
+   "collected_at": "2026-12-25",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2135745625102991843",
+   "niche": "gaming",
+   "author": "@gematsu",
+   "post_url": "https://x.com/gematsu/status/2135745625102991843",
+   "posted_at": "2026-12-23",
+   "claim": "HARUKA: Beyond the Stars will release in 2027 following its delay.",
+   "quote": "HARUKA: Beyond the Stars delayed to 2027, crowdfunding campaign announced",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2135745625102991843.png",
+   "collected_at": "2026-12-25",
+   "status": "pending",
+   "verdict": null
+  },
+  {
    "id": "x:2136089301578616898",
    "niche": "crypto",
    "author": "@virtualbacon",
@@ -2881,8 +3093,13 @@
    "deadline": "2026-12-24",
    "screenshot": "screenshots/2135390296439697628.png",
    "collected_at": "2026-12-23",
-   "status": "pending",
-   "verdict": null
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2026-12-25",
+    "evidence_url": "https://www.notateslaapp.com/news/5245/tesla-makes-history-with-first-personal-cybercab-delivery",
+    "note": "Tesla delivered the first privately owned Cybercab autonomously from the factory to Austin customer Matt Holm on December 23, 2026, within the 48-hour window."
+   }
   },
   {
    "id": "x:2135151201478140142",
