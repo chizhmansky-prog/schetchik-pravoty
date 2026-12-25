@@ -1,0 +1,33 @@
+{
+  "collected_at": "2026-12-25",
+  "niche": "gaming",
+  "predictions": [
+    {
+      "author": "@Genki_JPN",
+      "post_url": "https://x.com/Genki_JPN/status/2136543137841705376",
+      "posted_at": "2026-12-25",
+      "claim": "Capcom will release Resident Evil Veronica in 2027.",
+      "quote": "Resident Evil Veronica Producer Yoshiaki Hirabayashi says they are working hard to deliver Resident Evil Veronica in 2027!",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2136543137841705376.png"
+    },
+    {
+      "author": "@Stealth40k",
+      "post_url": "https://x.com/Stealth40k/status/2136418899910394283",
+      "posted_at": "2026-12-25",
+      "claim": "A new trailer and release date for Pokemon Winds & Waves will be announced on Pokemon Day (February 27, 2027).",
+      "quote": "We're almost guaranteed to get a new trailer + release date on Pokemon Day.",
+      "deadline": "2027-02-27",
+      "screenshot": "screenshots/2136418899910394283.png"
+    },
+    {
+      "author": "@Stealth40k",
+      "post_url": "https://x.com/Stealth40k/status/2136458601308766665",
+      "posted_at": "2026-12-25",
+      "claim": "Nihon Falcom will announce the next Ys game in 2027 as part of the series' 40th anniversary.",
+      "quote": "Next Ys game is in development. Would like to announce it next year as part of the 40th anniversary.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2136458601308766665.png"
+    }
+  ]
+}
