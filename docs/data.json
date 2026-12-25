@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T12:09:20Z",
+ "generated_at": "2026-12-25T19:43:22Z",
  "min_resolved": 3,
  "niches": [
   "crypto",
@@ -9,12 +9,12 @@
   "tech"
  ],
  "stats": {
-  "predictions": 475,
+  "predictions": 480,
   "right": 83,
   "wrong": 69,
   "late": 12,
   "unclear": 31,
-  "pending": 280,
+  "pending": 285,
   "overdue": 0,
   "authors": 154,
   "last_collected": "2026-12-25"
@@ -1339,12 +1339,12 @@
    "niches": [
     "crypto"
    ],
-   "total": 10,
+   "total": 11,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 10,
+   "pending": 11,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1755,12 +1755,12 @@
    "niches": [
     "gaming"
    ],
-   "total": 4,
+   "total": 5,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 4,
+   "pending": 5,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2286,14 +2286,15 @@
   {
    "author": "@Stealth40k",
    "niches": [
+    "gaming",
     "tech"
    ],
-   "total": 4,
+   "total": 6,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 4,
+   "pending": 6,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2400,12 +2401,12 @@
    "niches": [
     "markets"
    ],
-   "total": 2,
+   "total": 3,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 2,
+   "pending": 3,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2495,6 +2496,20 @@
  ],
  "predictions": [
   {
+   "id": "x:2136532566433996848",
+   "niche": "crypto",
+   "author": "@3orovik",
+   "post_url": "https://x.com/3orovik/status/2136532566433996848",
+   "posted_at": "2026-12-25",
+   "claim": "Ethereum 3.0 will launch in 2027 and ETH will reach $10,000.",
+   "quote": "ETH 3.0 is launching in 2027 Get ready for a $10,000 ETH price",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2136532566433996848.png",
+   "collected_at": "2026-12-25",
+   "status": "pending",
+   "verdict": null
+  },
+  {
    "id": "x:2136390240554357225",
    "niche": "crypto",
    "author": "@cryptorover",
@@ -2504,6 +2519,48 @@
    "quote": "I think Bitcoin will be back above $100,000 by next Christmas.",
    "deadline": "2027-12-25",
    "screenshot": "screenshots/2136390240554357225.png",
+   "collected_at": "2026-12-25",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2136543137841705376",
+   "niche": "gaming",
+   "author": "@Genki_JPN",
+   "post_url": "https://x.com/Genki_JPN/status/2136543137841705376",
+   "posted_at": "2026-12-25",
+   "claim": "Capcom will release Resident Evil Veronica in 2027.",
+   "quote": "Resident Evil Veronica Producer Yoshiaki Hirabayashi says they are working hard to deliver Resident Evil Veronica in 2027!",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2136543137841705376.png",
+   "collected_at": "2026-12-25",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2136418899910394283",
+   "niche": "gaming",
+   "author": "@Stealth40k",
+   "post_url": "https://x.com/Stealth40k/status/2136418899910394283",
+   "posted_at": "2026-12-25",
+   "claim": "A new trailer and release date for Pokemon Winds & Waves will be announced on Pokemon Day (February 27, 2027).",
+   "quote": "We're almost guaranteed to get a new trailer + release date on Pokemon Day.",
+   "deadline": "2027-02-27",
+   "screenshot": "screenshots/2136418899910394283.png",
+   "collected_at": "2026-12-25",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2136458601308766665",
+   "niche": "gaming",
+   "author": "@Stealth40k",
+   "post_url": "https://x.com/Stealth40k/status/2136458601308766665",
+   "posted_at": "2026-12-25",
+   "claim": "Nihon Falcom will announce the next Ys game in 2027 as part of the series' 40th anniversary.",
+   "quote": "Next Ys game is in development. Would like to announce it next year as part of the 40th anniversary.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2136458601308766665.png",
    "collected_at": "2026-12-25",
    "status": "pending",
    "verdict": null
@@ -2532,6 +2589,20 @@
    "quote": "Finally it will be the year in which Kingdom Hearts 4 development will be completed and the game will be released.",
    "deadline": "2027-12-31",
    "screenshot": "screenshots/2136393083118047703.png",
+   "collected_at": "2026-12-25",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2136447116310454604",
+   "niche": "markets",
+   "author": "@unusual_whales",
+   "post_url": "https://x.com/unusual_whales/status/2136447116310454604",
+   "posted_at": "2026-12-25",
+   "claim": "The Federal Reserve will deliver two more interest rate hikes in early 2027 (UBS forecast).",
+   "quote": "UBS expects gold to consolidate in the near term, with support around $3,500, as it believes the Fed will deliver two more rate hikes in early 2027.",
+   "deadline": "2027-06-30",
+   "screenshot": "screenshots/2136447116310454604.png",
    "collected_at": "2026-12-25",
    "status": "pending",
    "verdict": null
