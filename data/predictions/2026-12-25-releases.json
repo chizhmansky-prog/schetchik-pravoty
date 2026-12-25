@@ -1,0 +1,15 @@
+{
+  "collected_at": "2026-12-25",
+  "niche": "releases",
+  "predictions": [
+    {
+      "author": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/2136222634945790377",
+      "posted_at": "2026-12-24",
+      "claim": "xAI will release at least a beta version of the 1.8T looped Grok 4.8 model shortly after Christmas (and complete training of the 3.6T looped model in about 20 days).",
+      "quote": "Will release at least a beta version of it shortly after Christmas. The 3.6T looped model has started training... About 20 days to completion.",
+      "deadline": "2027-01-15",
+      "screenshot": "screenshots/2136222634945790377.png"
+    }
+  ]
+}

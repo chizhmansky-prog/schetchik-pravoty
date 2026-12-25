@@ -1,0 +1,60 @@
+{
+  "collected_at": "2026-12-25",
+  "niche": "gaming",
+  "predictions": [
+    {
+      "author": "@Genki_JPN",
+      "post_url": "https://x.com/Genki_JPN/status/2136255278312239176",
+      "posted_at": "2026-12-25",
+      "claim": "Pearl Abyss will release a Nintendo Switch 2 version of Crimson Desert in the first half of 2027.",
+      "quote": "Pearl Abyss say a Switch 2 version of Crimson Desert is planned for the first half of 2027!",
+      "deadline": "2027-06-30",
+      "screenshot": "screenshots/2136255278312239176.png"
+    },
+    {
+      "author": "@Genki_JPN",
+      "post_url": "https://x.com/Genki_JPN/status/2136393083118047703",
+      "posted_at": "2026-12-25",
+      "claim": "Kingdom Hearts 4 will complete development and be released in 2027.",
+      "quote": "Finally it will be the year in which Kingdom Hearts 4 development will be completed and the game will be released.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2136393083118047703.png"
+    },
+    {
+      "author": "@InsiderGamingIG",
+      "post_url": "https://x.com/InsiderGamingIG/status/2135709774696067570",
+      "posted_at": "2026-12-23",
+      "claim": "The Hollow Knight: Silksong 'Steelslayer' free DLC will release in 2027.",
+      "quote": "Hollow Knight: Silksong ‘Steelslayer’ DLC Releases in 2027",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2135709774696067570.png"
+    },
+    {
+      "author": "@gematsu",
+      "post_url": "https://x.com/gematsu/status/2135748242264510682",
+      "posted_at": "2026-12-23",
+      "claim": "Serial World will release in 2027 following its delay.",
+      "quote": "Serial World delayed to 2027",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2135748242264510682.png"
+    },
+    {
+      "author": "@NinEverything",
+      "post_url": "https://x.com/NinEverything/status/2135682756558594165",
+      "posted_at": "2026-12-23",
+      "claim": "Inazuma Eleven Re will release in 2027 following its delay.",
+      "quote": "Inazuma Eleven Re delayed to 2027",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2135682756558594165.png"
+    },
+    {
+      "author": "@gematsu",
+      "post_url": "https://x.com/gematsu/status/2135745625102991843",
+      "posted_at": "2026-12-23",
+      "claim": "HARUKA: Beyond the Stars will release in 2027 following its delay.",
+      "quote": "HARUKA: Beyond the Stars delayed to 2027, crowdfunding campaign announced",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2135745625102991843.png"
+    }
+  ]
+}

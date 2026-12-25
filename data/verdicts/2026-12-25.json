@@ -1,0 +1,11 @@
+{
+  "checked_at": "2026-12-25",
+  "verdicts": [
+    {
+      "post_url": "https://x.com/NotATeslaApp/status/2135390296439697628",
+      "verdict": "right",
+      "evidence_url": "https://www.notateslaapp.com/news/5245/tesla-makes-history-with-first-personal-cybercab-delivery",
+      "note": "Tesla delivered the first privately owned Cybercab autonomously from the factory to Austin customer Matt Holm on December 23, 2026, within the 48-hour window."
+    }
+  ]
+}

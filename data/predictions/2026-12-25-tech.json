@@ -1,0 +1,42 @@
+{
+  "collected_at": "2026-12-25",
+  "niche": "tech",
+  "predictions": [
+    {
+      "author": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/2136330436267622853",
+      "posted_at": "2026-12-25",
+      "claim": "Digital superintelligence will exceed almost all (or all) humans at everything in 2027.",
+      "quote": "Digital super intelligence will exceed almost all (maybe all) humans at everything in 2027",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2136330436267622853.png"
+    },
+    {
+      "author": "@SemiAnalysis_",
+      "post_url": "https://x.com/SemiAnalysis_/status/2136129812271894799",
+      "posted_at": "2026-12-24",
+      "claim": "Roughly 52% of new datacenter capacity added in 2027 will use some form of modular design.",
+      "quote": "We estimate that ~52% of the datacenter capacity added in 2027 will use some flavor of modular, up from ~25% in 2025.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2136129812271894799.png"
+    },
+    {
+      "author": "@haider1",
+      "post_url": "https://x.com/haider1/status/2136089509158936916",
+      "posted_at": "2026-12-24",
+      "claim": "OpenAI will release gpt-ada (Astra 6.4 or 6.5) by the end of January 2027.",
+      "quote": "gpt-ada is probably astra 6.4 or more likely 6.5... i'd expect a late january release if openai sticks to its usual schedule",
+      "deadline": "2027-01-31",
+      "screenshot": "screenshots/2136089509158936916.png"
+    },
+    {
+      "author": "@haider1",
+      "post_url": "https://x.com/haider1/status/2136299644913365228",
+      "posted_at": "2026-12-25",
+      "claim": "By the end of 2027, almost all commercials, anime, video games, cartoons, and short-form content will be largely AI-generated.",
+      "quote": "PREDICTION: by the end of 2027, almost all commercials, anime, video games, cartoons and short-form content will probably be largely AI-generated",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2136299644913365228.png"
+    }
+  ]
+}

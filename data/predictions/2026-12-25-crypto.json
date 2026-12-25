@@ -1,0 +1,33 @@
+{
+  "collected_at": "2026-12-25",
+  "niche": "crypto",
+  "predictions": [
+    {
+      "author": "@cryptorover",
+      "post_url": "https://x.com/cryptorover/status/2136390240554357225",
+      "posted_at": "2026-12-25",
+      "claim": "Bitcoin will trade back above $100,000 by Christmas 2027.",
+      "quote": "I think Bitcoin will be back above $100,000 by next Christmas.",
+      "deadline": "2027-12-25",
+      "screenshot": "screenshots/2136390240554357225.png"
+    },
+    {
+      "author": "@CryptoHayes",
+      "post_url": "https://x.com/CryptoHayes/status/2135861482416169327",
+      "posted_at": "2026-12-23",
+      "claim": "Upgrades to reduce high fees on the FLOP network will roll out the week after December 23, 2026.",
+      "quote": "We have identified the root causes and will be rolling out upgrades next week.",
+      "deadline": "2027-01-03",
+      "screenshot": "screenshots/2135861482416169327.png"
+    },
+    {
+      "author": "@APompliano",
+      "post_url": "https://x.com/APompliano/status/2136100206542508052",
+      "posted_at": "2026-12-24",
+      "claim": "The @cfosilvia mobile app will launch during the first week of January 2027.",
+      "quote": "The @cfosilvia mobile app will launch the first week in January.",
+      "deadline": "2027-01-07",
+      "screenshot": "screenshots/2136100206542508052.png"
+    }
+  ]
+}
