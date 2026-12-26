@@ -1,0 +1,33 @@
+{
+  "collected_at": "2026-12-26",
+  "niche": "crypto",
+  "predictions": [
+    {
+      "author": "@virtualbacon",
+      "post_url": "https://x.com/virtualbacon/status/2136882824988737900",
+      "posted_at": "2026-12-26",
+      "claim": "Bitcoin will reach $100,000 in 2027.",
+      "quote": "I think we can hit 100K next year, and most of the crazy part of the bull run should come in 2028.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2136882824988737900.png"
+    },
+    {
+      "author": "@MaxCrypto",
+      "post_url": "https://x.com/MaxCrypto/status/2136905023913361698",
+      "posted_at": "2026-12-26",
+      "claim": "Bitcoin will hit $100,000, Ethereum will hit $3,500, and Solana will hit $150 in 2027.",
+      "quote": "Bitcoin will hit $100,000. Ethereum will hit $3,500. Solana will hit $150. ... Just have patience, and this'll happen in 2027.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2136905023913361698.png"
+    },
+    {
+      "author": "@CryptoWizardd",
+      "post_url": "https://x.com/CryptoWizardd/status/2136804556457595316",
+      "posted_at": "2026-12-26",
+      "claim": "Bittensor ($TAO) will reach a four-digit price ($1,000 or higher) in 2027.",
+      "quote": "You will see 4 digits $TAO in 2027",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2136804556457595316.png"
+    }
+  ]
+}
