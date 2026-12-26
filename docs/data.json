@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T19:43:22Z",
+ "generated_at": "2026-12-26T09:37:24Z",
  "min_resolved": 3,
  "niches": [
   "crypto",
@@ -9,15 +9,15 @@
   "tech"
  ],
  "stats": {
-  "predictions": 480,
+  "predictions": 486,
   "right": 83,
-  "wrong": 69,
+  "wrong": 70,
   "late": 12,
   "unclear": 31,
-  "pending": 285,
+  "pending": 290,
   "overdue": 0,
-  "authors": 154,
-  "last_collected": "2026-12-25"
+  "authors": 155,
+  "last_collected": "2026-12-26"
  },
  "leaderboard": [
   {
@@ -267,12 +267,12 @@
    "niches": [
     "tech"
    ],
-   "total": 8,
+   "total": 10,
    "right": 1,
    "wrong": 2,
    "late": 0,
    "unclear": 1,
-   "pending": 4,
+   "pending": 6,
    "resolved": 3,
    "accuracy": 0.333,
    "score": 0.0615,
@@ -599,22 +599,6 @@
    "ranked": false
   },
   {
-   "author": "@nextbigfuture",
-   "niches": [
-    "tech"
-   ],
-   "total": 10,
-   "right": 1,
-   "wrong": 0,
-   "late": 0,
-   "unclear": 1,
-   "pending": 8,
-   "resolved": 1,
-   "accuracy": 1.0,
-   "score": 0.2065,
-   "ranked": false
-  },
-  {
    "author": "@OnLeaks",
    "niches": [
     "tech"
@@ -651,12 +635,12 @@
    "niches": [
     "tech"
    ],
-   "total": 5,
+   "total": 6,
    "right": 1,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 4,
+   "pending": 5,
    "resolved": 1,
    "accuracy": 1.0,
    "score": 0.2065,
@@ -667,12 +651,12 @@
    "niches": [
     "tech"
    ],
-   "total": 7,
+   "total": 8,
    "right": 1,
    "wrong": 0,
    "late": 0,
    "unclear": 1,
-   "pending": 5,
+   "pending": 6,
    "resolved": 1,
    "accuracy": 1.0,
    "score": 0.2065,
@@ -785,6 +769,22 @@
    "late": 0,
    "unclear": 1,
    "pending": 5,
+   "resolved": 2,
+   "accuracy": 0.5,
+   "score": 0.0945,
+   "ranked": false
+  },
+  {
+   "author": "@nextbigfuture",
+   "niches": [
+    "tech"
+   ],
+   "total": 10,
+   "right": 1,
+   "wrong": 1,
+   "late": 0,
+   "unclear": 1,
+   "pending": 7,
    "resolved": 2,
    "accuracy": 0.5,
    "score": 0.0945,
@@ -2169,6 +2169,22 @@
    "ranked": false
   },
   {
+   "author": "@satoshiPDA",
+   "niches": [
+    "crypto"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@satyanadella",
    "niches": [
     "releases",
@@ -2289,12 +2305,12 @@
     "gaming",
     "tech"
    ],
-   "total": 6,
+   "total": 7,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 6,
+   "pending": 7,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2495,6 +2511,90 @@
   }
  ],
  "predictions": [
+  {
+   "id": "x:2136729675737292867",
+   "niche": "crypto",
+   "author": "@satoshiPDA",
+   "post_url": "https://x.com/satoshiPDA/status/2136729675737292867",
+   "posted_at": "2026-12-26",
+   "claim": "Bitcoin will hit $250,000, ETH $20,000, SOL $1,000, and XRP $10 within 12 months of December 26, 2026.",
+   "quote": "BITCOIN WILL HIT $250,000 $ETH WILL HIT $20,000 $SOL WILL HIT $1,000 $XRP WILL HIT $10 ALL THIS IN NEXT 6-12 MONTHS",
+   "deadline": "2027-12-26",
+   "screenshot": "screenshots/2136729675737292867.png",
+   "collected_at": "2026-12-26",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2136674336937554420",
+   "niche": "tech",
+   "author": "@bindureddy",
+   "post_url": "https://x.com/bindureddy/status/2136674336937554420",
+   "posted_at": "2026-12-26",
+   "claim": "AI token prices will drop by 80% and the Trump administration will not ban open-source AI in 2027.",
+   "quote": "2027 AI Predictions ... Trump will not ban open source ... Token prices drop by 80%",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2136674336937554420.png",
+   "collected_at": "2026-12-26",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2136658368257540348",
+   "niche": "tech",
+   "author": "@UniverseIce",
+   "post_url": "https://x.com/UniverseIce/status/2136658368257540348",
+   "posted_at": "2026-12-26",
+   "claim": "Samsung Display will unveil a QD-OLED TV panel with 5,200 nits peak brightness at CES 2027.",
+   "quote": "Samsung Display will unveil a QD-OLED TV panel at CES 2027 with peak brightness up from 4,500 to 5,200 nits.",
+   "deadline": "2027-01-31",
+   "screenshot": "screenshots/2136658368257540348.png",
+   "collected_at": "2026-12-26",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2136496729562517956",
+   "niche": "gaming",
+   "author": "@Stealth40k",
+   "post_url": "https://x.com/Stealth40k/status/2136496729562517956",
+   "posted_at": "2026-12-25",
+   "claim": "There will be an HD-2D game announcement during a Nintendo Direct in 2027.",
+   "quote": "There will almost certainly be some HD-2D announcement during a Nintendo Direct in 2027.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2136496729562517956.png",
+   "collected_at": "2026-12-26",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2136582663708475595",
+   "niche": "tech",
+   "author": "@bindureddy",
+   "post_url": "https://x.com/bindureddy/status/2136582663708475595",
+   "posted_at": "2026-12-25",
+   "claim": "Tesla and SpaceX will merge in 2027.",
+   "quote": "Tesla and SpaceX are going to merge in 2027 and Elon will make it happen",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2136582663708475595.png",
+   "collected_at": "2026-12-26",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2136188517684494608",
+   "niche": "tech",
+   "author": "@teortaxesTex",
+   "post_url": "https://x.com/teortaxesTex/status/2136188517684494608",
+   "posted_at": "2026-12-24",
+   "claim": "Chinese AI labs will have models reaching ECI=200 on the Epoch Capabilities Index within two years of December 24, 2026.",
+   "quote": "China will have ECI=200 models within 2 years",
+   "deadline": "2028-12-24",
+   "screenshot": "screenshots/2136188517684494608.png",
+   "collected_at": "2026-12-26",
+   "status": "pending",
+   "verdict": null
+  },
   {
    "id": "x:2136532566433996848",
    "niche": "crypto",
@@ -3991,8 +4091,13 @@
    "deadline": "2026-12-25",
    "screenshot": "screenshots/2131938620940615738.png",
    "collected_at": "2026-12-20",
-   "status": "pending",
-   "verdict": null
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2026-12-26",
+    "evidence_url": "https://www.basenor.com/blogs/news/tesla-update-2026-44-25-15",
+    "note": "By December 25, 2026, FSD 15.x remained in limited Early Access waves (15.1.3/15.1.6); Tesla only began pushing FSD 15.2 (2026.44.25.15) to U.S. AI4 vehicles on December 26, 2026."
+   }
   },
   {
    "id": "x:2132009016004165725",
