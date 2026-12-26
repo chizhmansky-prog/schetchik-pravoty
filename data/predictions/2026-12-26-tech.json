@@ -1,0 +1,42 @@
+{
+  "collected_at": "2026-12-26",
+  "niche": "tech",
+  "predictions": [
+    {
+      "author": "@bindureddy",
+      "post_url": "https://x.com/bindureddy/status/2136582663708475595",
+      "posted_at": "2026-12-25",
+      "claim": "Tesla and SpaceX will merge in 2027.",
+      "quote": "Tesla and SpaceX are going to merge in 2027 and Elon will make it happen",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2136582663708475595.png"
+    },
+    {
+      "author": "@bindureddy",
+      "post_url": "https://x.com/bindureddy/status/2136674336937554420",
+      "posted_at": "2026-12-26",
+      "claim": "AI token prices will drop by 80% and the Trump administration will not ban open-source AI in 2027.",
+      "quote": "2027 AI Predictions ... Trump will not ban open source ... Token prices drop by 80%",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2136674336937554420.png"
+    },
+    {
+      "author": "@UniverseIce",
+      "post_url": "https://x.com/UniverseIce/status/2136658368257540348",
+      "posted_at": "2026-12-26",
+      "claim": "Samsung Display will unveil a QD-OLED TV panel with 5,200 nits peak brightness at CES 2027.",
+      "quote": "Samsung Display will unveil a QD-OLED TV panel at CES 2027 with peak brightness up from 4,500 to 5,200 nits.",
+      "deadline": "2027-01-31",
+      "screenshot": "screenshots/2136658368257540348.png"
+    },
+    {
+      "author": "@teortaxesTex",
+      "post_url": "https://x.com/teortaxesTex/status/2136188517684494608",
+      "posted_at": "2026-12-24",
+      "claim": "Chinese AI labs will have models reaching ECI=200 on the Epoch Capabilities Index within two years of December 24, 2026.",
+      "quote": "China will have ECI=200 models within 2 years",
+      "deadline": "2028-12-24",
+      "screenshot": "screenshots/2136188517684494608.png"
+    }
+  ]
+}
