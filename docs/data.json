@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T11:39:23Z",
+ "generated_at": "2026-12-26T19:43:05Z",
  "min_resolved": 3,
  "niches": [
   "crypto",
@@ -9,14 +9,14 @@
   "tech"
  ],
  "stats": {
-  "predictions": 486,
+  "predictions": 490,
   "right": 83,
   "wrong": 70,
   "late": 12,
   "unclear": 31,
-  "pending": 290,
+  "pending": 294,
   "overdue": 0,
-  "authors": 155,
+  "authors": 156,
   "last_collected": "2026-12-26"
  },
  "leaderboard": [
@@ -923,12 +923,12 @@
    "niches": [
     "crypto"
    ],
-   "total": 7,
+   "total": 8,
    "right": 0,
    "wrong": 2,
    "late": 0,
    "unclear": 0,
-   "pending": 5,
+   "pending": 6,
    "resolved": 2,
    "accuracy": 0.0,
    "score": 0.0,
@@ -1579,12 +1579,12 @@
    "niches": [
     "crypto"
    ],
-   "total": 2,
+   "total": 3,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 2,
+   "pending": 3,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1833,14 +1833,15 @@
   {
    "author": "@IncomeSharks",
    "niches": [
-    "crypto"
+    "crypto",
+    "markets"
    ],
-   "total": 1,
+   "total": 2,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 1,
+   "pending": 2,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1944,6 +1945,22 @@
   },
   {
    "author": "@Mattertrades",
+   "niches": [
+    "crypto"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@MaxCrypto",
    "niches": [
     "crypto"
    ],
@@ -2512,6 +2529,48 @@
  ],
  "predictions": [
   {
+   "id": "x:2136882824988737900",
+   "niche": "crypto",
+   "author": "@virtualbacon",
+   "post_url": "https://x.com/virtualbacon/status/2136882824988737900",
+   "posted_at": "2026-12-26",
+   "claim": "Bitcoin will reach $100,000 in 2027.",
+   "quote": "I think we can hit 100K next year, and most of the crazy part of the bull run should come in 2028.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2136882824988737900.png",
+   "collected_at": "2026-12-26",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2136905023913361698",
+   "niche": "crypto",
+   "author": "@MaxCrypto",
+   "post_url": "https://x.com/MaxCrypto/status/2136905023913361698",
+   "posted_at": "2026-12-26",
+   "claim": "Bitcoin will hit $100,000, Ethereum will hit $3,500, and Solana will hit $150 in 2027.",
+   "quote": "Bitcoin will hit $100,000. Ethereum will hit $3,500. Solana will hit $150. ... Just have patience, and this'll happen in 2027.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2136905023913361698.png",
+   "collected_at": "2026-12-26",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2136804556457595316",
+   "niche": "crypto",
+   "author": "@CryptoWizardd",
+   "post_url": "https://x.com/CryptoWizardd/status/2136804556457595316",
+   "posted_at": "2026-12-26",
+   "claim": "Bittensor ($TAO) will reach a four-digit price ($1,000 or higher) in 2027.",
+   "quote": "You will see 4 digits $TAO in 2027",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2136804556457595316.png",
+   "collected_at": "2026-12-26",
+   "status": "pending",
+   "verdict": null
+  },
+  {
    "id": "x:2136729675737292867",
    "niche": "crypto",
    "author": "@satoshiPDA",
@@ -2563,6 +2622,20 @@
    "quote": "There will almost certainly be some HD-2D announcement during a Nintendo Direct in 2027.",
    "deadline": "2027-12-31",
    "screenshot": "screenshots/2136496729562517956.png",
+   "collected_at": "2026-12-26",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2136311706821496939",
+   "niche": "markets",
+   "author": "@IncomeSharks",
+   "post_url": "https://x.com/IncomeSharks/status/2136311706821496939",
+   "posted_at": "2026-12-25",
+   "claim": "Robinhood ($HOOD) stock will reach $200 per share before 2030.",
+   "quote": "$HOOD will be a $200 stock and I'll gladly retweet this before 2030",
+   "deadline": "2029-12-31",
+   "screenshot": "screenshots/2136311706821496939.png",
    "collected_at": "2026-12-26",
    "status": "pending",
    "verdict": null
