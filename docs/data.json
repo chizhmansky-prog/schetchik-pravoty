@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:45:13Z",
+ "generated_at": "2026-12-27T19:49:43Z",
  "min_resolved": 3,
  "niches": [
   "crypto",
@@ -9,14 +9,14 @@
   "tech"
  ],
  "stats": {
-  "predictions": 494,
+  "predictions": 500,
   "right": 83,
   "wrong": 70,
   "late": 12,
   "unclear": 31,
-  "pending": 298,
+  "pending": 304,
   "overdue": 0,
-  "authors": 158,
+  "authors": 162,
   "last_collected": "2026-12-27"
  },
  "leaderboard": [
@@ -88,14 +88,15 @@
   {
    "author": "@NateTheHate2",
    "niches": [
+    "gaming",
     "tech"
    ],
-   "total": 7,
+   "total": 8,
    "right": 3,
    "wrong": 1,
    "late": 0,
    "unclear": 0,
-   "pending": 3,
+   "pending": 4,
    "resolved": 4,
    "accuracy": 0.75,
    "score": 0.3006,
@@ -1339,12 +1340,12 @@
    "niches": [
     "crypto"
    ],
-   "total": 11,
+   "total": 12,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 11,
+   "pending": 12,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1655,6 +1656,22 @@
    "ranked": false
   },
   {
+   "author": "@DriveTeslaca",
+   "niches": [
+    "releases"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@DrWhaleReal",
    "niches": [
     "crypto"
@@ -1874,6 +1891,22 @@
    "late": 0,
    "unclear": 3,
    "pending": 2,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@Jaydotcrypto",
+   "niches": [
+    "crypto"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2366,6 +2399,22 @@
    "ranked": false
   },
   {
+   "author": "@SuiInsiders",
+   "niches": [
+    "crypto"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@swyx",
    "niches": [
     "tech"
@@ -2542,6 +2591,22 @@
    "ranked": false
   },
   {
+   "author": "@worldfinancewof",
+   "niches": [
+    "crypto"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@Xbox",
    "niches": [
     "gaming",
@@ -2561,6 +2626,34 @@
  ],
  "predictions": [
   {
+   "id": "x:2137213691078799811",
+   "niche": "crypto",
+   "author": "@3orovik",
+   "post_url": "https://x.com/3orovik/status/2137213691078799811",
+   "posted_at": "2026-12-27",
+   "claim": "Bitcoin will reach $150,000 in 2027.",
+   "quote": "I am mega bullish on crypto in 2027 I think we see $150,000 per Bitcoin!!",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2137213691078799811.png",
+   "collected_at": "2026-12-27",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137011333161996675",
+   "niche": "crypto",
+   "author": "@Jaydotcrypto",
+   "post_url": "https://x.com/Jaydotcrypto/status/2137011333161996675",
+   "posted_at": "2026-12-27",
+   "claim": "Within 12 months of December 27, 2026, Bitcoin will hit $250,000, Ethereum $20,000, Solana $1,000 and XRP $10.",
+   "quote": "BITCOIN WILL HIT $250,000 $ETH WILL HIT $20,000 $SOL WILL HIT $1,000 $XRP WILL HIT $10 ALL THIS IN NEXT 6-12 MONTHS",
+   "deadline": "2027-12-27",
+   "screenshot": "screenshots/2137011333161996675.png",
+   "collected_at": "2026-12-27",
+   "status": "pending",
+   "verdict": null
+  },
+  {
    "id": "x:2137110075777196542",
    "niche": "crypto",
    "author": "@Lost_Nostalgic",
@@ -2570,6 +2663,20 @@
    "quote": "BTC will hit 60k in January.",
    "deadline": "2027-01-31",
    "screenshot": "screenshots/2137110075777196542.png",
+   "collected_at": "2026-12-27",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137227306183864628",
+   "niche": "releases",
+   "author": "@DriveTeslaca",
+   "post_url": "https://x.com/DriveTeslaca/status/2137227306183864628",
+   "posted_at": "2026-12-27",
+   "claim": "Canadian startup PNEURA's Arc robotic EV charging system will begin shipping in Q2 2027.",
+   "quote": "Canadian Startup PNEURA Brings Tesla's Robotic Charging Concept to Life, Shipping in Q2 2027",
+   "deadline": "2027-06-30",
+   "screenshot": "screenshots/2137227306183864628.png",
    "collected_at": "2026-12-27",
    "status": "pending",
    "verdict": null
@@ -2589,6 +2696,34 @@
    "verdict": null
   },
   {
+   "id": "x:2136757788332208361",
+   "niche": "crypto",
+   "author": "@worldfinancewof",
+   "post_url": "https://x.com/worldfinancewof/status/2136757788332208361",
+   "posted_at": "2026-12-26",
+   "claim": "Bitcoin will hit a new all-time high within three months of December 26, 2026.",
+   "quote": "Bitcoin will hit new ATH in next 2-3 months",
+   "deadline": "2027-03-26",
+   "screenshot": "screenshots/2136757788332208361.png",
+   "collected_at": "2026-12-27",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2136851711449088507",
+   "niche": "crypto",
+   "author": "@SuiInsiders",
+   "post_url": "https://x.com/SuiInsiders/status/2136851711449088507",
+   "posted_at": "2026-12-26",
+   "claim": "SUI will reach $10 before the end of 2027.",
+   "quote": "$SUI → $10 before the end of 2027.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2136851711449088507.png",
+   "collected_at": "2026-12-27",
+   "status": "pending",
+   "verdict": null
+  },
+  {
    "id": "x:2136891053693092152",
    "niche": "crypto",
    "author": "@virtualbacon",
@@ -2598,6 +2733,20 @@
    "quote": "160K or 170K is fair, I think, by the end of 2028",
    "deadline": "2028-12-31",
    "screenshot": "screenshots/2136891053693092152.png",
+   "collected_at": "2026-12-27",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2136939721893015969",
+   "niche": "gaming",
+   "author": "@NateTheHate2",
+   "post_url": "https://x.com/NateTheHate2/status/2136939721893015969",
+   "posted_at": "2026-12-26",
+   "claim": "Naughty Dog's Intergalactic: The Heretic Prophet will release in late 2027.",
+   "quote": "Late 2027 is the current target.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2136939721893015969.png",
    "collected_at": "2026-12-27",
    "status": "pending",
    "verdict": null
