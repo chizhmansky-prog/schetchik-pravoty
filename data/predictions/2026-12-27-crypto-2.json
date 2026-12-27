@@ -1,0 +1,42 @@
+{
+  "collected_at": "2026-12-27",
+  "niche": "crypto",
+  "predictions": [
+    {
+      "author": "@3orovik",
+      "post_url": "https://x.com/3orovik/status/2137213691078799811",
+      "posted_at": "2026-12-27",
+      "claim": "Bitcoin will reach $150,000 in 2027.",
+      "quote": "I am mega bullish on crypto in 2027 I think we see $150,000 per Bitcoin!!",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2137213691078799811.png"
+    },
+    {
+      "author": "@Jaydotcrypto",
+      "post_url": "https://x.com/Jaydotcrypto/status/2137011333161996675",
+      "posted_at": "2026-12-27",
+      "claim": "Within 12 months of December 27, 2026, Bitcoin will hit $250,000, Ethereum $20,000, Solana $1,000 and XRP $10.",
+      "quote": "BITCOIN WILL HIT $250,000 $ETH WILL HIT $20,000 $SOL WILL HIT $1,000 $XRP WILL HIT $10 ALL THIS IN NEXT 6-12 MONTHS",
+      "deadline": "2027-12-27",
+      "screenshot": "screenshots/2137011333161996675.png"
+    },
+    {
+      "author": "@worldfinancewof",
+      "post_url": "https://x.com/worldfinancewof/status/2136757788332208361",
+      "posted_at": "2026-12-26",
+      "claim": "Bitcoin will hit a new all-time high within three months of December 26, 2026.",
+      "quote": "Bitcoin will hit new ATH in next 2-3 months",
+      "deadline": "2027-03-26",
+      "screenshot": "screenshots/2136757788332208361.png"
+    },
+    {
+      "author": "@SuiInsiders",
+      "post_url": "https://x.com/SuiInsiders/status/2136851711449088507",
+      "posted_at": "2026-12-26",
+      "claim": "SUI will reach $10 before the end of 2027.",
+      "quote": "$SUI → $10 before the end of 2027.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2136851711449088507.png"
+    }
+  ]
+}
