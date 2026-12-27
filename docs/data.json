@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T19:43:05Z",
+ "generated_at": "2026-12-27T09:38:24Z",
  "min_resolved": 3,
  "niches": [
   "crypto",
@@ -9,15 +9,15 @@
   "tech"
  ],
  "stats": {
-  "predictions": 490,
+  "predictions": 494,
   "right": 83,
   "wrong": 70,
   "late": 12,
   "unclear": 31,
-  "pending": 294,
+  "pending": 298,
   "overdue": 0,
-  "authors": 156,
-  "last_collected": "2026-12-26"
+  "authors": 158,
+  "last_collected": "2026-12-27"
  },
  "leaderboard": [
   {
@@ -651,12 +651,12 @@
    "niches": [
     "tech"
    ],
-   "total": 8,
+   "total": 9,
    "right": 1,
    "wrong": 0,
    "late": 0,
    "unclear": 1,
-   "pending": 6,
+   "pending": 7,
    "resolved": 1,
    "accuracy": 1.0,
    "score": 0.2065,
@@ -923,12 +923,12 @@
    "niches": [
     "crypto"
    ],
-   "total": 8,
+   "total": 9,
    "right": 0,
    "wrong": 2,
    "late": 0,
    "unclear": 0,
-   "pending": 6,
+   "pending": 7,
    "resolved": 2,
    "accuracy": 0.0,
    "score": 0.0,
@@ -1912,6 +1912,22 @@
    "ranked": false
   },
   {
+   "author": "@Lost_Nostalgic",
+   "niches": [
+    "crypto"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@MacRumors",
    "niches": [
     "tech"
@@ -1979,6 +1995,22 @@
    "author": "@michaelnicollsx",
    "niches": [
     "releases"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@mrpyo1",
+   "niches": [
+    "gaming"
    ],
    "total": 1,
    "right": 0,
@@ -2528,6 +2560,62 @@
   }
  ],
  "predictions": [
+  {
+   "id": "x:2137110075777196542",
+   "niche": "crypto",
+   "author": "@Lost_Nostalgic",
+   "post_url": "https://x.com/Lost_Nostalgic/status/2137110075777196542",
+   "posted_at": "2026-12-27",
+   "claim": "Bitcoin will hit $60,000 in January 2027.",
+   "quote": "BTC will hit 60k in January.",
+   "deadline": "2027-01-31",
+   "screenshot": "screenshots/2137110075777196542.png",
+   "collected_at": "2026-12-27",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137094970540757384",
+   "niche": "tech",
+   "author": "@UniverseIce",
+   "post_url": "https://x.com/UniverseIce/status/2137094970540757384",
+   "posted_at": "2026-12-27",
+   "claim": "Samsung Display will unveil a 27-inch 1100Hz QD-OLED monitor panel at CES 2027.",
+   "quote": "Samsung Display will unveil the world's first 1100Hz QD-OLED monitor panel at CES 2027.",
+   "deadline": "2027-01-31",
+   "screenshot": "screenshots/2137094970540757384.png",
+   "collected_at": "2026-12-27",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2136891053693092152",
+   "niche": "crypto",
+   "author": "@virtualbacon",
+   "post_url": "https://x.com/virtualbacon/status/2136891053693092152",
+   "posted_at": "2026-12-26",
+   "claim": "Bitcoin will reach $160,000–$170,000 by the end of 2028.",
+   "quote": "160K or 170K is fair, I think, by the end of 2028",
+   "deadline": "2028-12-31",
+   "screenshot": "screenshots/2136891053693092152.png",
+   "collected_at": "2026-12-27",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2136949619573596328",
+   "niche": "gaming",
+   "author": "@mrpyo1",
+   "post_url": "https://x.com/mrpyo1/status/2136949619573596328",
+   "posted_at": "2026-12-26",
+   "claim": "Naughty Dog's Intergalactic: The Heretic Prophet will release in 2027, between September and November.",
+   "quote": "very likely to come out in 2027, aiming between September - November",
+   "deadline": "2027-11-30",
+   "screenshot": "screenshots/2136949619573596328.png",
+   "collected_at": "2026-12-27",
+   "status": "pending",
+   "verdict": null
+  },
   {
    "id": "x:2136882824988737900",
    "niche": "crypto",
