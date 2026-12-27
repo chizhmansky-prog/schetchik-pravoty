@@ -1,0 +1,24 @@
+{
+  "collected_at": "2026-12-27",
+  "niche": "crypto",
+  "predictions": [
+    {
+      "author": "@virtualbacon",
+      "post_url": "https://x.com/virtualbacon/status/2136891053693092152",
+      "posted_at": "2026-12-26",
+      "claim": "Bitcoin will reach $160,000–$170,000 by the end of 2028.",
+      "quote": "160K or 170K is fair, I think, by the end of 2028",
+      "deadline": "2028-12-31",
+      "screenshot": "screenshots/2136891053693092152.png"
+    },
+    {
+      "author": "@Lost_Nostalgic",
+      "post_url": "https://x.com/Lost_Nostalgic/status/2137110075777196542",
+      "posted_at": "2026-12-27",
+      "claim": "Bitcoin will hit $60,000 in January 2027.",
+      "quote": "BTC will hit 60k in January.",
+      "deadline": "2027-01-31",
+      "screenshot": "screenshots/2137110075777196542.png"
+    }
+  ]
+}
