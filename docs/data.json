@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T14:10:17Z",
+ "generated_at": "2026-12-28T19:43:10Z",
  "min_resolved": 3,
  "niches": [
   "crypto",
@@ -9,14 +9,14 @@
   "tech"
  ],
  "stats": {
-  "predictions": 506,
+  "predictions": 511,
   "right": 83,
   "wrong": 71,
   "late": 12,
   "unclear": 31,
-  "pending": 309,
+  "pending": 314,
   "overdue": 0,
-  "authors": 164,
+  "authors": 165,
   "last_collected": "2026-12-28"
  },
  "leaderboard": [
@@ -220,12 +220,12 @@
     "releases",
     "tech"
    ],
-   "total": 21,
+   "total": 22,
    "right": 2,
    "wrong": 6,
    "late": 1,
    "unclear": 2,
-   "pending": 10,
+   "pending": 11,
    "resolved": 9,
    "accuracy": 0.222,
    "score": 0.0632,
@@ -300,12 +300,12 @@
    "niches": [
     "crypto"
    ],
-   "total": 7,
+   "total": 8,
    "right": 1,
    "wrong": 2,
    "late": 0,
    "unclear": 0,
-   "pending": 4,
+   "pending": 5,
    "resolved": 3,
    "accuracy": 0.333,
    "score": 0.0615,
@@ -1580,12 +1580,12 @@
    "niches": [
     "crypto"
    ],
-   "total": 5,
+   "total": 7,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 5,
+   "pending": 7,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1948,6 +1948,22 @@
    "author": "@Knesix",
    "niches": [
     "tech"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@KobeissiLetter",
+   "niches": [
+    "markets"
    ],
    "total": 1,
    "right": 0,
@@ -2658,6 +2674,34 @@
  ],
  "predictions": [
   {
+   "id": "x:2137517669540889029",
+   "niche": "crypto",
+   "author": "@cryptorover",
+   "post_url": "https://x.com/cryptorover/status/2137517669540889029",
+   "posted_at": "2026-12-28",
+   "claim": "Bitcoin will trade at or above $100,000 at some point in 2027.",
+   "quote": "BOLD PREDICTION: Bitcoin will reclaim $100,000 in 2027!",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2137517669540889029.png",
+   "collected_at": "2026-12-28",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137625882852573370",
+   "niche": "crypto",
+   "author": "@cryptorover",
+   "post_url": "https://x.com/cryptorover/status/2137625882852573370",
+   "posted_at": "2026-12-28",
+   "claim": "Bitcoin will reach at least $105,000 at some point in 2027 (author's 2027 target range: $105K–$120K).",
+   "quote": "My targets for 2027: $BTC: $105K–$120K $ETH: $4.5K–$6K",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2137625882852573370.png",
+   "collected_at": "2026-12-28",
+   "status": "pending",
+   "verdict": null
+  },
+  {
    "id": "x:2137474312827187201",
    "niche": "gaming",
    "author": "@softonic",
@@ -2667,6 +2711,48 @@
    "quote": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming in 2027.",
    "deadline": "2027-12-31",
    "screenshot": "screenshots/2137474312827187201.png",
+   "collected_at": "2026-12-28",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137628942278500849",
+   "niche": "markets",
+   "author": "@KobeissiLetter",
+   "post_url": "https://x.com/KobeissiLetter/status/2137628942278500849",
+   "posted_at": "2026-12-28",
+   "claim": "The Federal Reserve will raise interest rates at its January 2027 FOMC meeting.",
+   "quote": "The Fed is set to kick off 2027 with another interest rate hike.",
+   "deadline": "2027-01-31",
+   "screenshot": "screenshots/2137628942278500849.png",
+   "collected_at": "2026-12-28",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137586762100748749",
+   "niche": "tech",
+   "author": "@elonmusk",
+   "post_url": "https://x.com/elonmusk/status/2137586762100748749",
+   "posted_at": "2026-12-28",
+   "claim": "Within about 4 years, Starship will deliver more payload to orbit in a single day than the rest of the world does in a year.",
+   "quote": "There will come a point, in about 3 or 4 years, when Starship delivers more payload to orbit in a day than the rest of Earth does in a year",
+   "deadline": "2030-12-28",
+   "screenshot": "screenshots/2137586762100748749.png",
+   "collected_at": "2026-12-28",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137266056213491885",
+   "niche": "crypto",
+   "author": "@King0ftheCharts",
+   "post_url": "https://x.com/King0ftheCharts/status/2137266056213491885",
+   "posted_at": "2026-12-27",
+   "claim": "Bitcoin's bear market bottom (cycle low) will occur in the week of February 15–21, 2027.",
+   "quote": "A Possible Date & Week of the Bitcoin Bear Market Bottom Feb 15, 2027 to Feb 21, 2027",
+   "deadline": "2027-02-21",
+   "screenshot": "screenshots/2137266056213491885.png",
    "collected_at": "2026-12-28",
    "status": "pending",
    "verdict": null
