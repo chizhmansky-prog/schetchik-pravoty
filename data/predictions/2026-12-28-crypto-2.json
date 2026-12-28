@@ -1,0 +1,33 @@
+{
+  "collected_at": "2026-12-28",
+  "niche": "crypto",
+  "predictions": [
+    {
+      "author": "@cryptorover",
+      "post_url": "https://x.com/cryptorover/status/2137517669540889029",
+      "posted_at": "2026-12-28",
+      "claim": "Bitcoin will trade at or above $100,000 at some point in 2027.",
+      "quote": "BOLD PREDICTION: Bitcoin will reclaim $100,000 in 2027!",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2137517669540889029.png"
+    },
+    {
+      "author": "@cryptorover",
+      "post_url": "https://x.com/cryptorover/status/2137625882852573370",
+      "posted_at": "2026-12-28",
+      "claim": "Bitcoin will reach at least $105,000 at some point in 2027 (author's 2027 target range: $105K–$120K).",
+      "quote": "My targets for 2027: $BTC: $105K–$120K $ETH: $4.5K–$6K",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2137625882852573370.png"
+    },
+    {
+      "author": "@King0ftheCharts",
+      "post_url": "https://x.com/King0ftheCharts/status/2137266056213491885",
+      "posted_at": "2026-12-27",
+      "claim": "Bitcoin's bear market bottom (cycle low) will occur in the week of February 15–21, 2027.",
+      "quote": "A Possible Date & Week of the Bitcoin Bear Market Bottom Feb 15, 2027 to Feb 21, 2027",
+      "deadline": "2027-02-21",
+      "screenshot": "screenshots/2137266056213491885.png"
+    }
+  ]
+}
