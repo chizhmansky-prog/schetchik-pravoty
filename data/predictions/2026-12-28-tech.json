@@ -1,0 +1,15 @@
+{
+  "collected_at": "2026-12-28",
+  "niche": "tech",
+  "predictions": [
+    {
+      "author": "@iruletheworldmo",
+      "post_url": "https://x.com/iruletheworldmo/status/2137169476860686344",
+      "posted_at": "2026-12-27",
+      "claim": "At least three frontier AI labs will ship new models within 19 days of December 27, 2026 (by January 15, 2027).",
+      "quote": "we've got three frontier labs shipping in 19 days with a new player entering the arena",
+      "deadline": "2027-01-15",
+      "screenshot": "screenshots/2137169476860686344.png"
+    }
+  ]
+}

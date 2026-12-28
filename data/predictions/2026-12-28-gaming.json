@@ -1,0 +1,33 @@
+{
+  "collected_at": "2026-12-28",
+  "niche": "gaming",
+  "predictions": [
+    {
+      "author": "@Stealth40k",
+      "post_url": "https://x.com/Stealth40k/status/2137292212467589573",
+      "posted_at": "2026-12-27",
+      "claim": "Luigi's Mansion 4 will be released in October 2027.",
+      "quote": "My 2027 Nintendo Predictions: ... Luigi's Mansion 4 in October",
+      "deadline": "2027-10-31",
+      "screenshot": "screenshots/2137292212467589573.png"
+    },
+    {
+      "author": "@CapcomUSA_",
+      "post_url": "https://x.com/CapcomUSA_/status/2137247233431011583",
+      "posted_at": "2026-12-27",
+      "claim": "Capcom will release a new expansion for Monster Hunter Wilds in 2027.",
+      "quote": "prepare for the new expansion next year!",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2137247233431011583.png"
+    },
+    {
+      "author": "@softonic",
+      "post_url": "https://x.com/softonic/status/2137474312827187201",
+      "posted_at": "2026-12-28",
+      "claim": "Hollow Knight: Silksong's second free expansion, Steelslayer, will be released in 2027.",
+      "quote": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming in 2027.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2137474312827187201.png"
+    }
+  ]
+}

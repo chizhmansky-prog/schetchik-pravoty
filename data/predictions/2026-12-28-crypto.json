@@ -1,0 +1,24 @@
+{
+  "collected_at": "2026-12-28",
+  "niche": "crypto",
+  "predictions": [
+    {
+      "author": "@virtualbacon",
+      "post_url": "https://x.com/virtualbacon/status/2137301362996088942",
+      "posted_at": "2026-12-27",
+      "claim": "Bitcoin will reach $70,000 during Q1 2027 (by March 31, 2027).",
+      "quote": "Absolutely nobody is talking about #Bitcoin going to 70K next quarter.",
+      "deadline": "2027-03-31",
+      "screenshot": "screenshots/2137301362996088942.png"
+    },
+    {
+      "author": "@3orovik",
+      "post_url": "https://x.com/3orovik/status/2137300205024231653",
+      "posted_at": "2026-12-27",
+      "claim": "Ether (ETH) will reach a price of $10,000 by the end of 2028.",
+      "quote": "ETH should be a multi trillion dollar asset. $10,000 price by 2028!!",
+      "deadline": "2028-12-31",
+      "screenshot": "screenshots/2137300205024231653.png"
+    }
+  ]
+}
