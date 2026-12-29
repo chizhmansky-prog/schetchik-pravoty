@@ -1,0 +1,42 @@
+{
+  "collected_at": "2026-12-29",
+  "niche": "tech",
+  "predictions": [
+    {
+      "author": "@NotATeslaApp",
+      "post_url": "https://x.com/NotATeslaApp/status/2137988781169049832",
+      "posted_at": "2026-12-29",
+      "claim": "Tesla will start rolling out FSD v15.2.1 (at least to early access testers) before January 1, 2027.",
+      "quote": "Lead FSD engineer Phil Duan says v15.2.1 is finalized ... arriving before the new year.",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2137988781169049832.png"
+    },
+    {
+      "author": "@MacRumors",
+      "post_url": "https://x.com/MacRumors/status/2137882700610748818",
+      "posted_at": "2026-12-29",
+      "claim": "Apple will launch the Ethernet Wall Mount for HomeView on January 15, 2027.",
+      "quote": "Apple HomeView's Ethernet Wall Mount Set to Launch on January 15",
+      "deadline": "2027-01-15",
+      "screenshot": "screenshots/2137882700610748818.png"
+    },
+    {
+      "author": "@wccftech",
+      "post_url": "https://x.com/wccftech/status/2137867476159357169",
+      "posted_at": "2026-12-29",
+      "claim": "Intel will ship \"Explorer Island\" chips based on the Xe5 GPU architecture on the 18A-P process by the end of 2028.",
+      "quote": "Intel's Xe5 GPU architecture will reportedly power \"Explorer Island\" chips on 18A-P around 2028",
+      "deadline": "2028-12-31",
+      "screenshot": "screenshots/2137867476159357169.png"
+    },
+    {
+      "author": "@Frontlinestory",
+      "post_url": "https://x.com/Frontlinestory/status/2137863896291745999",
+      "posted_at": "2026-12-29",
+      "claim": "China will conduct more than 100 space launches in calendar year 2027.",
+      "quote": "The country is expected to conduct more than 100 space launches in 2027.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2137863896291745999.png"
+    }
+  ]
+}

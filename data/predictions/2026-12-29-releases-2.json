@@ -1,0 +1,24 @@
+{
+  "collected_at": "2026-12-29",
+  "niche": "releases",
+  "predictions": [
+    {
+      "author": "@PokeTCGAlerts",
+      "post_url": "https://x.com/PokeTCGAlerts/status/2137982282048942565",
+      "posted_at": "2026-12-29",
+      "claim": "The final English Pokémon TCG special set of the Mega Evolution era will release on April 3, 2027.",
+      "quote": "reportedly scheduled to release on Saturday, April 3rd, 2027!",
+      "deadline": "2027-04-03",
+      "screenshot": "screenshots/2137982282048942565.png"
+    },
+    {
+      "author": "@konig0000",
+      "post_url": "https://x.com/konig0000/status/2137778092492067117",
+      "posted_at": "2026-12-29",
+      "claim": "OpenAI will release GPT-6.4 Astra by January 31, 2027.",
+      "quote": "GPT-6.4 Astra Leaks: Coming Next Month!",
+      "deadline": "2027-01-31",
+      "screenshot": "screenshots/2137778092492067117.png"
+    }
+  ]
+}
