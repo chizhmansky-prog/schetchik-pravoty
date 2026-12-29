@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T19:43:10Z",
+ "generated_at": "2026-12-29T09:38:10Z",
  "min_resolved": 3,
  "niches": [
   "crypto",
@@ -9,15 +9,15 @@
   "tech"
  ],
  "stats": {
-  "predictions": 511,
+  "predictions": 522,
   "right": 83,
   "wrong": 71,
   "late": 12,
   "unclear": 31,
-  "pending": 314,
+  "pending": 325,
   "overdue": 0,
-  "authors": 165,
-  "last_collected": "2026-12-28"
+  "authors": 167,
+  "last_collected": "2026-12-29"
  },
  "leaderboard": [
   {
@@ -924,12 +924,12 @@
    "niches": [
     "crypto"
    ],
-   "total": 10,
+   "total": 12,
    "right": 0,
    "wrong": 2,
    "late": 0,
    "unclear": 0,
-   "pending": 8,
+   "pending": 10,
    "resolved": 2,
    "accuracy": 0.0,
    "score": 0.0,
@@ -1340,12 +1340,28 @@
    "niches": [
     "crypto"
    ],
-   "total": 13,
+   "total": 14,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 13,
+   "pending": 14,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@80Level",
+   "niches": [
+    "gaming"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1724,12 +1740,12 @@
    "niches": [
     "gaming"
    ],
-   "total": 1,
+   "total": 2,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 1,
+   "pending": 2,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1788,12 +1804,12 @@
    "niches": [
     "gaming"
    ],
-   "total": 5,
+   "total": 7,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 5,
+   "pending": 7,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2255,12 +2271,12 @@
    "niches": [
     "releases"
    ],
-   "total": 1,
+   "total": 2,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 1,
+   "pending": 2,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2435,12 +2451,12 @@
     "gaming",
     "tech"
    ],
-   "total": 8,
+   "total": 9,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 8,
+   "pending": 9,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2623,16 +2639,33 @@
    "ranked": false
   },
   {
-   "author": "@wccftech",
+   "author": "@Waymo",
    "niches": [
-    "tech"
+    "releases"
    ],
-   "total": 4,
+   "total": 1,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 4,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@wccftech",
+   "niches": [
+    "gaming",
+    "tech"
+   ],
+   "total": 5,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 5,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2673,6 +2706,160 @@
   }
  ],
  "predictions": [
+  {
+   "id": "x:2137701698281877581",
+   "niche": "crypto",
+   "author": "@virtualbacon",
+   "post_url": "https://x.com/virtualbacon/status/2137701698281877581",
+   "posted_at": "2026-12-29",
+   "claim": "Bitcoin will trade above $100,000 by the end of 2027 but will not set a new all-time high before 2028.",
+   "quote": "Above 100K by the end of 2027 sounds fair to me. I don't think we get a new all time high until 2028",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2137701698281877581.png",
+   "collected_at": "2026-12-29",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137749296120574426",
+   "niche": "gaming",
+   "author": "@Genki_JPN",
+   "post_url": "https://x.com/Genki_JPN/status/2137749296120574426",
+   "posted_at": "2026-12-29",
+   "claim": "Hyrule Warriors: Age of Calamity Definitive Edition will be released on Nintendo Switch 2 on February 25, 2027.",
+   "quote": "The Nintendo Switch 2 version of 'Hyrule Warriors: Age of Calamity Definitive Edition' will be released on February 25, 2027!",
+   "deadline": "2027-02-25",
+   "screenshot": "screenshots/2137749296120574426.png",
+   "collected_at": "2026-12-29",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137739364625158570",
+   "niche": "gaming",
+   "author": "@Genki_JPN",
+   "post_url": "https://x.com/Genki_JPN/status/2137739364625158570",
+   "posted_at": "2026-12-29",
+   "claim": "Final Fantasy VII Revelation, the final part of the Remake trilogy, will be released in 2027.",
+   "quote": "2027 will be a pivotal year as we will finally deliver FF7 Revelation to everyone.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2137739364625158570.png",
+   "collected_at": "2026-12-29",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137805835254317183",
+   "niche": "gaming",
+   "author": "@80Level",
+   "post_url": "https://x.com/80Level/status/2137805835254317183",
+   "posted_at": "2026-12-29",
+   "claim": "Warhammer Age of Sigmar: Deathmaster will be released in 2027.",
+   "quote": "Warhammer Age of Sigmar: Deathmaster, coming in 2027",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2137805835254317183.png",
+   "collected_at": "2026-12-29",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137742435463602258",
+   "niche": "gaming",
+   "author": "@Stealth40k",
+   "post_url": "https://x.com/Stealth40k/status/2137742435463602258",
+   "posted_at": "2026-12-29",
+   "claim": "Final Fantasy Tactics: The Ivalice Chronicles will receive new content in 2027.",
+   "quote": "Final Fantasy Tactics: The Ivalice Chronicles will receive new content in 2027",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2137742435463602258.png",
+   "collected_at": "2026-12-29",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137656358044344370",
+   "niche": "crypto",
+   "author": "@virtualbacon",
+   "post_url": "https://x.com/virtualbacon/status/2137656358044344370",
+   "posted_at": "2026-12-28",
+   "claim": "Bitcoin's percentage gain in calendar year 2027 will be higher than its percentage gain in 2028.",
+   "quote": "I think the percentage gain in 2027 will be higher",
+   "deadline": "2028-12-31",
+   "screenshot": "screenshots/2137656358044344370.png",
+   "collected_at": "2026-12-29",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137699924787581072",
+   "niche": "crypto",
+   "author": "@3orovik",
+   "post_url": "https://x.com/3orovik/status/2137699924787581072",
+   "posted_at": "2026-12-28",
+   "claim": "Ethereum will become a multi-trillion-dollar asset (market cap of at least $2 trillion) during 2027.",
+   "quote": "ETH chart will look like this in 2027. Easily a multi trillion dollar asset",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2137699924787581072.png",
+   "collected_at": "2026-12-29",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137504665331962249",
+   "niche": "gaming",
+   "author": "@eurogamer",
+   "post_url": "https://x.com/eurogamer/status/2137504665331962249",
+   "posted_at": "2026-12-28",
+   "claim": "Kingdom Hearts 4 will finish development and launch in 2027.",
+   "quote": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2137504665331962249.png",
+   "collected_at": "2026-12-29",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137665269296406834",
+   "niche": "releases",
+   "author": "@Waymo",
+   "post_url": "https://x.com/Waymo/status/2137665269296406834",
+   "posted_at": "2026-12-28",
+   "claim": "Waymo will begin fully driverless (no human behind the wheel) operations in Philadelphia within the coming weeks.",
+   "quote": "fully autonomous in Philly: you may spot our vehicles without a human driver behind the wheel in the coming weeks",
+   "deadline": "2027-02-28",
+   "screenshot": "screenshots/2137665269296406834.png",
+   "collected_at": "2026-12-29",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137649084102279660",
+   "niche": "releases",
+   "author": "@Rivian",
+   "post_url": "https://x.com/Rivian/status/2137649084102279660",
+   "posted_at": "2026-12-28",
+   "claim": "Rivian's Point to Point (P2P) driver assistance will be widely available to Gen 2 and newer vehicles by mid-2027.",
+   "quote": "will be widely available in mid-2027",
+   "deadline": "2027-06-30",
+   "screenshot": "screenshots/2137649084102279660.png",
+   "collected_at": "2026-12-29",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137170381152850009",
+   "niche": "gaming",
+   "author": "@wccftech",
+   "post_url": "https://x.com/wccftech/status/2137170381152850009",
+   "posted_at": "2026-12-27",
+   "claim": "Naughty Dog's Intergalactic: The Heretic Prophet will be released in fall 2027.",
+   "quote": "Intergalactic: The Heretic Prophet reportedly targets fall 2027",
+   "deadline": "2027-11-30",
+   "screenshot": "screenshots/2137170381152850009.png",
+   "collected_at": "2026-12-29",
+   "status": "pending",
+   "verdict": null
+  },
   {
    "id": "x:2137517669540889029",
    "niche": "crypto",
