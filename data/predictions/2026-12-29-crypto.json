@@ -1,0 +1,33 @@
+{
+  "collected_at": "2026-12-29",
+  "niche": "crypto",
+  "predictions": [
+    {
+      "author": "@virtualbacon",
+      "post_url": "https://x.com/virtualbacon/status/2137701698281877581",
+      "posted_at": "2026-12-29",
+      "claim": "Bitcoin will trade above $100,000 by the end of 2027 but will not set a new all-time high before 2028.",
+      "quote": "Above 100K by the end of 2027 sounds fair to me. I don't think we get a new all time high until 2028",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2137701698281877581.png"
+    },
+    {
+      "author": "@virtualbacon",
+      "post_url": "https://x.com/virtualbacon/status/2137656358044344370",
+      "posted_at": "2026-12-28",
+      "claim": "Bitcoin's percentage gain in calendar year 2027 will be higher than its percentage gain in 2028.",
+      "quote": "I think the percentage gain in 2027 will be higher",
+      "deadline": "2028-12-31",
+      "screenshot": "screenshots/2137656358044344370.png"
+    },
+    {
+      "author": "@3orovik",
+      "post_url": "https://x.com/3orovik/status/2137699924787581072",
+      "posted_at": "2026-12-28",
+      "claim": "Ethereum will become a multi-trillion-dollar asset (market cap of at least $2 trillion) during 2027.",
+      "quote": "ETH chart will look like this in 2027. Easily a multi trillion dollar asset",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2137699924787581072.png"
+    }
+  ]
+}

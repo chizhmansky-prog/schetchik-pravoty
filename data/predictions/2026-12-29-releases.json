@@ -1,0 +1,24 @@
+{
+  "collected_at": "2026-12-29",
+  "niche": "releases",
+  "predictions": [
+    {
+      "author": "@Waymo",
+      "post_url": "https://x.com/Waymo/status/2137665269296406834",
+      "posted_at": "2026-12-28",
+      "claim": "Waymo will begin fully driverless (no human behind the wheel) operations in Philadelphia within the coming weeks.",
+      "quote": "fully autonomous in Philly: you may spot our vehicles without a human driver behind the wheel in the coming weeks",
+      "deadline": "2027-02-28",
+      "screenshot": "screenshots/2137665269296406834.png"
+    },
+    {
+      "author": "@Rivian",
+      "post_url": "https://x.com/Rivian/status/2137649084102279660",
+      "posted_at": "2026-12-28",
+      "claim": "Rivian's Point to Point (P2P) driver assistance will be widely available to Gen 2 and newer vehicles by mid-2027.",
+      "quote": "will be widely available in mid-2027",
+      "deadline": "2027-06-30",
+      "screenshot": "screenshots/2137649084102279660.png"
+    }
+  ]
+}
