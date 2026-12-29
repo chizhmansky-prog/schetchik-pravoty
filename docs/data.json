@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:29:05Z",
+ "generated_at": "2026-12-29T19:50:13Z",
  "min_resolved": 3,
  "niches": [
   "crypto",
@@ -9,14 +9,14 @@
   "tech"
  ],
  "stats": {
-  "predictions": 522,
+  "predictions": 530,
   "right": 83,
   "wrong": 71,
   "late": 12,
   "unclear": 31,
-  "pending": 325,
+  "pending": 333,
   "overdue": 0,
-  "authors": 167,
+  "authors": 170,
   "last_collected": "2026-12-29"
  },
  "leaderboard": [
@@ -348,12 +348,12 @@
    "niches": [
     "tech"
    ],
-   "total": 5,
+   "total": 6,
    "right": 2,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 3,
+   "pending": 4,
    "resolved": 2,
    "accuracy": 1.0,
    "score": 0.3424,
@@ -1420,12 +1420,12 @@
    "niches": [
     "crypto"
    ],
-   "total": 4,
+   "total": 5,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 4,
+   "pending": 5,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1768,6 +1768,22 @@
    "ranked": false
   },
   {
+   "author": "@Frontlinestory",
+   "niches": [
+    "tech"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@fundstrat",
    "niches": [
     "markets"
@@ -1993,6 +2009,22 @@
    "ranked": false
   },
   {
+   "author": "@konig0000",
+   "niches": [
+    "releases"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@Lost_Nostalgic",
    "niches": [
     "crypto"
@@ -2013,12 +2045,12 @@
    "niches": [
     "tech"
    ],
-   "total": 4,
+   "total": 5,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 4,
+   "pending": 5,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2158,12 +2190,12 @@
     "gaming",
     "releases"
    ],
-   "total": 6,
+   "total": 7,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 6,
+   "pending": 7,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2245,6 +2277,22 @@
    "late": 0,
    "unclear": 0,
    "pending": 6,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@PokeTCGAlerts",
+   "niches": [
+    "releases"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2660,12 +2708,12 @@
     "gaming",
     "tech"
    ],
-   "total": 5,
+   "total": 6,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 5,
+   "pending": 6,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2707,6 +2755,20 @@
  ],
  "predictions": [
   {
+   "id": "x:2137906307726549402",
+   "niche": "crypto",
+   "author": "@AshCrypto",
+   "post_url": "https://x.com/AshCrypto/status/2137906307726549402",
+   "posted_at": "2026-12-29",
+   "claim": "Ethereum will activate a security upgrade protecting validators on mainnet on January 7, 2027.",
+   "quote": "Ethereum's security upgrade on Jan 7 will protect validators",
+   "deadline": "2027-01-07",
+   "screenshot": "screenshots/2137906307726549402.png",
+   "collected_at": "2026-12-29",
+   "status": "pending",
+   "verdict": null
+  },
+  {
    "id": "x:2137701698281877581",
    "niche": "crypto",
    "author": "@virtualbacon",
@@ -2716,6 +2778,20 @@
    "quote": "Above 100K by the end of 2027 sounds fair to me. I don't think we get a new all time high until 2028",
    "deadline": "2027-12-31",
    "screenshot": "screenshots/2137701698281877581.png",
+   "collected_at": "2026-12-29",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137987015945670987",
+   "niche": "gaming",
+   "author": "@NintendoAmerica",
+   "post_url": "https://x.com/NintendoAmerica/status/2137987015945670987",
+   "posted_at": "2026-12-29",
+   "claim": "Metroid Ravenous will release on Nintendo Switch 2 on January 28, 2027.",
+   "quote": "#MetroidRavenous, coming to Nintendo Switch 2 on Jan 28.",
+   "deadline": "2027-01-28",
+   "screenshot": "screenshots/2137987015945670987.png",
    "collected_at": "2026-12-29",
    "status": "pending",
    "verdict": null
@@ -2772,6 +2848,90 @@
    "quote": "Final Fantasy Tactics: The Ivalice Chronicles will receive new content in 2027",
    "deadline": "2027-12-31",
    "screenshot": "screenshots/2137742435463602258.png",
+   "collected_at": "2026-12-29",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137982282048942565",
+   "niche": "releases",
+   "author": "@PokeTCGAlerts",
+   "post_url": "https://x.com/PokeTCGAlerts/status/2137982282048942565",
+   "posted_at": "2026-12-29",
+   "claim": "The final English Pokémon TCG special set of the Mega Evolution era will release on April 3, 2027.",
+   "quote": "reportedly scheduled to release on Saturday, April 3rd, 2027!",
+   "deadline": "2027-04-03",
+   "screenshot": "screenshots/2137982282048942565.png",
+   "collected_at": "2026-12-29",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137778092492067117",
+   "niche": "releases",
+   "author": "@konig0000",
+   "post_url": "https://x.com/konig0000/status/2137778092492067117",
+   "posted_at": "2026-12-29",
+   "claim": "OpenAI will release GPT-6.4 Astra by January 31, 2027.",
+   "quote": "GPT-6.4 Astra Leaks: Coming Next Month!",
+   "deadline": "2027-01-31",
+   "screenshot": "screenshots/2137778092492067117.png",
+   "collected_at": "2026-12-29",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137988781169049832",
+   "niche": "tech",
+   "author": "@NotATeslaApp",
+   "post_url": "https://x.com/NotATeslaApp/status/2137988781169049832",
+   "posted_at": "2026-12-29",
+   "claim": "Tesla will start rolling out FSD v15.2.1 (at least to early access testers) before January 1, 2027.",
+   "quote": "Lead FSD engineer Phil Duan says v15.2.1 is finalized ... arriving before the new year.",
+   "deadline": "2026-12-31",
+   "screenshot": "screenshots/2137988781169049832.png",
+   "collected_at": "2026-12-29",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137882700610748818",
+   "niche": "tech",
+   "author": "@MacRumors",
+   "post_url": "https://x.com/MacRumors/status/2137882700610748818",
+   "posted_at": "2026-12-29",
+   "claim": "Apple will launch the Ethernet Wall Mount for HomeView on January 15, 2027.",
+   "quote": "Apple HomeView's Ethernet Wall Mount Set to Launch on January 15",
+   "deadline": "2027-01-15",
+   "screenshot": "screenshots/2137882700610748818.png",
+   "collected_at": "2026-12-29",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137867476159357169",
+   "niche": "tech",
+   "author": "@wccftech",
+   "post_url": "https://x.com/wccftech/status/2137867476159357169",
+   "posted_at": "2026-12-29",
+   "claim": "Intel will ship \"Explorer Island\" chips based on the Xe5 GPU architecture on the 18A-P process by the end of 2028.",
+   "quote": "Intel's Xe5 GPU architecture will reportedly power \"Explorer Island\" chips on 18A-P around 2028",
+   "deadline": "2028-12-31",
+   "screenshot": "screenshots/2137867476159357169.png",
+   "collected_at": "2026-12-29",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137863896291745999",
+   "niche": "tech",
+   "author": "@Frontlinestory",
+   "post_url": "https://x.com/Frontlinestory/status/2137863896291745999",
+   "posted_at": "2026-12-29",
+   "claim": "China will conduct more than 100 space launches in calendar year 2027.",
+   "quote": "The country is expected to conduct more than 100 space launches in 2027.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2137863896291745999.png",
    "collected_at": "2026-12-29",
    "status": "pending",
    "verdict": null
