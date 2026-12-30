@@ -1,0 +1,51 @@
+{
+  "collected_at": "2026-12-30",
+  "niche": "tech",
+  "predictions": [
+    {
+      "author": "@teortaxesTex",
+      "post_url": "https://x.com/teortaxesTex/status/2138318123669553211",
+      "posted_at": "2026-12-30",
+      "claim": "DeepSeek will release its first-party chips by December 31, 2028.",
+      "quote": "By 2028 we'll see their first party chips.",
+      "deadline": "2028-12-31",
+      "screenshot": "screenshots/2138318123669553211.png"
+    },
+    {
+      "author": "@VraserX",
+      "post_url": "https://x.com/VraserX/status/2138182037974421905",
+      "posted_at": "2026-12-30",
+      "claim": "A GPT-6.3 or Fable 5.2 class model will be runnable on a regular desktop by June 30, 2028.",
+      "quote": "We will definitely be able to run a GPT-6.3 or Fable 5.2 class model on a regular desktop in 18 months or less.",
+      "deadline": "2028-06-30",
+      "screenshot": "screenshots/2138182037974421905.png"
+    },
+    {
+      "author": "@VraserX",
+      "post_url": "https://x.com/VraserX/status/2138025516313481386",
+      "posted_at": "2026-12-29",
+      "claim": "OpenAI will go public by June 30, 2027.",
+      "quote": "The FT says OpenAI is aiming to go public in the first half of 2027.",
+      "deadline": "2027-06-30",
+      "screenshot": "screenshots/2138025516313481386.png"
+    },
+    {
+      "author": "@kimmonismus",
+      "post_url": "https://x.com/kimmonismus/status/2138241867539988566",
+      "posted_at": "2026-12-30",
+      "claim": "AI will be able to perform most computer-based knowledge work by August 31, 2027.",
+      "quote": "AI can perform most computer-based knowledge work by August 2027.",
+      "deadline": "2027-08-31",
+      "screenshot": "screenshots/2138241867539988566.png"
+    },
+    {
+      "author": "@UniverseIce",
+      "post_url": "https://x.com/UniverseIce/status/2137903438612795397",
+      "posted_at": "2026-12-29",
+      "claim": "Samsung Display's M17 OLED panels for the 20th-anniversary iPhone will receive final approval for mass production by June 30, 2027.",
+      "quote": "final panel approval for mass production is expected in May or June 2027.",
+      "deadline": "2027-06-30",
+      "screenshot": "screenshots/2137903438612795397.png"
+    }
+  ]
+}

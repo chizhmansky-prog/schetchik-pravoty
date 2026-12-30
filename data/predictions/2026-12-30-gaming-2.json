@@ -1,0 +1,60 @@
+{
+  "collected_at": "2026-12-30",
+  "niche": "gaming",
+  "predictions": [
+    {
+      "author": "@GoNintendoTweet",
+      "post_url": "https://x.com/GoNintendoTweet/status/2138342595654766802",
+      "posted_at": "2026-12-30",
+      "claim": "Hank: Drowning On Dry Land will release on Nintendo Switch 2 on January 15, 2027.",
+      "quote": "\"Hank: Drowning On Dry Land\" coming to Switch 2 Jan. 15th, 2027",
+      "deadline": "2027-01-15",
+      "screenshot": "screenshots/2138342595654766802.png"
+    },
+    {
+      "author": "@InsiderGamingIG",
+      "post_url": "https://x.com/InsiderGamingIG/status/2138259248572227738",
+      "posted_at": "2026-12-30",
+      "claim": "STALKER 2 will receive its second DLC during 2027.",
+      "quote": "STALKER 2's Second DLC Teased With 2027 Window",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2138259248572227738.png"
+    },
+    {
+      "author": "@NoisyPixelNews",
+      "post_url": "https://x.com/NoisyPixelNews/status/2138279236687548813",
+      "posted_at": "2026-12-30",
+      "claim": "TSURUGIHIME will launch in early access during 2027.",
+      "quote": "TSURUGIHIME Early Access Delayed to 2027",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2138279236687548813.png"
+    },
+    {
+      "author": "@Stealth40k",
+      "post_url": "https://x.com/Stealth40k/status/2138250841312121160",
+      "posted_at": "2026-12-30",
+      "claim": "Tifa will become a playable character in Street Fighter VI on January 26, 2027.",
+      "quote": "Tifa will be joining Street Fighter VI as a playable character on January 26th",
+      "deadline": "2027-01-26",
+      "screenshot": "screenshots/2138250841312121160.png"
+    },
+    {
+      "author": "@IGN",
+      "post_url": "https://x.com/IGN/status/2138228626755576112",
+      "posted_at": "2026-12-30",
+      "claim": "Warhammer 40,000: Dark Heresy will release on February 25, 2027.",
+      "quote": "Warhammer 40,000: Dark Heresy is delayed a month, from January 28 to February 25.",
+      "deadline": "2027-02-25",
+      "screenshot": "screenshots/2138228626755576112.png"
+    },
+    {
+      "author": "@XBOX",
+      "post_url": "https://x.com/XBOX/status/2137958435996282928",
+      "posted_at": "2026-12-29",
+      "claim": "The Xbox Wireless Controller Lunar New Year Special Edition will release on January 26, 2027.",
+      "quote": "The XBOX Wireless Controller Lunar New Year Special Edition drops January 26!",
+      "deadline": "2027-01-26",
+      "screenshot": "screenshots/2137958435996282928.png"
+    }
+  ]
+}

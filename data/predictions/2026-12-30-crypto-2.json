@@ -1,0 +1,51 @@
+{
+  "collected_at": "2026-12-30",
+  "niche": "crypto",
+  "predictions": [
+    {
+      "author": "@King0ftheCharts",
+      "post_url": "https://x.com/King0ftheCharts/status/2138357282555789794",
+      "posted_at": "2026-12-30",
+      "claim": "Bitcoin will fall to new lows during 2027.",
+      "quote": "New BTC Lows Coming in 2027",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2138357282555789794.png"
+    },
+    {
+      "author": "@cryptorover",
+      "post_url": "https://x.com/cryptorover/status/2138298925790417172",
+      "posted_at": "2026-12-30",
+      "claim": "New York's newly adopted stablecoin regulations will take effect on January 18, 2027.",
+      "quote": "New York officially adopts new stablecoin regulations to align with the GENIUS Act, effective January 18, 2027.",
+      "deadline": "2027-01-18",
+      "screenshot": "screenshots/2138298925790417172.png"
+    },
+    {
+      "author": "@cryptorover",
+      "post_url": "https://x.com/cryptorover/status/2137902281014104428",
+      "posted_at": "2026-12-29",
+      "claim": "The Ethereum Foundation will introduce quantum-resistant signatures for validators by March 31, 2027.",
+      "quote": "Ethereum Foundation expects to introduce quantum-resistant signatures for validators in Q1 2027.",
+      "deadline": "2027-03-31",
+      "screenshot": "screenshots/2137902281014104428.png"
+    },
+    {
+      "author": "@cryptorover",
+      "post_url": "https://x.com/cryptorover/status/2137922008113627187",
+      "posted_at": "2026-12-29",
+      "claim": "The Solana project SX3 will launch on January 1, 2027.",
+      "quote": "An interesting Solana project launching on January 1st. $SX3",
+      "deadline": "2027-01-01",
+      "screenshot": "screenshots/2137922008113627187.png"
+    },
+    {
+      "author": "@cryptorover",
+      "post_url": "https://x.com/cryptorover/status/2138247556509651274",
+      "posted_at": "2026-12-30",
+      "claim": "BNB Chain will test an emergency rollout of quantum-resistant security measures during 2027.",
+      "quote": "BNB Chain plans to test an emergency rollout of quantum-resistant security measures in 2027.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2138247556509651274.png"
+    }
+  ]
+}

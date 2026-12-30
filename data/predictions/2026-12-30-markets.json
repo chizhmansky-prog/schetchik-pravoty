@@ -1,0 +1,42 @@
+{
+  "collected_at": "2026-12-30",
+  "niche": "markets",
+  "predictions": [
+    {
+      "author": "@unusual_whales",
+      "post_url": "https://x.com/unusual_whales/status/2137971157500297459",
+      "posted_at": "2026-12-29",
+      "claim": "AI companies will generate about two-thirds of all US earnings growth in 2027 (Vanguard forecast).",
+      "quote": "Vanguard expects the AI complex to generate about two-thirds of all US earnings growth next year.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2137971157500297459.png"
+    },
+    {
+      "author": "@unusual_whales",
+      "post_url": "https://x.com/unusual_whales/status/2137678028683813234",
+      "posted_at": "2026-12-28",
+      "claim": "US single-family home construction will decline further in 2027, according to the home builders' trade group.",
+      "quote": "the builders' trade group now expects single-family construction to shrink further in 2027.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2137678028683813234.png"
+    },
+    {
+      "author": "@KobeissiLetter",
+      "post_url": "https://x.com/KobeissiLetter/status/2138353830999851290",
+      "posted_at": "2026-12-30",
+      "claim": "The Federal Reserve will raise interest rates further during 2027, in line with what almost all Fed officials expect.",
+      "quote": "\"almost all\" Fed officials believe further interest rate hikes will likely be appropriate in 2027.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2138353830999851290.png"
+    },
+    {
+      "author": "@SawyerMerritt",
+      "post_url": "https://x.com/SawyerMerritt/status/2138038746713080271",
+      "posted_at": "2026-12-29",
+      "claim": "Tesla will deliver approximately 481,871 vehicles in Q4 2026, ending December 31, 2026 (analyst consensus).",
+      "quote": "Analysts expect @Tesla to deliver 481,871 vehicles in Q4 2026",
+      "deadline": "2026-12-31",
+      "screenshot": "screenshots/2138038746713080271.png"
+    }
+  ]
+}
