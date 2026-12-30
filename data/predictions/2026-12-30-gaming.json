@@ -1,0 +1,33 @@
+{
+  "collected_at": "2026-12-30",
+  "niche": "gaming",
+  "predictions": [
+    {
+      "author": "@eurogamer",
+      "post_url": "https://x.com/eurogamer/status/2137919095873958260",
+      "posted_at": "2026-12-29",
+      "claim": "Kingdom Hearts 4 will launch in 2027.",
+      "quote": "Kingdom Hearts 4 co-director Tai Yasue has confirmed that 2027 will be the year the hugely anticipated game will finally launch.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2137919095873958260.png"
+    },
+    {
+      "author": "@Stealth40k",
+      "post_url": "https://x.com/Stealth40k/status/2137892497137308080",
+      "posted_at": "2026-12-29",
+      "claim": "Hyrule Warriors: Age of Calamity will release on Nintendo Switch 2 on February 25, 2027.",
+      "quote": "The Nintendo Switch 2 version of Hyrule Warriors: Age of Calamity will release on February 25, 2027",
+      "deadline": "2027-02-25",
+      "screenshot": "screenshots/2137892497137308080.png"
+    },
+    {
+      "author": "@Genki_JPN",
+      "post_url": "https://x.com/Genki_JPN/status/2137735428480667838",
+      "posted_at": "2026-12-29",
+      "claim": "Square Enix will reveal new content for Final Fantasy Tactics: The Ivalice Chronicles during 2027.",
+      "quote": "Director Kazutoyo Maehiro says they will reveal some new content for the game in 2027!",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2137735428480667838.png"
+    }
+  ]
+}
