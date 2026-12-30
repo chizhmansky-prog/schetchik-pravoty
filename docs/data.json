@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T19:50:13Z",
+ "generated_at": "2026-12-30T09:36:42Z",
  "min_resolved": 3,
  "niches": [
   "crypto",
@@ -9,15 +9,15 @@
   "tech"
  ],
  "stats": {
-  "predictions": 530,
+  "predictions": 534,
   "right": 83,
   "wrong": 71,
   "late": 12,
   "unclear": 31,
-  "pending": 333,
+  "pending": 337,
   "overdue": 0,
   "authors": 170,
-  "last_collected": "2026-12-29"
+  "last_collected": "2026-12-30"
  },
  "leaderboard": [
   {
@@ -1340,12 +1340,12 @@
    "niches": [
     "crypto"
    ],
-   "total": 14,
+   "total": 15,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 14,
+   "pending": 15,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1740,12 +1740,12 @@
    "niches": [
     "gaming"
    ],
-   "total": 2,
+   "total": 3,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 2,
+   "pending": 3,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1820,12 +1820,12 @@
    "niches": [
     "gaming"
    ],
-   "total": 7,
+   "total": 8,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 7,
+   "pending": 8,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2499,12 +2499,12 @@
     "gaming",
     "tech"
    ],
-   "total": 9,
+   "total": 10,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 9,
+   "pending": 10,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2754,6 +2754,62 @@
   }
  ],
  "predictions": [
+  {
+   "id": "x:2137981895207981247",
+   "niche": "crypto",
+   "author": "@3orovik",
+   "post_url": "https://x.com/3orovik/status/2137981895207981247",
+   "posted_at": "2026-12-29",
+   "claim": "Bitcoin will reach $150,000 at some point during 2027.",
+   "quote": "My 2027 predictions: - Bitcoin pumps to $150,000",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2137981895207981247.png",
+   "collected_at": "2026-12-30",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137919095873958260",
+   "niche": "gaming",
+   "author": "@eurogamer",
+   "post_url": "https://x.com/eurogamer/status/2137919095873958260",
+   "posted_at": "2026-12-29",
+   "claim": "Kingdom Hearts 4 will launch in 2027.",
+   "quote": "Kingdom Hearts 4 co-director Tai Yasue has confirmed that 2027 will be the year the hugely anticipated game will finally launch.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2137919095873958260.png",
+   "collected_at": "2026-12-30",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137892497137308080",
+   "niche": "gaming",
+   "author": "@Stealth40k",
+   "post_url": "https://x.com/Stealth40k/status/2137892497137308080",
+   "posted_at": "2026-12-29",
+   "claim": "Hyrule Warriors: Age of Calamity will release on Nintendo Switch 2 on February 25, 2027.",
+   "quote": "The Nintendo Switch 2 version of Hyrule Warriors: Age of Calamity will release on February 25, 2027",
+   "deadline": "2027-02-25",
+   "screenshot": "screenshots/2137892497137308080.png",
+   "collected_at": "2026-12-30",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2137735428480667838",
+   "niche": "gaming",
+   "author": "@Genki_JPN",
+   "post_url": "https://x.com/Genki_JPN/status/2137735428480667838",
+   "posted_at": "2026-12-29",
+   "claim": "Square Enix will reveal new content for Final Fantasy Tactics: The Ivalice Chronicles during 2027.",
+   "quote": "Director Kazutoyo Maehiro says they will reveal some new content for the game in 2027!",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2137735428480667838.png",
+   "collected_at": "2026-12-30",
+   "status": "pending",
+   "verdict": null
+  },
   {
    "id": "x:2137906307726549402",
    "niche": "crypto",
