@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T19:54:53Z",
+ "generated_at": "2026-12-31T09:38:01Z",
  "min_resolved": 3,
  "niches": [
   "crypto",
@@ -9,15 +9,15 @@
   "tech"
  ],
  "stats": {
-  "predictions": 554,
+  "predictions": 555,
   "right": 83,
   "wrong": 71,
   "late": 12,
   "unclear": 31,
-  "pending": 357,
+  "pending": 358,
   "overdue": 0,
   "authors": 172,
-  "last_collected": "2026-12-30"
+  "last_collected": "2026-12-31"
  },
  "leaderboard": [
   {
@@ -1052,12 +1052,12 @@
    "niches": [
     "markets"
    ],
-   "total": 1,
+   "total": 2,
    "right": 0,
    "wrong": 1,
    "late": 0,
    "unclear": 0,
-   "pending": 0,
+   "pending": 1,
    "resolved": 1,
    "accuracy": 0.0,
    "score": 0.0,
@@ -2786,6 +2786,20 @@
   }
  ],
  "predictions": [
+  {
+   "id": "x:2138368942515376141",
+   "niche": "markets",
+   "author": "@elerianm",
+   "post_url": "https://x.com/elerianm/status/2138368942515376141",
+   "posted_at": "2026-12-30",
+   "claim": "The Federal Reserve will raise its policy interest rate at its January 2027 FOMC meeting (by January 31, 2027).",
+   "quote": "Virtually nothing in the text suggests the Fed will refrain from hiking in January.",
+   "deadline": "2027-01-31",
+   "screenshot": "screenshots/2138368942515376141.png",
+   "collected_at": "2026-12-31",
+   "status": "pending",
+   "verdict": null
+  },
   {
    "id": "x:2138357282555789794",
    "niche": "crypto",
