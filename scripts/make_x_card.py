@@ -365,7 +365,12 @@ def build_author_html(data: dict, handle: str) -> str:
         if p.get("verdict") and p["verdict"].get("note"):
             note = truncate(p["verdict"]["note"], 108)
         else:
-            note = "Awaiting deadline" if st in ("pending", "overdue") else "—"
+            if st == "overdue":
+                note = "Deadline passed; awaiting verdict"
+            elif st == "pending":
+                note = "Awaiting deadline"
+            else:
+                note = "—"
         rows_html.append(
             f"<tr>"
             f"<td class='center' style='width:96px'><span class='pill {pill_cls}'>{esc(st_label)}</span></td>"
