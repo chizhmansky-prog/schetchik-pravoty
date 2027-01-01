@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T19:37:23Z",
+ "generated_at": "2027-01-01T09:40:06Z",
  "min_resolved": 3,
  "niches": [
   "crypto",
@@ -9,15 +9,15 @@
   "tech"
  ],
  "stats": {
-  "predictions": 557,
+  "predictions": 561,
   "right": 83,
-  "wrong": 71,
+  "wrong": 80,
   "late": 12,
   "unclear": 31,
-  "pending": 360,
-  "overdue": 0,
-  "authors": 172,
-  "last_collected": "2026-12-31"
+  "pending": 274,
+  "overdue": 81,
+  "authors": 173,
+  "last_collected": "2027-01-01"
  },
  "leaderboard": [
   {
@@ -220,31 +220,15 @@
     "releases",
     "tech"
    ],
-   "total": 22,
+   "total": 23,
    "right": 2,
    "wrong": 6,
    "late": 1,
    "unclear": 2,
-   "pending": 11,
+   "pending": 12,
    "resolved": 9,
    "accuracy": 0.222,
    "score": 0.0632,
-   "ranked": true
-  },
-  {
-   "author": "@100trillionUSD",
-   "niches": [
-    "crypto"
-   ],
-   "total": 4,
-   "right": 1,
-   "wrong": 2,
-   "late": 0,
-   "unclear": 0,
-   "pending": 1,
-   "resolved": 3,
-   "accuracy": 0.333,
-   "score": 0.0615,
    "ranked": true
   },
   {
@@ -309,6 +293,22 @@
    "resolved": 3,
    "accuracy": 0.333,
    "score": 0.0615,
+   "ranked": true
+  },
+  {
+   "author": "@100trillionUSD",
+   "niches": [
+    "crypto"
+   ],
+   "total": 4,
+   "right": 1,
+   "wrong": 3,
+   "late": 0,
+   "unclear": 0,
+   "pending": 0,
+   "resolved": 4,
+   "accuracy": 0.25,
+   "score": 0.0456,
    "ranked": true
   },
   {
@@ -530,22 +530,6 @@
    "late": 0,
    "unclear": 0,
    "pending": 0,
-   "resolved": 1,
-   "accuracy": 1.0,
-   "score": 0.2065,
-   "ranked": false
-  },
-  {
-   "author": "@Matt_Hougan",
-   "niches": [
-    "crypto"
-   ],
-   "total": 2,
-   "right": 1,
-   "wrong": 0,
-   "late": 0,
-   "unclear": 0,
-   "pending": 1,
    "resolved": 1,
    "accuracy": 1.0,
    "score": 0.2065,
@@ -776,6 +760,22 @@
    "ranked": false
   },
   {
+   "author": "@Matt_Hougan",
+   "niches": [
+    "crypto"
+   ],
+   "total": 2,
+   "right": 1,
+   "wrong": 1,
+   "late": 0,
+   "unclear": 0,
+   "pending": 0,
+   "resolved": 2,
+   "accuracy": 0.5,
+   "score": 0.0945,
+   "ranked": false
+  },
+  {
    "author": "@nextbigfuture",
    "niches": [
     "tech"
@@ -856,6 +856,22 @@
    "ranked": false
   },
   {
+   "author": "@Bitwise",
+   "niches": [
+    "crypto"
+   ],
+   "total": 6,
+   "right": 0,
+   "wrong": 2,
+   "late": 0,
+   "unclear": 0,
+   "pending": 4,
+   "resolved": 2,
+   "accuracy": 0.0,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@DeryaTR_",
    "niches": [
     "tech"
@@ -904,6 +920,22 @@
    "ranked": false
   },
   {
+   "author": "@TimDraper",
+   "niches": [
+    "crypto"
+   ],
+   "total": 2,
+   "right": 0,
+   "wrong": 2,
+   "late": 0,
+   "unclear": 0,
+   "pending": 0,
+   "resolved": 2,
+   "accuracy": 0.0,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@vaneck_us",
    "niches": [
     "crypto"
@@ -931,6 +963,22 @@
    "unclear": 0,
    "pending": 10,
    "resolved": 2,
+   "accuracy": 0.0,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@3orovik",
+   "niches": [
+    "crypto"
+   ],
+   "total": 16,
+   "right": 0,
+   "wrong": 1,
+   "late": 0,
+   "unclear": 0,
+   "pending": 15,
+   "resolved": 1,
    "accuracy": 0.0,
    "score": 0.0,
    "ranked": false
@@ -968,16 +1016,16 @@
    "ranked": false
   },
   {
-   "author": "@Bitwise",
+   "author": "@AshCrypto",
    "niches": [
     "crypto"
    ],
-   "total": 6,
+   "total": 5,
    "right": 0,
    "wrong": 1,
    "late": 0,
    "unclear": 0,
-   "pending": 5,
+   "pending": 4,
    "resolved": 1,
    "accuracy": 0.0,
    "score": 0.0,
@@ -1033,6 +1081,22 @@
   },
   {
    "author": "@DreadBong0",
+   "niches": [
+    "crypto"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 1,
+   "late": 0,
+   "unclear": 0,
+   "pending": 0,
+   "resolved": 1,
+   "accuracy": 0.0,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@DrWhaleReal",
    "niches": [
     "crypto"
    ],
@@ -1224,6 +1288,22 @@
    "ranked": false
   },
   {
+   "author": "@sminston_with",
+   "niches": [
+    "crypto"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 1,
+   "late": 0,
+   "unclear": 0,
+   "pending": 0,
+   "resolved": 1,
+   "accuracy": 0.0,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@Tesla",
    "niches": [
     "releases"
@@ -1272,7 +1352,7 @@
    "ranked": false
   },
   {
-   "author": "@TimDraper",
+   "author": "@TheRealPlanC",
    "niches": [
     "crypto"
    ],
@@ -1336,22 +1416,6 @@
    "ranked": false
   },
   {
-   "author": "@3orovik",
-   "niches": [
-    "crypto"
-   ],
-   "total": 16,
-   "right": 0,
-   "wrong": 0,
-   "late": 0,
-   "unclear": 0,
-   "pending": 16,
-   "resolved": 0,
-   "accuracy": null,
-   "score": 0.0,
-   "ranked": false
-  },
-  {
    "author": "@80Level",
    "niches": [
     "gaming"
@@ -1410,22 +1474,6 @@
    "late": 0,
    "unclear": 1,
    "pending": 0,
-   "resolved": 0,
-   "accuracy": null,
-   "score": 0.0,
-   "ranked": false
-  },
-  {
-   "author": "@AshCrypto",
-   "niches": [
-    "crypto"
-   ],
-   "total": 5,
-   "right": 0,
-   "wrong": 0,
-   "late": 0,
-   "unclear": 0,
-   "pending": 5,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1704,22 +1752,6 @@
    "ranked": false
   },
   {
-   "author": "@DrWhaleReal",
-   "niches": [
-    "crypto"
-   ],
-   "total": 1,
-   "right": 0,
-   "wrong": 0,
-   "late": 0,
-   "unclear": 0,
-   "pending": 1,
-   "resolved": 0,
-   "accuracy": null,
-   "score": 0.0,
-   "ranked": false
-  },
-  {
    "author": "@Erdayastronaut",
    "niches": [
     "tech"
@@ -1884,12 +1916,12 @@
    "niches": [
     "gaming"
    ],
-   "total": 1,
+   "total": 2,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 1,
+   "pending": 2,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2163,6 +2195,22 @@
    "late": 0,
    "unclear": 0,
    "pending": 2,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@NextGenPlayer",
+   "niches": [
+    "gaming"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2466,28 +2514,12 @@
    "niches": [
     "gaming"
    ],
-   "total": 3,
+   "total": 4,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 3,
-   "resolved": 0,
-   "accuracy": null,
-   "score": 0.0,
-   "ranked": false
-  },
-  {
-   "author": "@sminston_with",
-   "niches": [
-    "crypto"
-   ],
-   "total": 1,
-   "right": 0,
-   "wrong": 0,
-   "late": 0,
-   "unclear": 0,
-   "pending": 1,
+   "pending": 4,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2601,22 +2633,6 @@
    "late": 0,
    "unclear": 1,
    "pending": 1,
-   "resolved": 0,
-   "accuracy": null,
-   "score": 0.0,
-   "ranked": false
-  },
-  {
-   "author": "@TheRealPlanC",
-   "niches": [
-    "crypto"
-   ],
-   "total": 2,
-   "right": 0,
-   "wrong": 0,
-   "late": 0,
-   "unclear": 0,
-   "pending": 2,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2786,6 +2802,62 @@
   }
  ],
  "predictions": [
+  {
+   "id": "x:2138808228427468935",
+   "niche": "gaming",
+   "author": "@NextGenPlayer",
+   "post_url": "https://x.com/NextGenPlayer/status/2138808228427468935",
+   "posted_at": "2027-01-01",
+   "claim": "Naughty Dog's Intergalactic: The Heretic Prophet will be released on PS5 in 2027 (by December 31, 2027).",
+   "quote": "Intergalactic releases in 2027 on PS5, Neil Druckmann just teased on Instagram",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2138808228427468935.png",
+   "collected_at": "2027-01-01",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2138717585801654362",
+   "niche": "gaming",
+   "author": "@GoNintendoTweet",
+   "post_url": "https://x.com/GoNintendoTweet/status/2138717585801654362",
+   "posted_at": "2026-12-31",
+   "claim": "Splash Girls, officially delayed to 2027, will be released in 2027 (by December 31, 2027).",
+   "quote": "Splash Girls has been officially delayed to 2027",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2138717585801654362.png",
+   "collected_at": "2027-01-01",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2138752343663407202",
+   "niche": "gaming",
+   "author": "@shinobi602",
+   "post_url": "https://x.com/shinobi602/status/2138752343663407202",
+   "posted_at": "2026-12-31",
+   "claim": "Alien: Isolation 2 will not be released in 2027 (i.e. no release by December 31, 2027).",
+   "quote": "Alien Isolation 2 too but there's no way that's coming next year.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2138752343663407202.png",
+   "collected_at": "2027-01-01",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2138763675439968460",
+   "niche": "tech",
+   "author": "@elonmusk",
+   "post_url": "https://x.com/elonmusk/status/2138763675439968460",
+   "posted_at": "2026-12-31",
+   "claim": "Tesla's Optimus robot will be able to play football (soccer) at an elite FIFA level by about the end of 2027.",
+   "quote": "Optimus will probably be able to play at FIFA elite level within a year or so",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2138763675439968460.png",
+   "collected_at": "2027-01-01",
+   "status": "pending",
+   "verdict": null
+  },
   {
    "id": "x:2138703350954602570",
    "niche": "crypto",
@@ -3119,7 +3191,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2138038746713080271.png",
    "collected_at": "2026-12-30",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -3301,7 +3373,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2137988781169049832.png",
    "collected_at": "2026-12-29",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -4884,7 +4956,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2134615764598432213.png",
    "collected_at": "2026-12-20",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -5038,7 +5110,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2133365340491198881.png",
    "collected_at": "2026-12-20",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -5234,7 +5306,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2132969721830195259.png",
    "collected_at": "2026-12-20",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -5248,7 +5320,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2132882986622476537.png",
    "collected_at": "2026-12-20",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -5967,7 +6039,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2121481731219784015.png",
    "collected_at": "2026-12-20",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -6084,7 +6156,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2094524505926283428.png",
    "collected_at": "2026-12-20",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -6131,7 +6203,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2080672874675703958.png",
    "collected_at": "2026-12-20",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -7368,7 +7440,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2121423916006617237.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -7396,7 +7468,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2120682002521202844.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -7410,7 +7482,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2120696620543271028.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -7424,7 +7496,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2120651969249399160.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -7466,7 +7538,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2118466559350026386.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -7564,7 +7636,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2111026421799801270.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -7578,7 +7650,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2110940827744956792.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -7718,7 +7790,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2098178689024544972.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -7746,7 +7818,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2097748099708162324.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -7774,7 +7846,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2096633797764637042.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -7802,7 +7874,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2095872860631744590.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -7858,8 +7930,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2094722483182006757.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
-   "verdict": null
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2027-01-01",
+    "evidence_url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since=1767139200",
+    "note": "Bitcoin ended 2026 near $49.3K, well below the $120K target; BTC peaked at about $97.9K (Kraken daily high, Jan 14, 2026) and closed 2026 at about $49.3K, down from about $87.5K at the end of 2025."
+   }
   },
   {
    "id": "x:2094503937327894902",
@@ -7872,8 +7949,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2094503937327894902.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
-   "verdict": null
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2027-01-01",
+    "evidence_url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since=1767139200",
+    "note": "Bitcoin ended 2026 near $49.3K, well below the $100K target; BTC peaked at about $97.9K (Kraken daily high, Jan 14, 2026) and closed 2026 at about $49.3K, down from about $87.5K at the end of 2025."
+   }
   },
   {
    "id": "x:2093862548776902970",
@@ -7886,7 +7968,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2093862548776902970.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -7928,7 +8010,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2092371719835009030.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -7942,7 +8024,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2091330461490405762.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -7956,7 +8038,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2088571374205878348.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -7970,7 +8052,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2087567673647419767.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -7984,7 +8066,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2086324447410115022.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8012,7 +8094,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2079758604656316619.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8026,7 +8108,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2076727753924337706.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8082,7 +8164,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2061280132422361524.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8096,7 +8178,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2057275376783814986.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8110,7 +8192,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2053847747389014086.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8124,7 +8206,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2052825916183830705.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8152,7 +8234,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2051712850154914027.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8166,8 +8248,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2049145412280352972.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
-   "verdict": null
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2027-01-01",
+    "evidence_url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since=1767139200",
+    "note": "Bitcoin never reached $150K in 2026; BTC peaked at about $97.9K (Kraken daily high, Jan 14, 2026) and closed 2026 at about $49.3K, down from about $87.5K at the end of 2025."
+   }
   },
   {
    "id": "x:2046840814928900601",
@@ -8180,7 +8267,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2046840814928900601.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8194,7 +8281,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2042397240409387278.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8208,7 +8295,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2041731132929273962.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8222,7 +8309,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2041338736936464488.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8264,7 +8351,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2032056117983850795.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8278,7 +8365,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2031795637017329788.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8306,7 +8393,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2023067727846580631.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8320,7 +8407,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2021564550638657753.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8334,7 +8421,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2021635487711309959.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8348,7 +8435,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2020102742765920754.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8362,7 +8449,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2019781249557201305.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8390,7 +8477,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2017664766588649661.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8404,7 +8491,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2017011843986845733.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8432,7 +8519,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2016486310521827630.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8460,7 +8547,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2011485928041431054.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8474,8 +8561,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2009043285709627819.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
-   "verdict": null
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2027-01-01",
+    "evidence_url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since=1767139200",
+    "note": "Bitcoin never reached $250K in 2026; BTC peaked at about $97.9K (Kraken daily high, Jan 14, 2026) and closed 2026 at about $49.3K, down from about $87.5K at the end of 2025."
+   }
   },
   {
    "id": "x:2006964954537324797",
@@ -8488,7 +8580,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2006964954537324797.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8502,7 +8594,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2006904112311578875.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8516,7 +8608,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2006774538990715280.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8530,8 +8622,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2006491744079327264.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
-   "verdict": null
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2027-01-01",
+    "evidence_url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since=1767139200",
+    "note": "Bitcoin never reached the $200K–$300K zone in 2026; BTC peaked at about $97.9K (Kraken daily high, Jan 14, 2026) and closed 2026 at about $49.3K, down from about $87.5K at the end of 2025."
+   }
   },
   {
    "id": "x:2006513491105165411",
@@ -8544,7 +8641,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2006513491105165411.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8558,7 +8655,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2006375104994009497.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8591,7 +8688,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2005670898335121598.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8605,7 +8702,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2005134111443484942.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8619,7 +8716,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2004999668888129980.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8633,7 +8730,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2003586548642804186.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8647,7 +8744,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2002480875997626375.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8661,7 +8758,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2002106686878986280.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8675,7 +8772,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2002106694898446416.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8689,8 +8786,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2001307137541083543.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
-   "verdict": null
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2027-01-01",
+    "evidence_url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+    "note": "U.S. spot Bitcoin ETFs had net outflows of about $7B in 2026, so ETFs did not buy more than 100% of new BTC supply."
+   }
   },
   {
    "id": "x:2001307177084957053",
@@ -8703,7 +8805,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2001307177084957053.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8717,7 +8819,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2001307122055651734.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8731,7 +8833,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2001307159447892002.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8745,7 +8847,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2000636673466782004.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8759,7 +8861,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2000703406487527461.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8830,7 +8932,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/1993008241903821125.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8863,7 +8965,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/1991942892232040600.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8896,7 +8998,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/1990812815385399304.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -8929,7 +9031,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/1990449859321888935.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -9000,8 +9102,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/1987318030754283661.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
-   "verdict": null
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2027-01-01",
+    "evidence_url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since=1767139200",
+    "note": "The 2026 yearly candle closed red: BTC peaked at about $97.9K (Kraken daily high, Jan 14, 2026) and closed 2026 at about $49.3K, down from about $87.5K at the end of 2025."
+   }
   },
   {
    "id": "x:1986557983745077358",
@@ -9014,7 +9121,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/1986557983745077358.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -9061,7 +9168,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/1985345831952871710.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -9208,7 +9315,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/1983680121577074866.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -9298,7 +9405,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/1979852849384444347.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -9369,7 +9476,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/1975262861346951212.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -9459,8 +9566,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/1968771199984370072.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
-   "verdict": null
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2027-01-01",
+    "evidence_url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since=1767139200",
+    "note": "Bitcoin never got above $250K in 2026; BTC peaked at about $97.9K (Kraken daily high, Jan 14, 2026) and closed 2026 at about $49.3K, down from about $87.5K at the end of 2025."
+   }
   },
   {
    "id": "x:1968047293313245440",
@@ -9568,7 +9680,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/1957886310896796027.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -9696,7 +9808,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/1951301284436345059.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -10090,7 +10202,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/1925630384542232690.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -10275,7 +10387,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/1907597995287392502.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -10365,7 +10477,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/1900774290682683612.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -10474,7 +10586,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/1894076780602151351.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -10583,7 +10695,7 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/1889635998432116792.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -11053,8 +11165,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/1848408750446506156.png",
    "collected_at": "2026-11-19",
-   "status": "pending",
-   "verdict": null
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2027-01-01",
+    "evidence_url": "https://www.coindesk.com/research/stablecoins-and-tokenized-assets-report-december-2026",
+    "note": "Total stablecoin market cap was about $281.4B at the end of December 2026, far below $1 trillion."
+   }
   },
   {
    "id": "x:1843994335748263991",
