@@ -3,7 +3,7 @@
 
 Dependencies: ffmpeg, Chrome/Chromium, playwright (pip install playwright).
 Usage:
-  python3 scripts/make_x_video.py --handle haider1 --data docs/data.json --out video.mp4
+  python3 scripts/make_x_video.py --handle haider1 --data docs/data.json --out video.mp4 --cover-out cover.png
 """
 from __future__ import annotations
 
@@ -26,8 +26,12 @@ import make_x_card as card  # noqa: E402
 
 SIZE = 1080
 FPS = 30
-DURATION = 8
-HOLD_START = 5.95
+DURATION = 9
+COVER_HOLD = 1.2
+TRANSITION = .35
+# Start the main animation slightly in, so the transition never reveals a blank card.
+MAIN_OFFSET = .65
+HOLD_START = COVER_HOLD - MAIN_OFFSET + 5.95
 MAX_BYTES = 15_000_000
 
 VIDEO_CSS = """
@@ -72,6 +76,33 @@ h1 { font-size: 62px; line-height: 1.12; margin-top: 12px; white-space: nowrap; 
 .footer { flex: none; height: 54px; padding-top: 14px; justify-content: center; }
 .footer .url { font-family: "Inter", "DejaVu Sans", sans-serif; font-size: 28px; font-weight: 700;
   letter-spacing: -.015em; white-space: nowrap; display: inline-block; }
+
+.cover { position: fixed; inset: 0; z-index: 20; width: 1080px; height: 1080px;
+  background: #fff; color: #111; padding: 52px 60px 56px; display: flex; flex-direction: column; }
+.cover-label { flex: none; font-family: "IBM Plex Mono", "DejaVu Sans Mono", monospace;
+  font-size: 25px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+  padding-bottom: 20px; border-bottom: 3px solid #111; }
+.cover-handle { flex: none; margin-top: 30px; font-size: 140px; font-weight: 900;
+  line-height: 1.04; letter-spacing: -.035em; white-space: nowrap; }
+.cover-main { flex: 1; min-height: 0; display: flex; flex-direction: column; margin: 28px 0 32px; }
+.cover-claim-area { flex: 1; min-height: 0; display: flex; align-items: center; }
+.cover-claim { width: 100%; flex: none; font-size: 108px; font-weight: 900; line-height: 1.07;
+  letter-spacing: -.035em; overflow-wrap: normal; word-break: normal; text-wrap: pretty; }
+.cover-verdict { flex: none; height: 166px; margin-top: 20px; display: flex; align-items: center;
+  justify-content: space-between; gap: 24px; }
+.cover-deadline { font-size: 38px; line-height: 1.15; font-weight: 700; color: #333; max-width: 400px; }
+.cover-overdue { display: block; font-size: 27px; line-height: 1.15; font-weight: 500; margin-top: 10px; }
+.cover-stamp { flex: none; margin-right: 24px; border: 10px solid currentColor; border-radius: 16px;
+  padding: 14px 30px 10px; font-size: 98px; line-height: 1; font-weight: 900;
+  letter-spacing: -.015em; transform: rotate(-7deg); background: #fff; }
+.cover-stamp.wrong { color: #dc2626; }
+.cover-stamp.right { color: #15803d; }
+.cover-stamp.late { color: #b45309; }
+.cover-stamp.open { color: #52525b; }
+.cover-stamp.unclear { color: #52525b; font-size: 76px; padding: 18px 24px; }
+.cover-score { flex: none; background: #111; color: #fff; border-radius: 16px;
+  padding: 30px 36px; font-size: 66px; font-weight: 900; line-height: 1.05;
+  letter-spacing: -.035em; white-space: nowrap; }
 [data-anim] { opacity: 0; }
 """
 
@@ -157,10 +188,10 @@ window.prepare = async () => {
     countSize--;
     counts.style.fontSize = countSize + 'px';
   }
-  window.seek(0);
+  window.prepareCover();
 };
 
-window.seek = t => {
+const seekMain = t => {
   fade(header, prog(t, 0, .5), 0, -18);
   header.style.opacity = Math.max(.35, Number(header.style.opacity));
   fade(table, prog(t, .4, .35));
@@ -190,6 +221,51 @@ window.seek = t => {
     accuracy.style.color = p >= 1 ? cfg.color : '#ffffff';
   }
   fade(footer, prog(t, 5.55, .35), 0, 12);
+};
+
+const cover = document.querySelector('.cover');
+window.prepareCover = () => {
+  const handle = cover.querySelector('.cover-handle');
+  let size = 140;
+  while (size > 30 && handle.scrollWidth > handle.clientWidth) {
+    size -= 2;
+    handle.style.fontSize = size + 'px';
+  }
+  const area = cover.querySelector('.cover-claim-area');
+  const claim = cover.querySelector('.cover-claim');
+  size = 116;
+  claim.style.fontSize = size + 'px';
+  while (size > 24 && (claim.getBoundingClientRect().height > area.clientHeight - 12 ||
+                       claim.scrollWidth > claim.clientWidth)) {
+    size -= 2;
+    if (size < 36) claim.style.overflowWrap = 'anywhere';
+    claim.style.fontSize = size + 'px';
+  }
+  const score = cover.querySelector('.cover-score');
+  size = 66;
+  while (size > 30 && score.scrollWidth > score.clientWidth) {
+    size -= 2;
+    score.style.fontSize = size + 'px';
+  }
+  window.seek(0);
+};
+
+window.seek = t => {
+  if (t < cfg.coverHold) {
+    cover.style.display = 'flex';
+    cover.style.transform = 'none';
+    seekMain(cfg.mainOffset);
+    return;
+  }
+  const p = prog(t, cfg.coverHold, cfg.transition);
+  if (p < 1) {
+    const e = p * p * (3 - 2 * p);
+    cover.style.display = 'flex';
+    cover.style.transform = `translateY(${100 * e}%)`;
+  } else {
+    cover.style.display = 'none';
+  }
+  seekMain(t - cfg.coverHold + cfg.mainOffset);
 };
 """
 
@@ -258,6 +334,77 @@ def pick_predictions(preds: list[dict], limit: int = 5) -> list[dict]:
     return picked
 
 
+def pick_cover_prediction(preds: list[dict]) -> dict:
+    """Prefer a wrong or right verdict; otherwise choose the nearest open call."""
+    def concise(p: dict):
+        length = len(" ".join(str(p["claim"]).split()))
+        # Keep long claims possible, but favour ones that can use very large type.
+        return (length > 100, length // 30)
+
+    resolved = [p for p in preds if p["status"] in ("wrong", "right")]
+    if resolved:
+        return min(resolved, key=lambda p: (
+            concise(p)[0],
+            0 if p["status"] == "wrong" else 1,
+            concise(p)[1],
+            p.get("deadline", ""),
+        ))
+    late = [p for p in preds if p["status"] == "late"]
+    if late:
+        return min(late, key=lambda p: (concise(p), p.get("deadline", "")))
+    upcoming = [p for p in preds if p["status"] == "pending"]
+    if upcoming:
+        return min(upcoming, key=lambda p: p.get("deadline", ""))
+    overdue = [p for p in preds if p["status"] == "overdue"]
+    if overdue:
+        return max(overdue, key=lambda p: p.get("deadline", ""))
+    return min(preds, key=lambda p: (concise(p), p.get("deadline", "")))
+
+
+def build_cover_html(row: dict, preds: list[dict]) -> str:
+    esc = card.esc
+    p = pick_cover_prediction(preds)
+    st = p["status"]
+    if st in ("wrong", "right", "late", "unclear"):
+        label, cls = st.upper(), st
+    else:
+        label, cls = "OPEN", "open"
+
+    deadline = p["deadline"]
+    try:
+        d = date.fromisoformat(deadline)
+        months = ("Jan", "Feb", "Mar", "Apr", "May", "Jun",
+                  "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+        deadline = f"{months[d.month - 1]} {d.day}, {d.year}"
+    except ValueError:
+        pass
+    overdue = ('<span class="cover-overdue">Deadline passed; awaiting verdict</span>'
+               if st == "overdue" else "")
+
+    if row["resolved"]:
+        score = f'{row["right"]} of {row["resolved"]} checked calls right'
+    elif row["pending"]:
+        n = row["pending"]
+        score = f'{n} open call' + ("s" if n != 1 else "")
+    else:
+        n = row["unclear"]
+        score = f'{n} unclear call' + ("s" if n != 1 else "")
+
+    claim = " ".join(str(p["claim"]).split())
+    return f"""<div class="cover">
+  <div class="cover-label">WHO CALLED IT</div>
+  <div class="cover-handle">{esc(row["author"])}</div>
+  <div class="cover-main">
+    <div class="cover-claim-area"><div class="cover-claim">{esc(claim)}</div></div>
+    <div class="cover-verdict">
+      <div class="cover-deadline">Due {esc(deadline)}{overdue}</div>
+      <div class="cover-stamp {cls}">{label}</div>
+    </div>
+  </div>
+  <div class="cover-score">{esc(score)}</div>
+</div>"""
+
+
 def build_video_html(data: dict, handle: str, today: str | None = None) -> str:
     data = filtered_data(data, today)
     clean = handle.strip().lstrip("@")
@@ -322,7 +469,9 @@ def build_video_html(data: dict, handle: str, today: str | None = None) -> str:
         summary = "No checked predictions yet"
     config = {
         "accuracy": final, "start": start, "color": color, "total": row["total"],
+        "coverHold": COVER_HOLD, "transition": TRANSITION, "mainOffset": MAIN_OFFSET,
     }
+    cover_html = build_cover_html(row, preds)
     config_json = json.dumps(config).replace("<", "\\u003c")
     clean = row["author"].lstrip("@")
     return f"""<!DOCTYPE html>
@@ -352,12 +501,13 @@ def build_video_html(data: dict, handle: str, today: str | None = None) -> str:
     <span class="url">{esc(card.SITE_URL)}#author={esc(clean)}</span>
   </div>
 </div>
+{cover_html}
 <script>window.VIDEO_CONFIG = {config_json};</script>
 <script>{ANIMATION_JS}</script>
 </body></html>"""
 
 
-def render_video(html_text: str, out: Path) -> None:
+def render_video(html_text: str, out: Path, cover_out: Path | None = None) -> None:
     ffmpeg = shutil.which("ffmpeg")
     if not ffmpeg:
         raise RuntimeError("ffmpeg not found in PATH")
@@ -392,9 +542,15 @@ def render_video(html_text: str, out: Path) -> None:
                 page.evaluate("window.prepare()")
                 proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stderr=log)
                 cached = None
+                cover_frame = None
                 for i in range(FPS * DURATION):
                     t = i / FPS
-                    if cached is None or t < HOLD_START:
+                    if t < COVER_HOLD:
+                        if cover_frame is None:
+                            page.evaluate("t => window.seek(t)", t)
+                            cover_frame = page.screenshot(type="png", animations="disabled")
+                        frame = cover_frame
+                    elif cached is None or t < HOLD_START:
                         page.evaluate("t => window.seek(t)", t)
                         frame = page.screenshot(type="png", animations="disabled")
                         if t >= HOLD_START:
@@ -416,18 +572,29 @@ def render_video(html_text: str, out: Path) -> None:
                 browser.close()
         if video.stat().st_size >= MAX_BYTES:
             raise RuntimeError(f"Video exceeds 15 MB: {video.stat().st_size} bytes")
+        if cover_out is not None:
+            cover_out = cover_out.resolve()
+            cover_out.parent.mkdir(parents=True, exist_ok=True)
+            cover_out.write_bytes(cover_frame)
         video.replace(out)
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Generate an 8-second animated author receipt card")
+    ap = argparse.ArgumentParser(description="Generate a 9-second animated author receipt card with a cover frame")
     ap.add_argument("--handle", required=True, help="Author handle, with or without @")
     ap.add_argument("--data", type=Path, default=card.DEFAULT_DATA, help="Path to data.json")
     ap.add_argument("--out", type=Path, required=True, help="Output MP4 path")
+    ap.add_argument("--cover-out", type=Path, help="Optional path to save the opening cover as PNG")
     args = ap.parse_args()
     try:
         data = json.loads(args.data.read_text(encoding="utf-8"))
-        render_video(build_video_html(data, args.handle), args.out)
+        if args.cover_out is not None and (
+            args.cover_out.resolve() in (args.out.resolve(), args.data.resolve())
+        ):
+            raise ValueError("--cover-out must differ from --out and --data")
+        render_video(build_video_html(data, args.handle), args.out, args.cover_out)
+        if args.cover_out is not None:
+            print(f"Wrote {args.cover_out}")
     except (ValueError, RuntimeError, OSError, subprocess.SubprocessError) as exc:
         print(f"Error: {exc}", file=sys.stderr)
         return 1
