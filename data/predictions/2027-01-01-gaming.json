@@ -1,0 +1,33 @@
+{
+  "collected_at": "2027-01-01",
+  "niche": "gaming",
+  "predictions": [
+    {
+      "author": "@NextGenPlayer",
+      "post_url": "https://x.com/NextGenPlayer/status/2138808228427468935",
+      "posted_at": "2027-01-01",
+      "claim": "Naughty Dog's Intergalactic: The Heretic Prophet will be released on PS5 in 2027 (by December 31, 2027).",
+      "quote": "Intergalactic releases in 2027 on PS5, Neil Druckmann just teased on Instagram",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2138808228427468935.png"
+    },
+    {
+      "author": "@GoNintendoTweet",
+      "post_url": "https://x.com/GoNintendoTweet/status/2138717585801654362",
+      "posted_at": "2026-12-31",
+      "claim": "Splash Girls, officially delayed to 2027, will be released in 2027 (by December 31, 2027).",
+      "quote": "Splash Girls has been officially delayed to 2027",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2138717585801654362.png"
+    },
+    {
+      "author": "@shinobi602",
+      "post_url": "https://x.com/shinobi602/status/2138752343663407202",
+      "posted_at": "2026-12-31",
+      "claim": "Alien: Isolation 2 will not be released in 2027 (i.e. no release by December 31, 2027).",
+      "quote": "Alien Isolation 2 too but there's no way that's coming next year.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2138752343663407202.png"
+    }
+  ]
+}

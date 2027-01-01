@@ -1,0 +1,59 @@
+{
+  "checked_at": "2027-01-01",
+  "verdicts": [
+    {
+      "post_url": "https://x.com/100trillionUSD/status/1968771199984370072",
+      "verdict": "wrong",
+      "evidence_url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since=1767139200",
+      "note": "Bitcoin never got above $250K in 2026; BTC peaked at about $97.9K (Kraken daily high, Jan 14, 2026) and closed 2026 at about $49.3K, down from about $87.5K at the end of 2025."
+    },
+    {
+      "post_url": "https://x.com/AshCrypto/status/2094503937327894902",
+      "verdict": "wrong",
+      "evidence_url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since=1767139200",
+      "note": "Bitcoin ended 2026 near $49.3K, well below the $100K target; BTC peaked at about $97.9K (Kraken daily high, Jan 14, 2026) and closed 2026 at about $49.3K, down from about $87.5K at the end of 2025."
+    },
+    {
+      "post_url": "https://x.com/TimDraper/status/2009043285709627819",
+      "verdict": "wrong",
+      "evidence_url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since=1767139200",
+      "note": "Bitcoin never reached $250K in 2026; BTC peaked at about $97.9K (Kraken daily high, Jan 14, 2026) and closed 2026 at about $49.3K, down from about $87.5K at the end of 2025."
+    },
+    {
+      "post_url": "https://x.com/DrWhaleReal/status/2094722483182006757",
+      "verdict": "wrong",
+      "evidence_url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since=1767139200",
+      "note": "Bitcoin ended 2026 near $49.3K, well below the $120K target; BTC peaked at about $97.9K (Kraken daily high, Jan 14, 2026) and closed 2026 at about $49.3K, down from about $87.5K at the end of 2025."
+    },
+    {
+      "post_url": "https://x.com/TheRealPlanC/status/1987318030754283661",
+      "verdict": "wrong",
+      "evidence_url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since=1767139200",
+      "note": "The 2026 yearly candle closed red: BTC peaked at about $97.9K (Kraken daily high, Jan 14, 2026) and closed 2026 at about $49.3K, down from about $87.5K at the end of 2025."
+    },
+    {
+      "post_url": "https://x.com/3orovik/status/2049145412280352972",
+      "verdict": "wrong",
+      "evidence_url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since=1767139200",
+      "note": "Bitcoin never reached $150K in 2026; BTC peaked at about $97.9K (Kraken daily high, Jan 14, 2026) and closed 2026 at about $49.3K, down from about $87.5K at the end of 2025."
+    },
+    {
+      "post_url": "https://x.com/sminston_with/status/2006491744079327264",
+      "verdict": "wrong",
+      "evidence_url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since=1767139200",
+      "note": "Bitcoin never reached the $200K–$300K zone in 2026; BTC peaked at about $97.9K (Kraken daily high, Jan 14, 2026) and closed 2026 at about $49.3K, down from about $87.5K at the end of 2025."
+    },
+    {
+      "post_url": "https://x.com/Matt_Hougan/status/1848408750446506156",
+      "verdict": "wrong",
+      "evidence_url": "https://www.coindesk.com/research/stablecoins-and-tokenized-assets-report-december-2026",
+      "note": "Total stablecoin market cap was about $281.4B at the end of December 2026, far below $1 trillion."
+    },
+    {
+      "post_url": "https://x.com/Bitwise/status/2001307137541083543",
+      "verdict": "wrong",
+      "evidence_url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+      "note": "U.S. spot Bitcoin ETFs had net outflows of about $7B in 2026, so ETFs did not buy more than 100% of new BTC supply."
+    }
+  ]
+}
