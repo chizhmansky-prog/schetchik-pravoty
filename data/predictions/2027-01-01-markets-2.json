@@ -1,0 +1,15 @@
+{
+  "collected_at": "2027-01-01",
+  "niche": "markets",
+  "predictions": [
+    {
+      "author": "@clintoptions",
+      "post_url": "https://x.com/clintoptions/status/2139081280813928658",
+      "posted_at": "2027-01-01",
+      "claim": "Nvidia (NVDA) stock will reach a new all-time high before the end of 2027.",
+      "quote": "$NVDA will hit another all time high before the end of 2027.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2139081280813928658.png"
+    }
+  ]
+}

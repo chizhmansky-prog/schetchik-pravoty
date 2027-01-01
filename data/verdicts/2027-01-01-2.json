@@ -1,0 +1,64 @@
+{
+  "checked_at": "2027-01-01",
+  "verdicts": [
+    {
+      "post_url": "https://x.com/CryptoHayes/status/2061280132422361524",
+      "verdict": "unclear",
+      "evidence_url": "https://coinmarketcap.com/historical/20261231/",
+      "note": "From CoinMarketCap's June 1 to December 31, 2026 snapshots, HYPE fell about 4.7%, less than any other non-stablecoin in the June 1 top ten, but more than the stablecoins USDT and USDC, which were also in that top ten."
+    },
+    {
+      "post_url": "https://x.com/Bitwise/status/2001307177084957053",
+      "verdict": "unclear",
+      "evidence_url": "https://www.bitcoininsider.org/article/bitcoin-etfs-first-losing-year-about-7-5-billion-outflows-two-thirds-of-us-crypto-etfs-earn-under-300000",
+      "note": "One year-end report said about 60 crypto funds launched in 2026, but I found no reliable count covering all crypto-linked ETFs launched in the United States during 2026."
+    },
+    {
+      "post_url": "https://x.com/IncomeSharks/status/2031795637017329788",
+      "verdict": "wrong",
+      "evidence_url": "https://stockanalysis.com/stocks/mstr/history/",
+      "note": "Strategy (MSTR) closed 2026 at $64.10 on December 31, far below the $200 that the author expected even in the worst case."
+    },
+    {
+      "post_url": "https://x.com/IOHK_Charles/status/1985345831952871710",
+      "verdict": "wrong",
+      "evidence_url": "https://api.koios.rest/api/v1/epoch_params?limit=1&order=epoch_no.desc",
+      "note": "As of January 1, 2027, Cardano mainnet was still in the Conway era on protocol version 11; Leios was only available for testing and requires protocol version 12."
+    },
+    {
+      "post_url": "https://x.com/3orovik/status/2017664766588649661",
+      "verdict": "wrong",
+      "evidence_url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since=1767139200",
+      "note": "Bitcoin never reached $175,000 in 2026; its Kraken daily high for 2026 was $97,899.70 on January 14, and it closed December 31 at $49,331."
+    },
+    {
+      "post_url": "https://x.com/CryptoWizardd/status/2051712850154914027",
+      "verdict": "wrong",
+      "evidence_url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since=1767139200",
+      "note": "Bitcoin did not trade above $100,000 in 2026; its Kraken daily high was $97,899.70 on January 14, well before the May 5 post, and it closed the year at $49,331."
+    },
+    {
+      "post_url": "https://x.com/CryptoWizardd/status/2095872860631744590",
+      "verdict": "wrong",
+      "evidence_url": "https://www.coinlore.com/coin/non-playable-coin/historical-data",
+      "note": "NPC's highest 2026 price on CoinLore was $0.0258, far below its all-time high of about $0.0666 from November 2024."
+    },
+    {
+      "post_url": "https://x.com/Bitwise/status/2001307122055651734",
+      "verdict": "wrong",
+      "evidence_url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since=1767139200",
+      "note": "Bitcoin set no new all-time high in 2026, peaking on Kraken at $97,899.70 on January 14 and closing December 31 at $49,331, down from its 2025 record."
+    },
+    {
+      "post_url": "https://x.com/Bitwise/status/2001307159447892002",
+      "verdict": "unclear",
+      "note": "No reliable, comparable figures were found showing whether onchain vault assets under management doubled over calendar 2026."
+    },
+    {
+      "post_url": "https://x.com/CryptoKaleo/status/2003586548642804186",
+      "verdict": "wrong",
+      "evidence_url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since=1767139200",
+      "note": "Bitcoin set no new all-time high in 2026, peaking on Kraken at $97,899.70 on January 14 and closing December 31 at $49,331, down from its 2025 record."
+    }
+  ]
+}

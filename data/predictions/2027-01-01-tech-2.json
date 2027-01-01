@@ -1,0 +1,24 @@
+{
+  "collected_at": "2027-01-01",
+  "niche": "tech",
+  "predictions": [
+    {
+      "author": "@NodeWire",
+      "post_url": "https://x.com/NodeWire/status/2139082656080113807",
+      "posted_at": "2027-01-01",
+      "claim": "AI will write entire novels by the end of 2027.",
+      "quote": "AI will write entire novels by 2027.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2139082656080113807.png"
+    },
+    {
+      "author": "@SawyerMerritt",
+      "post_url": "https://x.com/SawyerMerritt/status/2138672816564351397",
+      "posted_at": "2026-12-31",
+      "claim": "SpaceX will complete the entire 64-foot-tall sound wall at its Colossus II supercomputer site by the end of June 2027.",
+      "quote": "with the first section expected to be completed in early January and the whole thing by June 2027",
+      "deadline": "2027-06-30",
+      "screenshot": "screenshots/2138672816564351397.png"
+    }
+  ]
+}

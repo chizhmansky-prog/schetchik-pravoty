@@ -1,0 +1,24 @@
+{
+  "collected_at": "2027-01-01",
+  "niche": "crypto",
+  "predictions": [
+    {
+      "author": "@TimDraper",
+      "post_url": "https://x.com/TimDraper/status/2139044009020620972",
+      "posted_at": "2027-01-01",
+      "claim": "Bitcoin (BTC) will reach $250,000 by the end of December 2027.",
+      "quote": "Bitcoin at $250k by December, brought on by hyperinflation",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2139044009020620972.png"
+    },
+    {
+      "author": "@virtualbacon",
+      "post_url": "https://x.com/virtualbacon/status/2139074770775798005",
+      "posted_at": "2027-01-01",
+      "claim": "Bitcoin (BTC) will not make a new all-time high in 2027 (by December 31, 2027).",
+      "quote": "Does Bitcoin make a new all-time high this year? Probably not.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2139074770775798005.png"
+    }
+  ]
+}

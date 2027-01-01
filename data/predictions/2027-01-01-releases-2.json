@@ -1,0 +1,15 @@
+{
+  "collected_at": "2027-01-01",
+  "niche": "releases",
+  "predictions": [
+    {
+      "author": "@chamath",
+      "post_url": "https://x.com/chamath/status/2138679545716932734",
+      "posted_at": "2026-12-31",
+      "claim": "8090 will introduce formal verification as part of its product suite in Q1 2027 (by March 31, 2027).",
+      "quote": "8090 will be introducing formal verification as part of our product suite in Q1.",
+      "deadline": "2027-03-31",
+      "screenshot": "screenshots/2138679545716932734.png"
+    }
+  ]
+}

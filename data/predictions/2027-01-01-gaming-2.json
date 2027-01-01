@@ -1,0 +1,24 @@
+{
+  "collected_at": "2027-01-01",
+  "niche": "gaming",
+  "predictions": [
+    {
+      "author": "@Genki_JPN",
+      "post_url": "https://x.com/Genki_JPN/status/2138974168217715190",
+      "posted_at": "2027-01-01",
+      "claim": "Stellar Blade 2 will not be released in 2027 (by December 31, 2027).",
+      "quote": "I don’t think Stellar Blade 2 will arrive in 2027",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2138974168217715190.png"
+    },
+    {
+      "author": "@Stealth40k",
+      "post_url": "https://x.com/Stealth40k/status/2138953423399608738",
+      "posted_at": "2027-01-01",
+      "claim": "Persona 4 Revival will be released in 2027 (by December 31, 2027).",
+      "quote": "Persona 4 Revival releases this year!",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2138953423399608738.png"
+    }
+  ]
+}
