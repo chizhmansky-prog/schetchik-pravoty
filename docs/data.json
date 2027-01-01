@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:37:09Z",
+ "generated_at": "2027-01-01T19:44:58Z",
  "min_resolved": 3,
  "niches": [
   "crypto",
@@ -9,14 +9,14 @@
   "tech"
  ],
  "stats": {
-  "predictions": 561,
+  "predictions": 569,
   "right": 83,
-  "wrong": 80,
+  "wrong": 87,
   "late": 12,
-  "unclear": 31,
-  "pending": 274,
-  "overdue": 81,
-  "authors": 173,
+  "unclear": 34,
+  "pending": 282,
+  "overdue": 71,
+  "authors": 175,
   "last_collected": "2027-01-01"
  },
  "leaderboard": [
@@ -264,6 +264,22 @@
    "ranked": true
   },
   {
+   "author": "@CryptoKaleo",
+   "niches": [
+    "crypto"
+   ],
+   "total": 4,
+   "right": 1,
+   "wrong": 2,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 3,
+   "accuracy": 0.333,
+   "score": 0.0615,
+   "ranked": true
+  },
+  {
    "author": "@kimmonismus",
    "niches": [
     "tech"
@@ -309,6 +325,22 @@
    "resolved": 4,
    "accuracy": 0.25,
    "score": 0.0456,
+   "ranked": true
+  },
+  {
+   "author": "@Bitwise",
+   "niches": [
+    "crypto"
+   ],
+   "total": 6,
+   "right": 0,
+   "wrong": 3,
+   "late": 0,
+   "unclear": 2,
+   "pending": 1,
+   "resolved": 3,
+   "accuracy": 0.0,
+   "score": 0.0,
    "ranked": true
   },
   {
@@ -712,22 +744,6 @@
    "ranked": false
   },
   {
-   "author": "@CryptoKaleo",
-   "niches": [
-    "crypto"
-   ],
-   "total": 4,
-   "right": 1,
-   "wrong": 1,
-   "late": 0,
-   "unclear": 0,
-   "pending": 2,
-   "resolved": 2,
-   "accuracy": 0.5,
-   "score": 0.0945,
-   "ranked": false
-  },
-  {
    "author": "@gdb",
    "niches": [
     "tech"
@@ -840,6 +856,22 @@
    "ranked": false
   },
   {
+   "author": "@3orovik",
+   "niches": [
+    "crypto"
+   ],
+   "total": 16,
+   "right": 0,
+   "wrong": 2,
+   "late": 0,
+   "unclear": 0,
+   "pending": 14,
+   "resolved": 2,
+   "accuracy": 0.0,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@ai_for_success",
    "niches": [
     "tech"
@@ -856,16 +888,16 @@
    "ranked": false
   },
   {
-   "author": "@Bitwise",
+   "author": "@CryptoWizardd",
    "niches": [
     "crypto"
    ],
-   "total": 6,
+   "total": 3,
    "right": 0,
    "wrong": 2,
    "late": 0,
    "unclear": 0,
-   "pending": 4,
+   "pending": 1,
    "resolved": 2,
    "accuracy": 0.0,
    "score": 0.0,
@@ -904,6 +936,22 @@
    "ranked": false
   },
   {
+   "author": "@IOHK_Charles",
+   "niches": [
+    "crypto"
+   ],
+   "total": 2,
+   "right": 0,
+   "wrong": 2,
+   "late": 0,
+   "unclear": 0,
+   "pending": 0,
+   "resolved": 2,
+   "accuracy": 0.0,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@PeterLBrandt",
    "niches": [
     "crypto"
@@ -924,12 +972,12 @@
    "niches": [
     "crypto"
    ],
-   "total": 2,
+   "total": 3,
    "right": 0,
    "wrong": 2,
    "late": 0,
    "unclear": 0,
-   "pending": 0,
+   "pending": 1,
    "resolved": 2,
    "accuracy": 0.0,
    "score": 0.0,
@@ -956,29 +1004,13 @@
    "niches": [
     "crypto"
    ],
-   "total": 12,
+   "total": 13,
    "right": 0,
    "wrong": 2,
    "late": 0,
    "unclear": 0,
-   "pending": 10,
+   "pending": 11,
    "resolved": 2,
-   "accuracy": 0.0,
-   "score": 0.0,
-   "ranked": false
-  },
-  {
-   "author": "@3orovik",
-   "niches": [
-    "crypto"
-   ],
-   "total": 16,
-   "right": 0,
-   "wrong": 1,
-   "late": 0,
-   "unclear": 0,
-   "pending": 15,
-   "resolved": 1,
    "accuracy": 0.0,
    "score": 0.0,
    "ranked": false
@@ -1056,8 +1088,8 @@
    "right": 0,
    "wrong": 1,
    "late": 0,
-   "unclear": 0,
-   "pending": 3,
+   "unclear": 1,
+   "pending": 2,
    "resolved": 1,
    "accuracy": 0.0,
    "score": 0.0,
@@ -1128,6 +1160,23 @@
    "ranked": false
   },
   {
+   "author": "@IncomeSharks",
+   "niches": [
+    "crypto",
+    "markets"
+   ],
+   "total": 2,
+   "right": 0,
+   "wrong": 1,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 1,
+   "accuracy": 0.0,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@IntuitMachine",
    "niches": [
     "tech"
@@ -1138,22 +1187,6 @@
    "late": 0,
    "unclear": 0,
    "pending": 0,
-   "resolved": 1,
-   "accuracy": 0.0,
-   "score": 0.0,
-   "ranked": false
-  },
-  {
-   "author": "@IOHK_Charles",
-   "niches": [
-    "crypto"
-   ],
-   "total": 2,
-   "right": 0,
-   "wrong": 1,
-   "late": 0,
-   "unclear": 0,
-   "pending": 1,
    "resolved": 1,
    "accuracy": 0.0,
    "score": 0.0,
@@ -1578,14 +1611,15 @@
   {
    "author": "@chamath",
    "niches": [
-    "markets"
+    "markets",
+    "releases"
    ],
-   "total": 2,
+   "total": 3,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 2,
+   "pending": 3,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1611,6 +1645,22 @@
    "author": "@ChartingGuy",
    "niches": [
     "crypto"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
+   "author": "@clintoptions",
+   "niches": [
+    "markets"
    ],
    "total": 1,
    "right": 0,
@@ -1650,22 +1700,6 @@
    "late": 0,
    "unclear": 0,
    "pending": 11,
-   "resolved": 0,
-   "accuracy": null,
-   "score": 0.0,
-   "ranked": false
-  },
-  {
-   "author": "@CryptoWizardd",
-   "niches": [
-    "crypto"
-   ],
-   "total": 3,
-   "right": 0,
-   "wrong": 0,
-   "late": 0,
-   "unclear": 0,
-   "pending": 3,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1852,12 +1886,12 @@
    "niches": [
     "gaming"
    ],
-   "total": 8,
+   "total": 9,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 8,
+   "pending": 9,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -1938,23 +1972,6 @@
    "late": 0,
    "unclear": 0,
    "pending": 3,
-   "resolved": 0,
-   "accuracy": null,
-   "score": 0.0,
-   "ranked": false
-  },
-  {
-   "author": "@IncomeSharks",
-   "niches": [
-    "crypto",
-    "markets"
-   ],
-   "total": 2,
-   "right": 0,
-   "wrong": 0,
-   "late": 0,
-   "unclear": 0,
-   "pending": 2,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2282,6 +2299,22 @@
    "ranked": false
   },
   {
+   "author": "@NodeWire",
+   "niches": [
+    "tech"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@NoisyPixelNews",
    "niches": [
     "gaming"
@@ -2466,12 +2499,12 @@
     "releases",
     "tech"
    ],
-   "total": 5,
+   "total": 6,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 5,
+   "pending": 6,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2563,12 +2596,12 @@
     "gaming",
     "tech"
    ],
-   "total": 11,
+   "total": 12,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 11,
+   "pending": 12,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2803,6 +2836,62 @@
  ],
  "predictions": [
   {
+   "id": "x:2139044009020620972",
+   "niche": "crypto",
+   "author": "@TimDraper",
+   "post_url": "https://x.com/TimDraper/status/2139044009020620972",
+   "posted_at": "2027-01-01",
+   "claim": "Bitcoin (BTC) will reach $250,000 by the end of December 2027.",
+   "quote": "Bitcoin at $250k by December, brought on by hyperinflation",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2139044009020620972.png",
+   "collected_at": "2027-01-01",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2139074770775798005",
+   "niche": "crypto",
+   "author": "@virtualbacon",
+   "post_url": "https://x.com/virtualbacon/status/2139074770775798005",
+   "posted_at": "2027-01-01",
+   "claim": "Bitcoin (BTC) will not make a new all-time high in 2027 (by December 31, 2027).",
+   "quote": "Does Bitcoin make a new all-time high this year? Probably not.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2139074770775798005.png",
+   "collected_at": "2027-01-01",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2138974168217715190",
+   "niche": "gaming",
+   "author": "@Genki_JPN",
+   "post_url": "https://x.com/Genki_JPN/status/2138974168217715190",
+   "posted_at": "2027-01-01",
+   "claim": "Stellar Blade 2 will not be released in 2027 (by December 31, 2027).",
+   "quote": "I don’t think Stellar Blade 2 will arrive in 2027",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2138974168217715190.png",
+   "collected_at": "2027-01-01",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2138953423399608738",
+   "niche": "gaming",
+   "author": "@Stealth40k",
+   "post_url": "https://x.com/Stealth40k/status/2138953423399608738",
+   "posted_at": "2027-01-01",
+   "claim": "Persona 4 Revival will be released in 2027 (by December 31, 2027).",
+   "quote": "Persona 4 Revival releases this year!",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2138953423399608738.png",
+   "collected_at": "2027-01-01",
+   "status": "pending",
+   "verdict": null
+  },
+  {
    "id": "x:2138808228427468935",
    "niche": "gaming",
    "author": "@NextGenPlayer",
@@ -2812,6 +2901,34 @@
    "quote": "Intergalactic releases in 2027 on PS5, Neil Druckmann just teased on Instagram",
    "deadline": "2027-12-31",
    "screenshot": "screenshots/2138808228427468935.png",
+   "collected_at": "2027-01-01",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2139081280813928658",
+   "niche": "markets",
+   "author": "@clintoptions",
+   "post_url": "https://x.com/clintoptions/status/2139081280813928658",
+   "posted_at": "2027-01-01",
+   "claim": "Nvidia (NVDA) stock will reach a new all-time high before the end of 2027.",
+   "quote": "$NVDA will hit another all time high before the end of 2027.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2139081280813928658.png",
+   "collected_at": "2027-01-01",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2139082656080113807",
+   "niche": "tech",
+   "author": "@NodeWire",
+   "post_url": "https://x.com/NodeWire/status/2139082656080113807",
+   "posted_at": "2027-01-01",
+   "claim": "AI will write entire novels by the end of 2027.",
+   "quote": "AI will write entire novels by 2027.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2139082656080113807.png",
    "collected_at": "2027-01-01",
    "status": "pending",
    "verdict": null
@@ -2840,6 +2957,34 @@
    "quote": "Alien Isolation 2 too but there's no way that's coming next year.",
    "deadline": "2027-12-31",
    "screenshot": "screenshots/2138752343663407202.png",
+   "collected_at": "2027-01-01",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2138679545716932734",
+   "niche": "releases",
+   "author": "@chamath",
+   "post_url": "https://x.com/chamath/status/2138679545716932734",
+   "posted_at": "2026-12-31",
+   "claim": "8090 will introduce formal verification as part of its product suite in Q1 2027 (by March 31, 2027).",
+   "quote": "8090 will be introducing formal verification as part of our product suite in Q1.",
+   "deadline": "2027-03-31",
+   "screenshot": "screenshots/2138679545716932734.png",
+   "collected_at": "2027-01-01",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2138672816564351397",
+   "niche": "tech",
+   "author": "@SawyerMerritt",
+   "post_url": "https://x.com/SawyerMerritt/status/2138672816564351397",
+   "posted_at": "2026-12-31",
+   "claim": "SpaceX will complete the entire 64-foot-tall sound wall at its Colossus II supercomputer site by the end of June 2027.",
+   "quote": "with the first section expected to be completed in early January and the whole thing by June 2027",
+   "deadline": "2027-06-30",
+   "screenshot": "screenshots/2138672816564351397.png",
    "collected_at": "2027-01-01",
    "status": "pending",
    "verdict": null
@@ -7874,8 +8019,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2095872860631744590.png",
    "collected_at": "2026-11-19",
-   "status": "overdue",
-   "verdict": null
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2027-01-01",
+    "evidence_url": "https://www.coinlore.com/coin/non-playable-coin/historical-data",
+    "note": "NPC's highest 2026 price on CoinLore was $0.0258, far below its all-time high of about $0.0666 from November 2024."
+   }
   },
   {
    "id": "x:2095407928622690763",
@@ -8164,8 +8314,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2061280132422361524.png",
    "collected_at": "2026-11-19",
-   "status": "overdue",
-   "verdict": null
+   "status": "unclear",
+   "verdict": {
+    "verdict": "unclear",
+    "checked_at": "2027-01-01",
+    "evidence_url": "https://coinmarketcap.com/historical/20261231/",
+    "note": "From CoinMarketCap's June 1 to December 31, 2026 snapshots, HYPE fell about 4.7%, less than any other non-stablecoin in the June 1 top ten, but more than the stablecoins USDT and USDC, which were also in that top ten."
+   }
   },
   {
    "id": "x:2057275376783814986",
@@ -8234,8 +8389,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2051712850154914027.png",
    "collected_at": "2026-11-19",
-   "status": "overdue",
-   "verdict": null
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2027-01-01",
+    "evidence_url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since=1767139200",
+    "note": "Bitcoin did not trade above $100,000 in 2026; its Kraken daily high was $97,899.70 on January 14, well before the May 5 post, and it closed the year at $49,331."
+   }
   },
   {
    "id": "x:2049145412280352972",
@@ -8365,8 +8525,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2031795637017329788.png",
    "collected_at": "2026-11-19",
-   "status": "overdue",
-   "verdict": null
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2027-01-01",
+    "evidence_url": "https://stockanalysis.com/stocks/mstr/history/",
+    "note": "Strategy (MSTR) closed 2026 at $64.10 on December 31, far below the $200 that the author expected even in the worst case."
+   }
   },
   {
    "id": "x:2030869487764029540",
@@ -8477,8 +8642,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2017664766588649661.png",
    "collected_at": "2026-11-19",
-   "status": "overdue",
-   "verdict": null
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2027-01-01",
+    "evidence_url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since=1767139200",
+    "note": "Bitcoin never reached $175,000 in 2026; its Kraken daily high for 2026 was $97,899.70 on January 14, and it closed December 31 at $49,331."
+   }
   },
   {
    "id": "x:2017011843986845733",
@@ -8730,8 +8900,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2003586548642804186.png",
    "collected_at": "2026-11-19",
-   "status": "overdue",
-   "verdict": null
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2027-01-01",
+    "evidence_url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since=1767139200",
+    "note": "Bitcoin set no new all-time high in 2026, peaking on Kraken at $97,899.70 on January 14 and closing December 31 at $49,331, down from its 2025 record."
+   }
   },
   {
    "id": "x:2002480875997626375",
@@ -8805,8 +8980,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2001307177084957053.png",
    "collected_at": "2026-11-19",
-   "status": "overdue",
-   "verdict": null
+   "status": "unclear",
+   "verdict": {
+    "verdict": "unclear",
+    "checked_at": "2027-01-01",
+    "evidence_url": "https://www.bitcoininsider.org/article/bitcoin-etfs-first-losing-year-about-7-5-billion-outflows-two-thirds-of-us-crypto-etfs-earn-under-300000",
+    "note": "One year-end report said about 60 crypto funds launched in 2026, but I found no reliable count covering all crypto-linked ETFs launched in the United States during 2026."
+   }
   },
   {
    "id": "x:2001307122055651734",
@@ -8819,8 +8999,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2001307122055651734.png",
    "collected_at": "2026-11-19",
-   "status": "overdue",
-   "verdict": null
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2027-01-01",
+    "evidence_url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440&since=1767139200",
+    "note": "Bitcoin set no new all-time high in 2026, peaking on Kraken at $97,899.70 on January 14 and closing December 31 at $49,331, down from its 2025 record."
+   }
   },
   {
    "id": "x:2001307159447892002",
@@ -8833,8 +9018,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2001307159447892002.png",
    "collected_at": "2026-11-19",
-   "status": "overdue",
-   "verdict": null
+   "status": "unclear",
+   "verdict": {
+    "verdict": "unclear",
+    "checked_at": "2027-01-01",
+    "evidence_url": null,
+    "note": "No reliable, comparable figures were found showing whether onchain vault assets under management doubled over calendar 2026."
+   }
   },
   {
    "id": "x:2000636673466782004",
@@ -9168,8 +9358,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/1985345831952871710.png",
    "collected_at": "2026-11-19",
-   "status": "overdue",
-   "verdict": null
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2027-01-01",
+    "evidence_url": "https://api.koios.rest/api/v1/epoch_params?limit=1&order=epoch_no.desc",
+    "note": "As of January 1, 2027, Cardano mainnet was still in the Conway era on protocol version 11; Leios was only available for testing and requires protocol version 12."
+   }
   },
   {
    "id": "x:1985475656751226923",
