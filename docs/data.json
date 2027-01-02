@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:58:59Z",
+ "generated_at": "2027-01-02T09:41:15Z",
  "min_resolved": 3,
  "niches": [
   "crypto",
@@ -9,15 +9,15 @@
   "tech"
  ],
  "stats": {
-  "predictions": 569,
-  "right": 83,
-  "wrong": 87,
+  "predictions": 574,
+  "right": 86,
+  "wrong": 88,
   "late": 12,
-  "unclear": 34,
-  "pending": 282,
-  "overdue": 71,
-  "authors": 175,
-  "last_collected": "2027-01-01"
+  "unclear": 40,
+  "pending": 286,
+  "overdue": 62,
+  "authors": 176,
+  "last_collected": "2027-01-02"
  },
  "leaderboard": [
   {
@@ -63,6 +63,22 @@
    "late": 0,
    "unclear": 0,
    "pending": 0,
+   "resolved": 3,
+   "accuracy": 1.0,
+   "score": 0.4385,
+   "ranked": true
+  },
+  {
+   "author": "@NotATeslaApp",
+   "niches": [
+    "tech"
+   ],
+   "total": 6,
+   "right": 3,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 3,
    "resolved": 3,
    "accuracy": 1.0,
    "score": 0.4385,
@@ -215,23 +231,6 @@
    "ranked": true
   },
   {
-   "author": "@elonmusk",
-   "niches": [
-    "releases",
-    "tech"
-   ],
-   "total": 23,
-   "right": 2,
-   "wrong": 6,
-   "late": 1,
-   "unclear": 2,
-   "pending": 12,
-   "resolved": 9,
-   "accuracy": 0.222,
-   "score": 0.0632,
-   "ranked": true
-  },
-  {
    "author": "@AravSrinivas",
    "niches": [
     "tech"
@@ -312,6 +311,23 @@
    "ranked": true
   },
   {
+   "author": "@elonmusk",
+   "niches": [
+    "releases",
+    "tech"
+   ],
+   "total": 23,
+   "right": 2,
+   "wrong": 7,
+   "late": 1,
+   "unclear": 3,
+   "pending": 10,
+   "resolved": 10,
+   "accuracy": 0.2,
+   "score": 0.0567,
+   "ranked": true
+  },
+  {
    "author": "@100trillionUSD",
    "niches": [
     "crypto"
@@ -370,22 +386,6 @@
    "late": 0,
    "unclear": 1,
    "pending": 0,
-   "resolved": 2,
-   "accuracy": 1.0,
-   "score": 0.3424,
-   "ranked": false
-  },
-  {
-   "author": "@NotATeslaApp",
-   "niches": [
-    "tech"
-   ],
-   "total": 6,
-   "right": 2,
-   "wrong": 0,
-   "late": 0,
-   "unclear": 0,
-   "pending": 4,
    "resolved": 2,
    "accuracy": 1.0,
    "score": 0.3424,
@@ -648,6 +648,22 @@
    "ranked": false
   },
   {
+   "author": "@scaling01",
+   "niches": [
+    "tech"
+   ],
+   "total": 3,
+   "right": 1,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 2,
+   "resolved": 1,
+   "accuracy": 1.0,
+   "score": 0.2065,
+   "ranked": false
+  },
+  {
    "author": "@teortaxesTex",
    "niches": [
     "tech"
@@ -668,12 +684,12 @@
    "niches": [
     "tech"
    ],
-   "total": 10,
+   "total": 11,
    "right": 1,
    "wrong": 0,
    "late": 0,
    "unclear": 1,
-   "pending": 8,
+   "pending": 9,
    "resolved": 1,
    "accuracy": 1.0,
    "score": 0.2065,
@@ -744,6 +760,22 @@
    "ranked": false
   },
   {
+   "author": "@CryptoHayes",
+   "niches": [
+    "crypto"
+   ],
+   "total": 4,
+   "right": 1,
+   "wrong": 1,
+   "late": 0,
+   "unclear": 1,
+   "pending": 1,
+   "resolved": 2,
+   "accuracy": 0.5,
+   "score": 0.0945,
+   "ranked": false
+  },
+  {
    "author": "@gdb",
    "niches": [
     "tech"
@@ -768,8 +800,8 @@
    "right": 1,
    "wrong": 1,
    "late": 0,
-   "unclear": 1,
-   "pending": 5,
+   "unclear": 3,
+   "pending": 3,
    "resolved": 2,
    "accuracy": 0.5,
    "score": 0.0945,
@@ -860,12 +892,12 @@
    "niches": [
     "crypto"
    ],
-   "total": 16,
+   "total": 18,
    "right": 0,
    "wrong": 2,
    "late": 0,
    "unclear": 0,
-   "pending": 14,
+   "pending": 16,
    "resolved": 2,
    "accuracy": 0.0,
    "score": 0.0,
@@ -912,8 +944,8 @@
    "right": 0,
    "wrong": 2,
    "late": 0,
-   "unclear": 0,
-   "pending": 1,
+   "unclear": 1,
+   "pending": 0,
    "resolved": 2,
    "accuracy": 0.0,
    "score": 0.0,
@@ -1074,22 +1106,6 @@
    "late": 0,
    "unclear": 2,
    "pending": 1,
-   "resolved": 1,
-   "accuracy": 0.0,
-   "score": 0.0,
-   "ranked": false
-  },
-  {
-   "author": "@CryptoHayes",
-   "niches": [
-    "crypto"
-   ],
-   "total": 4,
-   "right": 0,
-   "wrong": 1,
-   "late": 0,
-   "unclear": 1,
-   "pending": 2,
    "resolved": 1,
    "accuracy": 0.0,
    "score": 0.0,
@@ -2002,8 +2018,8 @@
    "right": 0,
    "wrong": 0,
    "late": 0,
-   "unclear": 3,
-   "pending": 3,
+   "unclear": 5,
+   "pending": 1,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2347,6 +2363,22 @@
    "ranked": false
   },
   {
+   "author": "@Okami13_",
+   "niches": [
+    "gaming"
+   ],
+   "total": 1,
+   "right": 0,
+   "wrong": 0,
+   "late": 0,
+   "unclear": 0,
+   "pending": 1,
+   "resolved": 0,
+   "accuracy": null,
+   "score": 0.0,
+   "ranked": false
+  },
+  {
    "author": "@perfectgarbo",
    "niches": [
     "gaming"
@@ -2511,22 +2543,6 @@
    "ranked": false
   },
   {
-   "author": "@scaling01",
-   "niches": [
-    "tech"
-   ],
-   "total": 3,
-   "right": 0,
-   "wrong": 0,
-   "late": 0,
-   "unclear": 0,
-   "pending": 3,
-   "resolved": 0,
-   "accuracy": null,
-   "score": 0.0,
-   "ranked": false
-  },
-  {
    "author": "@SciGuySpace",
    "niches": [
     "tech"
@@ -2596,12 +2612,12 @@
     "gaming",
     "tech"
    ],
-   "total": 12,
+   "total": 13,
    "right": 0,
    "wrong": 0,
    "late": 0,
    "unclear": 0,
-   "pending": 12,
+   "pending": 13,
    "resolved": 0,
    "accuracy": null,
    "score": 0.0,
@@ -2835,6 +2851,76 @@
   }
  ],
  "predictions": [
+  {
+   "id": "x:2139227645636194581",
+   "niche": "crypto",
+   "author": "@3orovik",
+   "post_url": "https://x.com/3orovik/status/2139227645636194581",
+   "posted_at": "2027-01-02",
+   "claim": "Ether (ETH) will trade at $5,000 or higher by December 31, 2027.",
+   "quote": "I predict $5,000 ETH by end of year",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2139227645636194581.png",
+   "collected_at": "2027-01-02",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2139204427068174522",
+   "niche": "crypto",
+   "author": "@3orovik",
+   "post_url": "https://x.com/3orovik/status/2139204427068174522",
+   "posted_at": "2027-01-02",
+   "claim": "Bitcoin (BTC) will reach $100,000 by August 31, 2027 (summer 2027).",
+   "quote": "I could see $100,000 BTC by summer Then a rally to $250k by end of year",
+   "deadline": "2027-08-31",
+   "screenshot": "screenshots/2139204427068174522.png",
+   "collected_at": "2027-01-02",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2139204794451730671",
+   "niche": "tech",
+   "author": "@UniverseIce",
+   "post_url": "https://x.com/UniverseIce/status/2139204794451730671",
+   "posted_at": "2027-01-02",
+   "claim": "Samsung will not launch the Galaxy Z Flex by December 31, 2027.",
+   "quote": "Many people expect the Galaxy Z Flex to launch in the second half of 2027. Personally, I think that's a bit too optimistic.",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2139204794451730671.png",
+   "collected_at": "2027-01-02",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2139123287397646723",
+   "niche": "gaming",
+   "author": "@Okami13_",
+   "post_url": "https://x.com/Okami13_/status/2139123287397646723",
+   "posted_at": "2027-01-01",
+   "claim": "Sony will formally announce the PlayStation 6 (with a new handheld) for a spring 2028 release by December 31, 2027.",
+   "quote": "Sony will formally announce the PlayStation 6 and a new handheld for Spring 2028",
+   "deadline": "2027-12-31",
+   "screenshot": "screenshots/2139123287397646723.png",
+   "collected_at": "2027-01-02",
+   "status": "pending",
+   "verdict": null
+  },
+  {
+   "id": "x:2139085929218208081",
+   "niche": "gaming",
+   "author": "@Stealth40k",
+   "post_url": "https://x.com/Stealth40k/status/2139085929218208081",
+   "posted_at": "2027-01-01",
+   "claim": "Nintendo will publicly show Xenoblade Genesis again (new footage or info) by July 1, 2027.",
+   "quote": "I don't think it's going to be another 6 months before we see it again.",
+   "deadline": "2027-07-01",
+   "screenshot": "screenshots/2139085929218208081.png",
+   "collected_at": "2027-01-02",
+   "status": "pending",
+   "verdict": null
+  },
   {
    "id": "x:2139044009020620972",
    "niche": "crypto",
@@ -3238,7 +3324,7 @@
    "deadline": "2027-01-01",
    "screenshot": "screenshots/2137922008113627187.png",
    "collected_at": "2026-12-30",
-   "status": "pending",
+   "status": "overdue",
    "verdict": null
   },
   {
@@ -3518,8 +3604,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2137988781169049832.png",
    "collected_at": "2026-12-29",
-   "status": "overdue",
-   "verdict": null
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2027-01-02",
+    "evidence_url": "https://www.fsdupdate.com/fsd-news/fsd-15-2-1-software-2026-44-25-16",
+    "note": "FSD (Supervised) v15.2.1 started rolling out on December 30, 2026 (software 2026.44.25.16) to AI4 early-access cars in the US and Canada."
+   }
   },
   {
    "id": "x:2137882700610748818",
@@ -5255,8 +5346,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2133365340491198881.png",
    "collected_at": "2026-12-20",
-   "status": "overdue",
-   "verdict": null
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2027-01-02",
+    "evidence_url": "https://coinmarketcap.com/historical/20261231/",
+    "note": "Per CoinMarketCap snapshots, from December 17 to December 31, 2026 HYPE rose from $62.62 to $69.95 (about +11.7%) while SOL rose from $55.99 to $59.76 (about +6.7%)."
+   }
   },
   {
    "id": "x:2133587915485724896",
@@ -7613,8 +7709,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2120682002521202844.png",
    "collected_at": "2026-11-19",
-   "status": "overdue",
-   "verdict": null
+   "status": "unclear",
+   "verdict": {
+    "verdict": "unclear",
+    "checked_at": "2027-01-02",
+    "evidence_url": "https://arcprize.org/leaderboard",
+    "note": "'Comfortably the best frontier LLM' has no agreed measure; at the end of 2026 top benchmark spots such as ARC-AGI were held by Anthropic and OpenAI models, not clearly by Gemini."
+   }
   },
   {
    "id": "x:2120696620543271028",
@@ -8244,8 +8345,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2079758604656316619.png",
    "collected_at": "2026-11-19",
-   "status": "overdue",
-   "verdict": null
+   "status": "wrong",
+   "verdict": {
+    "verdict": "wrong",
+    "checked_at": "2027-01-02",
+    "evidence_url": "https://www.businessinsider.com/elon-musk-promised-full-length-ai-version-the-odyssey-2026-12",
+    "note": "By the end of 2026 Grok Imagine had only released a seven-minute first episode of an Odyssey series, not a full-length movie."
+   }
   },
   {
    "id": "x:2076727753924337706",
@@ -8572,8 +8678,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2021564550638657753.png",
    "collected_at": "2026-11-19",
-   "status": "overdue",
-   "verdict": null
+   "status": "unclear",
+   "verdict": {
+    "verdict": "unclear",
+    "checked_at": "2027-01-02",
+    "evidence_url": null,
+    "note": "No reliable public source measures what share of AI research is done by AI systems versus humans, so the claim cannot be judged."
+   }
   },
   {
    "id": "x:2021635487711309959",
@@ -8600,8 +8711,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2020102742765920754.png",
    "collected_at": "2026-11-19",
-   "status": "overdue",
-   "verdict": null
+   "status": "unclear",
+   "verdict": {
+    "verdict": "unclear",
+    "checked_at": "2027-01-02",
+    "evidence_url": null,
+    "note": "There is no reliable industry-wide measure of the share of new code written by AI at the end of 2026, so 'almost all' cannot be checked."
+   }
   },
   {
    "id": "x:2019781249557201305",
@@ -8778,8 +8894,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2006774538990715280.png",
    "collected_at": "2026-11-19",
-   "status": "overdue",
-   "verdict": null
+   "status": "right",
+   "verdict": {
+    "verdict": "right",
+    "checked_at": "2027-01-02",
+    "evidence_url": "https://asai.nz/insights/metr-s-q4-2026-update-40-hour-agents-with-weaker-judgment/",
+    "note": "METR's November 2026 update put GPT-6 Astra's 50% time horizon at about 40 hours (Claude Opus 5.5 at 39 hours), above 24 hours, though with very wide confidence intervals."
+   }
   },
   {
    "id": "x:2006491744079327264",
@@ -8872,8 +8993,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2005134111443484942.png",
    "collected_at": "2026-11-19",
-   "status": "overdue",
-   "verdict": null
+   "status": "unclear",
+   "verdict": {
+    "verdict": "unclear",
+    "checked_at": "2027-01-02",
+    "evidence_url": "https://arcprize.org/leaderboard",
+    "note": "Verified ARC-AGI-2 scores passed 90% in 2026 (e.g. 92.1% at $0.196/task, 95.4% at $0.744/task), but I found no verified 90%+ result at under $0.10 per task and the leaderboard does not show per-task cost for every entry."
+   }
   },
   {
    "id": "x:2004999668888129980",
@@ -8919,8 +9045,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/2002480875997626375.png",
    "collected_at": "2026-11-19",
-   "status": "overdue",
-   "verdict": null
+   "status": "unclear",
+   "verdict": {
+    "verdict": "unclear",
+    "checked_at": "2027-01-02",
+    "evidence_url": null,
+    "note": "'Level-2 AGI with self-learning' has no agreed public definition or test, so the claim cannot be judged from a reliable source."
+   }
   },
   {
    "id": "x:2002106686878986280",
@@ -9671,8 +9802,13 @@
    "deadline": "2026-12-31",
    "screenshot": "screenshots/1975262861346951212.png",
    "collected_at": "2026-11-19",
-   "status": "overdue",
-   "verdict": null
+   "status": "unclear",
+   "verdict": {
+    "verdict": "unclear",
+    "checked_at": "2027-01-02",
+    "evidence_url": "https://www.theguardian.com/technology/2026/oct/27/reviewers-slate-musk-ai-grok-odyssey-film-nolan",
+    "note": "Grok Imagine released a seven-minute AI-made Odyssey episode in October 2026 that reviewers panned; whether it counts as a 'watchable movie' is subjective."
+   }
   },
   {
    "id": "x:1974878498763489333",
