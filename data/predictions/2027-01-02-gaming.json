@@ -1,0 +1,24 @@
+{
+  "collected_at": "2027-01-02",
+  "niche": "gaming",
+  "predictions": [
+    {
+      "author": "@Okami13_",
+      "post_url": "https://x.com/Okami13_/status/2139123287397646723",
+      "posted_at": "2027-01-01",
+      "claim": "Sony will formally announce the PlayStation 6 (with a new handheld) for a spring 2028 release by December 31, 2027.",
+      "quote": "Sony will formally announce the PlayStation 6 and a new handheld for Spring 2028",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2139123287397646723.png"
+    },
+    {
+      "author": "@Stealth40k",
+      "post_url": "https://x.com/Stealth40k/status/2139085929218208081",
+      "posted_at": "2027-01-01",
+      "claim": "Nintendo will publicly show Xenoblade Genesis again (new footage or info) by July 1, 2027.",
+      "quote": "I don't think it's going to be another 6 months before we see it again.",
+      "deadline": "2027-07-01",
+      "screenshot": "screenshots/2139085929218208081.png"
+    }
+  ]
+}

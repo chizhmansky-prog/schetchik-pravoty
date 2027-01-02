@@ -1,0 +1,65 @@
+{
+  "checked_at": "2027-01-02",
+  "verdicts": [
+    {
+      "post_url": "https://x.com/NotATeslaApp/status/2137988781169049832",
+      "verdict": "right",
+      "evidence_url": "https://www.fsdupdate.com/fsd-news/fsd-15-2-1-software-2026-44-25-16",
+      "note": "FSD (Supervised) v15.2.1 started rolling out on December 30, 2026 (software 2026.44.25.16) to AI4 early-access cars in the US and Canada."
+    },
+    {
+      "post_url": "https://x.com/CryptoHayes/status/2133365340491198881",
+      "verdict": "right",
+      "evidence_url": "https://coinmarketcap.com/historical/20261231/",
+      "note": "Per CoinMarketCap snapshots, from December 17 to December 31, 2026 HYPE rose from $62.62 to $69.95 (about +11.7%) while SOL rose from $55.99 to $59.76 (about +6.7%)."
+    },
+    {
+      "post_url": "https://x.com/elonmusk/status/1975262861346951212",
+      "verdict": "unclear",
+      "evidence_url": "https://www.theguardian.com/technology/2026/oct/27/reviewers-slate-musk-ai-grok-odyssey-film-nolan",
+      "note": "Grok Imagine released a seven-minute AI-made Odyssey episode in October 2026 that reviewers panned; whether it counts as a 'watchable movie' is subjective."
+    },
+    {
+      "post_url": "https://x.com/elonmusk/status/2079758604656316619",
+      "verdict": "wrong",
+      "evidence_url": "https://www.businessinsider.com/elon-musk-promised-full-length-ai-version-the-odyssey-2026-12",
+      "note": "By the end of 2026 Grok Imagine had only released a seven-minute first episode of an Odyssey series, not a full-length movie."
+    },
+    {
+      "post_url": "https://x.com/iruletheworldmo/status/2120682002521202844",
+      "verdict": "unclear",
+      "evidence_url": "https://arcprize.org/leaderboard",
+      "note": "'Comfortably the best frontier LLM' has no agreed measure; at the end of 2026 top benchmark spots such as ARC-AGI were held by Anthropic and OpenAI models, not clearly by Gemini."
+    },
+    {
+      "post_url": "https://x.com/iruletheworldmo/status/2021564550638657753",
+      "verdict": "unclear",
+      "evidence_url": "",
+      "note": "No reliable public source measures what share of AI research is done by AI systems versus humans, so the claim cannot be judged."
+    },
+    {
+      "post_url": "https://x.com/DeryaTR_/status/2002480875997626375",
+      "verdict": "unclear",
+      "evidence_url": "",
+      "note": "'Level-2 AGI with self-learning' has no agreed public definition or test, so the claim cannot be judged from a reliable source."
+    },
+    {
+      "post_url": "https://x.com/haider1/status/2005134111443484942",
+      "verdict": "unclear",
+      "evidence_url": "https://arcprize.org/leaderboard",
+      "note": "Verified ARC-AGI-2 scores passed 90% in 2026 (e.g. 92.1% at $0.196/task, 95.4% at $0.744/task), but I found no verified 90%+ result at under $0.10 per task and the leaderboard does not show per-task cost for every entry."
+    },
+    {
+      "post_url": "https://x.com/haider1/status/2020102742765920754",
+      "verdict": "unclear",
+      "evidence_url": "",
+      "note": "There is no reliable industry-wide measure of the share of new code written by AI at the end of 2026, so 'almost all' cannot be checked."
+    },
+    {
+      "post_url": "https://x.com/scaling01/status/2006774538990715280",
+      "verdict": "right",
+      "evidence_url": "https://asai.nz/insights/metr-s-q4-2026-update-40-hour-agents-with-weaker-judgment/",
+      "note": "METR's November 2026 update put GPT-6 Astra's 50% time horizon at about 40 hours (Claude Opus 5.5 at 39 hours), above 24 hours, though with very wide confidence intervals."
+    }
+  ]
+}

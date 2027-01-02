@@ -1,0 +1,24 @@
+{
+  "collected_at": "2027-01-02",
+  "niche": "crypto",
+  "predictions": [
+    {
+      "author": "@3orovik",
+      "post_url": "https://x.com/3orovik/status/2139227645636194581",
+      "posted_at": "2027-01-02",
+      "claim": "Ether (ETH) will trade at $5,000 or higher by December 31, 2027.",
+      "quote": "I predict $5,000 ETH by end of year",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2139227645636194581.png"
+    },
+    {
+      "author": "@3orovik",
+      "post_url": "https://x.com/3orovik/status/2139204427068174522",
+      "posted_at": "2027-01-02",
+      "claim": "Bitcoin (BTC) will reach $100,000 by August 31, 2027 (summer 2027).",
+      "quote": "I could see $100,000 BTC by summer Then a rally to $250k by end of year",
+      "deadline": "2027-08-31",
+      "screenshot": "screenshots/2139204427068174522.png"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "collected_at": "2027-01-02",
+  "niche": "tech",
+  "predictions": [
+    {
+      "author": "@UniverseIce",
+      "post_url": "https://x.com/UniverseIce/status/2139204794451730671",
+      "posted_at": "2027-01-02",
+      "claim": "Samsung will not launch the Galaxy Z Flex by December 31, 2027.",
+      "quote": "Many people expect the Galaxy Z Flex to launch in the second half of 2027. Personally, I think that's a bit too optimistic.",
+      "deadline": "2027-12-31",
+      "screenshot": "screenshots/2139204794451730671.png"
+    }
+  ]
+}
